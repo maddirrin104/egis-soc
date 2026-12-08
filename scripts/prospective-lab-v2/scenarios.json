@@ -1,0 +1,10 @@
+{
+  "version": "egis-prospective-lab-v2",
+  "scenarios": {
+    "process": {"template": "egis-v2-cmd-pair", "observations": ["parent", "child", "unrelated"], "ids": [4688]},
+    "auth": {"template": "egis-v2-local-interactive-logon", "observations": ["success", "failure"], "ids": [4624, 4625]},
+    "objects": {"template": "egis-v2-scoped-object-changes", "observations": ["file_create", "file_delete", "registry_set"], "ids": [11, 26, 13]}
+  },
+  "clock": "Guest Windows event XML SystemTime; UTC recorded order, not external clock alignment or causal ground truth.",
+  "scope": "One owner-authorized offline disposable Windows guest; only exact run-specific records; private custody; unassigned role and NOT_GOLD."
+}

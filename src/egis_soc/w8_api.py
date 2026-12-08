@@ -19,7 +19,9 @@ INCIDENTS = {"SYN-W8-POSITIVE": "positive", "SYN-W8-NEGATIVE": "negative"}
 class DemoApp:
     def __init__(self, html: bytes, javascript: bytes, css: bytes = b"",
                  sessions: ReviewSessions | None = None,
-                 stores: dict[str, AuthenticatedReviewStore] | None = None):
+                 stores: dict[str, AuthenticatedReviewStore] | None = None,
+                 reports: dict[str, dict] | None = None,
+                 diagnostics: dict[str, dict] | None = None):
         if (sessions is None) != (stores is None):
             raise ValueError("review_sessions_and_stores_required_together")
         self.html = html
@@ -27,6 +29,15 @@ class DemoApp:
         self.css = css
         self.sessions = sessions
         self.stores = stores
+        self.reports = dict(reports or {})
+        self.diagnostics = dict(diagnostics or {})
+        if not set(self.reports) <= set(FIXTURES):
+            raise ValueError("unknown_actual_report_case")
+        if not set(self.diagnostics) <= set(self.reports):
+            raise ValueError("diagnostics_without_actual_report")
+
+    def _report(self, case: str) -> dict:
+        return self.reports[case] if case in self.reports else run_case(case)
 
     def __call__(self, environ: dict, start_response: Callable):
         method = environ.get("REQUEST_METHOD", "GET")
@@ -74,12 +85,13 @@ class DemoApp:
             return respond("200 OK", content, kind)
         if method == "GET" and path == "/api/health":
             return respond("200 OK", canonical_bytes({
-                "status": "SYNTHETIC_OFFLINE_ONLY",
+                "status": "SYNTHETIC_DEVELOPMENT_ONLY",
                 "review_mutations": ("AUTHENTICATED_LOCAL" if self.sessions else "DISABLED"),
                 "real_splunk": "NOT_CONNECTED"}))
         if method == "GET" and path == "/api/incidents":
             return respond("200 OK", canonical_bytes([
-                {"incident_id": incident, "case": case, "mode": "SYNTHETIC_OFFLINE"}
+                {"incident_id": incident, "case": case,
+                 "mode": self._report(case)["w8_demo"]["mode"]}
                 for incident, case in INCIDENTS.items()]))
         if path == "/api/login" and method == "POST":
             if self.sessions is None:
@@ -153,19 +165,23 @@ class DemoApp:
                 request = request_body(256)
                 if type(request) is not dict or set(request) != {"case"} or request["case"] not in FIXTURES:
                     raise ValueError("invalid_case")
-                return respond("200 OK", canonical_bytes(run_case(request["case"])))
+                return respond("200 OK", canonical_bytes(self._report(request["case"])))
             except (ValueError, TypeError, KeyError, UnicodeError):
                 return respond("400 Bad Request", b'{"error":"invalid_synthetic_request"}')
         if method == "GET":
             parts = path.strip("/").split("/")
+            if len(parts) == 3 and parts[:2] == ["api", "diagnostics"]:
+                case = INCIDENTS.get(parts[2])
+                if case in self.diagnostics:
+                    return respond("200 OK", canonical_bytes(self.diagnostics[case]))
             if len(parts) == 3 and parts[:2] == ["api", "reports"]:
                 case = INCIDENTS.get(parts[2])
                 if case:
-                    return respond("200 OK", canonical_bytes(run_case(case)))
+                    return respond("200 OK", canonical_bytes(self._report(case)))
             if len(parts) == 4 and parts[:2] == ["api", "evidence"]:
                 case = INCIDENTS.get(parts[2])
                 if case:
-                    report = run_case(case)
+                    report = self._report(case)
                     evidence = next((item for item in report["evidence"]
                                      if item["evidence_id"] == parts[3]
                                      and item["incident_id"] == parts[2]), None)
@@ -174,14 +190,37 @@ class DemoApp:
             if len(parts) == 3 and parts[:2] == ["api", "export"]:
                 case = INCIDENTS.get(parts[2])
                 if case:
-                    return respond("200 OK", canonical_bytes(run_case(case)),
+                    return respond("200 OK", canonical_bytes(self._report(case)),
                                    extra=(("Content-Disposition", "attachment; filename=w8-" +
                                            case + "-synthetic-report.json"),))
         return respond("404 Not Found", b'{"error":"not_found"}')
 
 
 def create_app(root: Path, *, sessions: ReviewSessions | None = None,
-               review_directory: Path | None = None) -> DemoApp:
+               review_directory: Path | None = None,
+               actual_archives: tuple[Path, ...] = ()) -> DemoApp:
+    reports = {}
+    diagnostics = {}
+    archive_by_case = {}
+    if actual_archives:
+        from w8_actual_demo import check
+        for archive in actual_archives:
+            manifest = check(archive)
+            case = manifest["case"]
+            if manifest["status"] != "PASS" or case in reports:
+                raise ValueError("invalid_actual_report_archive")
+            report = json.loads((Path(archive) / "report.json").read_bytes())
+            if (report.get("incident_id") != next(
+                        incident for incident, name in INCIDENTS.items() if name == case)
+                    or report.get("gold_status") != "NOT_GOLD"
+                    or report.get("w8_demo", {}).get("mode") != "ACTUAL_LOCAL_MODELS"
+                    or report["w8_demo"].get("case") != case):
+                raise ValueError("invalid_actual_report_archive")
+            reports[case] = report
+            diagnostics[case] = json.loads((Path(archive) / "diagnostics.json").read_bytes())
+            if diagnostics[case].get("execution") != "ACTUAL_LOCAL_MODELS":
+                raise ValueError("invalid_actual_diagnostics_archive")
+            archive_by_case[case] = archive
     stores = None
     if sessions is not None:
         if review_directory is None:
@@ -194,9 +233,11 @@ def create_app(root: Path, *, sessions: ReviewSessions | None = None,
         if (not directory.is_dir() or directory.is_symlink()
                 or directory == workspace or workspace in directory.parents):
             raise ValueError("review_directory_must_be_external")
-        stores = {incident: AuthenticatedReviewStore(directory, run_case(case))
+        stores = {incident: AuthenticatedReviewStore(
+                  directory, reports[case] if case in reports else run_case(case),
+                  actual_archive=archive_by_case.get(case))
                   for incident, case in INCIDENTS.items()}
     return DemoApp((root / "dashboard" / "w8_demo.html").read_bytes(),
                    (root / "dashboard" / "w8_demo.js").read_bytes(),
                    (root / "dashboard" / "w8_demo.css").read_bytes(),
-                   sessions, stores)
+                   sessions, stores, reports, diagnostics)

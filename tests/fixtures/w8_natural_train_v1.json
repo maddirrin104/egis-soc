@@ -1,0 +1,33 @@
+{
+  "version": "w8-00-offline-demo-1",
+  "case": "natural",
+  "bundle": {
+    "incident_id": "SYN-NATURAL-TRAIN-1",
+    "tenant_id": "SYN-TRAIN-TENANT-1",
+    "environment_id": "SYNTHETIC",
+    "source_dataset": "synthetic",
+    "scenario_family": "authored_train_logon_grounding",
+    "alert_ids": ["SYN-NATURAL-ALERT-1"],
+    "evidence_ids": ["E-T1"]
+  },
+  "query": "NODE7",
+  "events": [
+    {
+      "evidence_id": "E-T1",
+      "incident_id": "SYN-NATURAL-TRAIN-1",
+      "tenant_id": "SYN-TRAIN-TENANT-1",
+      "timestamp_utc": "2026-02-10T01:02:03+00:00",
+      "normalized_fields": {
+        "record_ref": "NT42",
+        "event_type": "logon",
+        "actor": "mira",
+        "host": "NODE7",
+        "outcome": "success"
+      },
+      "raw_message": "Synthetic record NT42: logon success for mira on NODE7."
+    }
+  ],
+  "draft_text": "Record NT42 shows a successful logon by mira on NODE7 at 2026-02-10T01:02:03+00:00 [E-T1].",
+  "reviews": [],
+  "repair": "none"
+}

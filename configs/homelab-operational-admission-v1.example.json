@@ -1,0 +1,17 @@
+{
+  "version": "egis-splunk-operational-admission-v1",
+  "role": "OPERATIONAL_REVIEW_ONLY_NOT_RESEARCH",
+  "authorization_id": "REPLACE-owner-authorization-receipt",
+  "tenant_id": "REPLACE-TENANT",
+  "incident_id": "REPLACE-ALREADY-TRIAGED-INCIDENT",
+  "policy_sha256": "REPLACE-exact-private-Splunk-policy-SHA256",
+  "quarantine_file": "REPLACE-uuidhex.json",
+  "quarantine_sha256": "REPLACE-exact-private-quarantine-receipt-SHA256",
+  "members": [
+    {
+      "channel": "Security",
+      "record_id": "123",
+      "sha256": "REPLACE-approved-member-XML-SHA256"
+    }
+  ]
+}

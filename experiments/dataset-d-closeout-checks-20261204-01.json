@@ -1,0 +1,14 @@
+{
+  "final_validation_receipt_sha256": "5ad10a094d80c41bc95bf358841d8f192983ff3e2cb34dca1ca43da082dbd8b5",
+  "focused_unittests_observed_pass": 13,
+  "py_compile_exit": 0,
+  "post_execution_v5_pins": 173,
+  "post_execution_release_pins": 158,
+  "pin_checks_exit": 0,
+  "four_artifact_manifests_report_sources_and_historical_C_48_12_batch_hash_checks": "PASS",
+  "historical_case_manifest_unchanged": true,
+  "new_semantic_calls_observed": 150,
+  "new_file_whitespace_and_report_links": "PASS",
+  "full_regression": "NOT_RUN_ADDITIVE_ONLY",
+  "human_quality_and_live_splunk": "NOT_RUN_MISSING_ACTUAL_REFERENCES_SERVER_OFF"
+}

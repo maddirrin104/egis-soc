@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-12-04T01:49:10.678084+00:00",
+  "execution_receipt_sha256": "61881ec95db39fc8091d46f9db254849e50a27b5a2c5142c4176552eb10f27c8",
+  "actual_A_C_T_approval_already_used": true,
+  "new_proposal_for_same_scope": false,
+  "source_acquisition_and_pilot": "COMPLETED_ACTUAL",
+  "source_admission_and_human_quality": "PARTIAL_NOT_FABRICATED",
+  "context_exit_code": 0,
+  "whitespace_exit_code": 0,
+  "focused_tests_passed": 33,
+  "release_pins_passed": 158,
+  "frozen_v5_pins_passed": 173,
+  "full_suite": "NOT_RUN_NOT_NEEDED",
+  "original48_packet_manifest_sha256": "5a14678bb4a7147dd4d704a006186a290dce418b71cddf1fff9f3214be277dce",
+  "original48_unchanged": true,
+  "original_checkout_status_paths": 382,
+  "new_source_human_reviews": 0,
+  "new_label_human_QA": 0,
+  "adapted_model_promoted": false
+}

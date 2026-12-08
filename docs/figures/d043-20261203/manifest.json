@@ -1,0 +1,8 @@
+{
+  "scope": "D043_EXPLORATORY_NOT_GOLD",
+  "input_sha256": "186da40d3b30ba46a2c891fd6b071c90a08bf0919690a8324fe2d5b26f19fb1a",
+  "files_sha256": {
+    "rq1-macro-f1-supported-recall.png": "693c11604fc61fc84ac33a3a281fc904b6e08b9f44af6d0a8fee8c04ffe57e35",
+    "rq1-v2-v3-confusion.png": "2800547181d508b66f71044e481e4d095eac312424edcb09e9d62ade35fbae48"
+  }
+}

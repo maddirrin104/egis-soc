@@ -1,5 +1,10 @@
 # Decision register
 
+## Owner-approved Temporal Adaptive Cycle 2 execution — 2026-12-08
+
+- **FROZEN / QUALITY NOT MET.** The [exact approval](../../experiments/course-temporal-owner-approval-v2.json) covered one exposed RQ1 run and one same-hash RQ2 run only if RQ1 passed. [Historical outcome](../course-temporal-final-rq1-rq2-results-v1.md): 11/31 PASS and no decision improvement versus V7; conditional RQ2 was not eligible.
+- Preserve the candidate, original matrix, and negative results. This checkpoint does not amend the method or authorize further inference, protected evaluation, Environment B, or deployment.
+
 This is a proposal-and-approval register, not a record of automatic agent authority. When a proposal is approved, include an approver and date; otherwise keep status `PROPOSED`.
 
 | ID | Date | Decision / reference | Status | Approver | Impact |

@@ -1,7 +1,5 @@
 # W8-00 synthetic/offline system integration — 2026-11-15
 
-> Historical W8-00 record. The public synthetic package now uses [W8 v5](../experiments/w8_02_synthetic_demo_v5/) and optional authenticated review described in the [README](../README.md). The v3 archive below records the earlier W8-00 source state.
-
 ## Scope and data flow
 
 This is an engineering demo, not a research evaluation or a real incident pilot. The fixed positive and negative synthetic fixtures enter the W1 `IncidentBundle`/`EvidenceEvent` contracts, W3 incident-scoped BM25 retrieval, a deterministic draft adapter, W5 atomization/S1, authored synthetic citation review, W4 V3 through W5 S2, W5 operational omission inventory, S3 controlled repair, and W5 final report projection. The W8 API and browser view expose only these two allowlisted fixtures. No sealed evaluation path is accepted. Original W4–W7 archives and controlled protocol surfaces are unchanged.

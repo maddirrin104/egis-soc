@@ -1,0 +1,1186 @@
+{
+  "optimization_candidate": "MODEL_QUALITY_TARGET_NOT_MET",
+  "operational_default_unchanged": "d03-r2",
+  "unchanged_operational_scope": "PROVISIONAL_REVIEW_ONLY_MODEL_ACCEPTED",
+  "live_acceptance": "NOT_RUN",
+  "rq3": "DEFERRED / NOT RUN",
+  "independent_test_incidents": 0,
+  "no_automatic_admission": true,
+  "predeclared_targets": {
+    "retrieval_min_coverage": 0.95,
+    "zero_scope_violation": true,
+    "generator_ucr_preferred_lt": 0.1,
+    "parsing_required": 1,
+    "accuracy_min": 0.9,
+    "macro_f1_min": 0.9,
+    "supported_precision_min": 0.95,
+    "supported_recall_min": 0.9,
+    "fsr_lt": 0.05,
+    "cfr_min": 0.9,
+    "omission_lt": 0.1,
+    "final_ucr_lt": 0.05,
+    "csa_min": 0.95,
+    "citation_validity": 1,
+    "rq2_descriptive_ucr_delta": 0.03,
+    "max_context_tokens": 16384,
+    "max_gen_seconds": 180,
+    "max_repair_proposals": 6,
+    "no_post_lock_tuning": true
+  },
+  "acceptance_breakdown": {
+    "scope_violations": "PASS_IN_SCOPED_FIXTURE_ONLY",
+    "accuracy": "DESCRIPTIVE_PASS",
+    "macro_f1": "NOT_ESTABLISHED_ABSENT_CLASSES",
+    "fsr": "NOT_ESTABLISHED_ZERO_DENOMINATOR",
+    "cfr": "DESCRIPTIVE_PASS"
+  },
+  "historical_retrieval": {
+    "RET0": {
+      "facts": 28.0,
+      "covered": 3.0,
+      "relevant_evidence": 28.0,
+      "recalled_evidence": 3.0,
+      "records": 24.0,
+      "duplicate_records": 5.0,
+      "evidence_bytes": 9984.0,
+      "scope_violations": 0.0,
+      "retrieval_seconds_shared_ranking_cost": 0.010759200027678162
+    },
+    "RET1": {
+      "facts": 28.0,
+      "covered": 15.0,
+      "relevant_evidence": 28.0,
+      "recalled_evidence": 15.0,
+      "records": 24.0,
+      "duplicate_records": 9.0,
+      "evidence_bytes": 10006.0,
+      "scope_violations": 0.0,
+      "retrieval_seconds_shared_ranking_cost": 0.010478600102942437
+    },
+    "RET2": {
+      "facts": 28.0,
+      "covered": 3.0,
+      "relevant_evidence": 28.0,
+      "recalled_evidence": 3.0,
+      "records": 40.0,
+      "duplicate_records": 16.0,
+      "evidence_bytes": 16652.0,
+      "scope_violations": 0.0,
+      "retrieval_seconds_shared_ranking_cost": 0.010546600096859038
+    },
+    "RET3": {
+      "facts": 28.0,
+      "covered": 9.0,
+      "relevant_evidence": 28.0,
+      "recalled_evidence": 9.0,
+      "records": 80.0,
+      "duplicate_records": 38.0,
+      "evidence_bytes": 32246.0,
+      "scope_violations": 0.0,
+      "retrieval_seconds_shared_ranking_cost": 0.010929099982604384
+    },
+    "RET4": {
+      "facts": 28.0,
+      "covered": 14.0,
+      "relevant_evidence": 28.0,
+      "recalled_evidence": 14.0,
+      "records": 136.0,
+      "duplicate_records": 69.0,
+      "evidence_bytes": 54001.0,
+      "scope_violations": 0.0,
+      "retrieval_seconds_shared_ranking_cost": 0.011086099955718964
+    },
+    "RET5": {
+      "facts": 28.0,
+      "covered": 28.0,
+      "relevant_evidence": 28.0,
+      "recalled_evidence": 28.0,
+      "records": 92.0,
+      "duplicate_records": 0.0,
+      "evidence_bytes": 37548.0,
+      "scope_violations": 0.0,
+      "retrieval_seconds_shared_ranking_cost": 0.0101713000331074
+    },
+    "RET6": {
+      "facts": 28.0,
+      "covered": 17.0,
+      "relevant_evidence": 28.0,
+      "recalled_evidence": 17.0,
+      "records": 112.0,
+      "duplicate_records": 0.0,
+      "evidence_bytes": 44056.0,
+      "scope_violations": 0.0,
+      "retrieval_seconds_shared_ranking_cost": 0.027351300057489425
+    },
+    "RET7": {
+      "facts": 28.0,
+      "covered": 28.0,
+      "relevant_evidence": 28.0,
+      "recalled_evidence": 28.0,
+      "records": 72.0,
+      "duplicate_records": 0.0,
+      "evidence_bytes": 27216.0,
+      "scope_violations": 0.0,
+      "retrieval_seconds_shared_ranking_cost": 0.01113610010361299
+    },
+    "RET8": {
+      "facts": 28.0,
+      "covered": 28.0,
+      "relevant_evidence": 28.0,
+      "recalled_evidence": 28.0,
+      "records": 112.0,
+      "duplicate_records": 0.0,
+      "evidence_bytes": 44056.0,
+      "scope_violations": 0.0,
+      "retrieval_seconds_shared_ranking_cost": 0.011145800061058253
+    }
+  },
+  "natural_rq1": {
+    "V0": {
+      "n": 18,
+      "class_order": [
+        "supported",
+        "contradicted",
+        "insufficient"
+      ],
+      "prediction_columns": [
+        "supported",
+        "contradicted",
+        "insufficient",
+        "FAILED"
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "failed_predictions": 0,
+      "per_class": {
+        "supported": {
+          "precision": {
+            "numerator": 18,
+            "denominator": 18,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 18,
+            "denominator": 18,
+            "value": 1.0
+          },
+          "f1": 1.0
+        },
+        "contradicted": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        },
+        "insufficient": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        }
+      },
+      "macro_f1": null,
+      "false_support": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "false_contradiction": {
+        "numerator": 0,
+        "denominator": 18,
+        "value": 0.0
+      },
+      "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+      "accuracy": 1.0,
+      "observed_class_macro_f1": 1.0,
+      "full_three_class_quality_established": false,
+      "reference_class_counts": {
+        "supported": 18
+      },
+      "insufficient_to_contradicted": 0,
+      "decisive_n": 18,
+      "three_class_macro_precision": null,
+      "three_class_macro_recall": null,
+      "weighted_f1": 1.0
+    },
+    "V2": {
+      "n": 18,
+      "class_order": [
+        "supported",
+        "contradicted",
+        "insufficient"
+      ],
+      "prediction_columns": [
+        "supported",
+        "contradicted",
+        "insufficient",
+        "FAILED"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          13,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "failed_predictions": 0,
+      "per_class": {
+        "supported": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 18,
+            "value": 0.0
+          },
+          "f1": 0.0
+        },
+        "contradicted": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 13,
+            "value": 0.0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": 0.0
+        },
+        "insufficient": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.0,
+      "false_support": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "false_contradiction": {
+        "numerator": 13,
+        "denominator": 18,
+        "value": 0.7222222222222222
+      },
+      "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+      "accuracy": 0.0,
+      "observed_class_macro_f1": 0.0,
+      "full_three_class_quality_established": false,
+      "reference_class_counts": {
+        "supported": 18
+      },
+      "insufficient_to_contradicted": 0,
+      "decisive_n": 13,
+      "three_class_macro_precision": null,
+      "three_class_macro_recall": null,
+      "weighted_f1": 0.0
+    },
+    "V2-argmax": {
+      "n": 18,
+      "class_order": [
+        "supported",
+        "contradicted",
+        "insufficient"
+      ],
+      "prediction_columns": [
+        "supported",
+        "contradicted",
+        "insufficient",
+        "FAILED"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "failed_predictions": 0,
+      "per_class": {
+        "supported": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 18,
+            "value": 0.0
+          },
+          "f1": 0.0
+        },
+        "contradicted": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 18,
+            "value": 0.0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": 0.0
+        },
+        "insufficient": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        }
+      },
+      "macro_f1": null,
+      "false_support": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "false_contradiction": {
+        "numerator": 18,
+        "denominator": 18,
+        "value": 1.0
+      },
+      "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+      "accuracy": 0.0,
+      "observed_class_macro_f1": 0.0,
+      "full_three_class_quality_established": false,
+      "reference_class_counts": {
+        "supported": 18
+      },
+      "insufficient_to_contradicted": 0,
+      "decisive_n": 18,
+      "three_class_macro_precision": null,
+      "three_class_macro_recall": null,
+      "weighted_f1": 0.0
+    },
+    "V3": {
+      "n": 18,
+      "class_order": [
+        "supported",
+        "contradicted",
+        "insufficient"
+      ],
+      "prediction_columns": [
+        "supported",
+        "contradicted",
+        "insufficient",
+        "FAILED"
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "failed_predictions": 0,
+      "per_class": {
+        "supported": {
+          "precision": {
+            "numerator": 18,
+            "denominator": 18,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 18,
+            "denominator": 18,
+            "value": 1.0
+          },
+          "f1": 1.0
+        },
+        "contradicted": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        },
+        "insufficient": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        }
+      },
+      "macro_f1": null,
+      "false_support": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "false_contradiction": {
+        "numerator": 0,
+        "denominator": 18,
+        "value": 0.0
+      },
+      "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+      "accuracy": 1.0,
+      "observed_class_macro_f1": 1.0,
+      "full_three_class_quality_established": false,
+      "reference_class_counts": {
+        "supported": 18
+      },
+      "insufficient_to_contradicted": 0,
+      "decisive_n": 18,
+      "three_class_macro_precision": null,
+      "three_class_macro_recall": null,
+      "weighted_f1": 1.0
+    },
+    "V1": {
+      "n": 18,
+      "class_order": [
+        "supported",
+        "contradicted",
+        "insufficient"
+      ],
+      "prediction_columns": [
+        "supported",
+        "contradicted",
+        "insufficient",
+        "FAILED"
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "failed_predictions": 0,
+      "per_class": {
+        "supported": {
+          "precision": {
+            "numerator": 18,
+            "denominator": 18,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 18,
+            "denominator": 18,
+            "value": 1.0
+          },
+          "f1": 1.0
+        },
+        "contradicted": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        },
+        "insufficient": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        }
+      },
+      "macro_f1": null,
+      "false_support": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "false_contradiction": {
+        "numerator": 0,
+        "denominator": 18,
+        "value": 0.0
+      },
+      "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+      "accuracy": 1.0,
+      "observed_class_macro_f1": 1.0,
+      "full_three_class_quality_established": false,
+      "reference_class_counts": {
+        "supported": 18
+      },
+      "insufficient_to_contradicted": 0,
+      "decisive_n": 18,
+      "three_class_macro_precision": null,
+      "three_class_macro_recall": null,
+      "weighted_f1": 1.0
+    },
+    "D03-R2": {
+      "n": 18,
+      "class_order": [
+        "supported",
+        "contradicted",
+        "insufficient"
+      ],
+      "prediction_columns": [
+        "supported",
+        "contradicted",
+        "insufficient",
+        "FAILED"
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "failed_predictions": 0,
+      "per_class": {
+        "supported": {
+          "precision": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 12,
+            "denominator": 18,
+            "value": 0.6666666666666666
+          },
+          "f1": 0.8
+        },
+        "contradicted": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        },
+        "insufficient": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 6,
+            "value": 0.0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": 0.0
+        }
+      },
+      "macro_f1": null,
+      "false_support": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "false_contradiction": {
+        "numerator": 0,
+        "denominator": 18,
+        "value": 0.0
+      },
+      "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+      "accuracy": 0.6666666666666666,
+      "observed_class_macro_f1": 0.8,
+      "full_three_class_quality_established": false,
+      "reference_class_counts": {
+        "supported": 18
+      },
+      "insufficient_to_contradicted": 0,
+      "decisive_n": 12,
+      "three_class_macro_precision": null,
+      "three_class_macro_recall": null,
+      "weighted_f1": 0.8
+    },
+    "Structured-R2": {
+      "n": 18,
+      "class_order": [
+        "supported",
+        "contradicted",
+        "insufficient"
+      ],
+      "prediction_columns": [
+        "supported",
+        "contradicted",
+        "insufficient",
+        "FAILED"
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "failed_predictions": 0,
+      "per_class": {
+        "supported": {
+          "precision": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 12,
+            "denominator": 18,
+            "value": 0.6666666666666666
+          },
+          "f1": 0.8
+        },
+        "contradicted": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        },
+        "insufficient": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 6,
+            "value": 0.0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": 0.0
+        }
+      },
+      "macro_f1": null,
+      "false_support": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "false_contradiction": {
+        "numerator": 0,
+        "denominator": 18,
+        "value": 0.0
+      },
+      "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+      "accuracy": 0.6666666666666666,
+      "observed_class_macro_f1": 0.8,
+      "full_three_class_quality_established": false,
+      "reference_class_counts": {
+        "supported": 18
+      },
+      "insufficient_to_contradicted": 0,
+      "decisive_n": 12,
+      "three_class_macro_precision": null,
+      "three_class_macro_recall": null,
+      "weighted_f1": 0.8
+    },
+    "Expanded-CLS": {
+      "n": 18,
+      "class_order": [
+        "supported",
+        "contradicted",
+        "insufficient"
+      ],
+      "prediction_columns": [
+        "supported",
+        "contradicted",
+        "insufficient",
+        "FAILED"
+      ],
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "failed_predictions": 0,
+      "per_class": {
+        "supported": {
+          "precision": {
+            "numerator": 16,
+            "denominator": 16,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 16,
+            "denominator": 18,
+            "value": 0.8888888888888888
+          },
+          "f1": 0.9411764705882353
+        },
+        "contradicted": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": null
+        },
+        "insufficient": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0.0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": 0.0
+        }
+      },
+      "macro_f1": null,
+      "false_support": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "false_contradiction": {
+        "numerator": 0,
+        "denominator": 18,
+        "value": 0.0
+      },
+      "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+      "accuracy": 0.8888888888888888,
+      "observed_class_macro_f1": 0.9411764705882353,
+      "full_three_class_quality_established": false,
+      "reference_class_counts": {
+        "supported": 18
+      },
+      "insufficient_to_contradicted": 0,
+      "decisive_n": 16,
+      "three_class_macro_precision": null,
+      "three_class_macro_recall": null,
+      "weighted_f1": 0.9411764705882353
+    }
+  },
+  "matched_rq2": {
+    "s0": {
+      "facts": 14,
+      "covered": 4,
+      "claims": 12,
+      "supported": 9,
+      "unsupported": 3,
+      "valid_citations": 12,
+      "introduced_unsupported": 0,
+      "new_facts": 0,
+      "selected_repairs": 0,
+      "accepted_repairs": 0,
+      "accepted_nonreference_repairs": 0,
+      "generation_failed": 0,
+      "generation_seconds_shared": 169.89343469997402,
+      "cfr": 0.2857142857142857,
+      "ucr": 0.25,
+      "csa": 0.75,
+      "citation_validity": 1.0
+    },
+    "s1": {
+      "facts": 14,
+      "covered": 6,
+      "claims": 18,
+      "supported": 18,
+      "unsupported": 0,
+      "valid_citations": 18,
+      "introduced_unsupported": 0,
+      "new_facts": 0,
+      "selected_repairs": 0,
+      "accepted_repairs": 0,
+      "accepted_nonreference_repairs": 0,
+      "generation_failed": 0,
+      "generation_seconds_shared": 187.27860149997286,
+      "cfr": 0.42857142857142855,
+      "ucr": 0.0,
+      "csa": 1.0,
+      "citation_validity": 1.0
+    },
+    "s1-S2": {
+      "facts": 14,
+      "covered": 6,
+      "claims": 18,
+      "supported": 18,
+      "unsupported": 0,
+      "valid_citations": 18,
+      "introduced_unsupported": 0,
+      "new_facts": 0,
+      "selected_repairs": 0,
+      "accepted_repairs": 0,
+      "accepted_nonreference_repairs": 0,
+      "generation_failed": 0,
+      "generation_seconds_shared": 187.27860149997286,
+      "cfr": 0.42857142857142855,
+      "ucr": 0.0,
+      "csa": 1.0,
+      "citation_validity": 1.0
+    },
+    "s1-S3-base2": {
+      "facts": 14,
+      "covered": 6,
+      "claims": 26,
+      "supported": 26,
+      "unsupported": 0,
+      "valid_citations": 26,
+      "introduced_unsupported": 0,
+      "new_facts": 0,
+      "selected_repairs": 8,
+      "accepted_repairs": 8,
+      "accepted_nonreference_repairs": 8,
+      "generation_failed": 0,
+      "generation_seconds_shared": 187.27860149997286,
+      "cfr": 0.42857142857142855,
+      "ucr": 0.0,
+      "csa": 1.0,
+      "citation_validity": 1.0
+    },
+    "s1-S3-role2": {
+      "facts": 14,
+      "covered": 6,
+      "claims": 26,
+      "supported": 26,
+      "unsupported": 0,
+      "valid_citations": 26,
+      "introduced_unsupported": 0,
+      "new_facts": 0,
+      "selected_repairs": 8,
+      "accepted_repairs": 8,
+      "accepted_nonreference_repairs": 8,
+      "generation_failed": 0,
+      "generation_seconds_shared": 187.27860149997286,
+      "cfr": 0.42857142857142855,
+      "ucr": 0.0,
+      "csa": 1.0,
+      "citation_validity": 1.0
+    },
+    "s1-S3-novel2": {
+      "facts": 14,
+      "covered": 10,
+      "claims": 26,
+      "supported": 26,
+      "unsupported": 0,
+      "valid_citations": 26,
+      "introduced_unsupported": 0,
+      "new_facts": 4,
+      "selected_repairs": 8,
+      "accepted_repairs": 8,
+      "accepted_nonreference_repairs": 4,
+      "generation_failed": 0,
+      "generation_seconds_shared": 187.27860149997286,
+      "cfr": 0.7142857142857143,
+      "ucr": 0.0,
+      "csa": 1.0,
+      "citation_validity": 1.0
+    },
+    "s1-S3-novel4": {
+      "facts": 14,
+      "covered": 14,
+      "claims": 32,
+      "supported": 32,
+      "unsupported": 0,
+      "valid_citations": 32,
+      "introduced_unsupported": 0,
+      "new_facts": 8,
+      "selected_repairs": 14,
+      "accepted_repairs": 14,
+      "accepted_nonreference_repairs": 6,
+      "generation_failed": 0,
+      "generation_seconds_shared": 187.27860149997286,
+      "cfr": 1.0,
+      "ucr": 0.0,
+      "csa": 1.0,
+      "citation_validity": 1.0
+    },
+    "s1-S3-novel6": {
+      "facts": 14,
+      "covered": 14,
+      "claims": 36,
+      "supported": 36,
+      "unsupported": 0,
+      "valid_citations": 36,
+      "introduced_unsupported": 0,
+      "new_facts": 8,
+      "selected_repairs": 18,
+      "accepted_repairs": 18,
+      "accepted_nonreference_repairs": 10,
+      "generation_failed": 0,
+      "generation_seconds_shared": 187.27860149997286,
+      "cfr": 1.0,
+      "ucr": 0.0,
+      "csa": 1.0,
+      "citation_validity": 1.0
+    }
+  },
+  "resources": {
+    "generator": {
+      "s0": {
+        "attempted": 4,
+        "parsed": 4,
+        "p50_seconds": 40.859842549980385,
+        "p95_seconds": 48.275913895020494,
+        "prompt_tokens": 2846,
+        "output_tokens": 1928,
+        "evidence_members": 12
+      },
+      "s1": {
+        "attempted": 4,
+        "parsed": 4,
+        "p50_seconds": 46.046367849980015,
+        "p95_seconds": 66.10008902503759,
+        "prompt_tokens": 6923,
+        "output_tokens": 1928,
+        "evidence_members": 46
+      }
+    },
+    "generation_memory": {
+      "boundary": "worker_tree_plus_ollama_roots_and_descendants_excludes_api_ui_siblings_os_vm",
+      "sample_interval_seconds": 0.05,
+      "sample_count": 2903,
+      "observed_pids": [
+        1564,
+        2600,
+        3552,
+        4088,
+        4164,
+        4480,
+        5424,
+        8208,
+        10208,
+        11856,
+        13136,
+        14976,
+        16228,
+        16380,
+        16848,
+        18468,
+        22040,
+        24284,
+        25612,
+        25664,
+        25792,
+        26284,
+        26520,
+        26808,
+        27820,
+        27832,
+        28544,
+        29888,
+        30244,
+        31156,
+        31484,
+        31732,
+        32692,
+        32792,
+        32824,
+        32908,
+        32940,
+        33064,
+        33160,
+        33164,
+        33512,
+        33548,
+        33640,
+        33688
+      ],
+      "poll_errors": 8,
+      "baseline_rss_bytes": 181862400,
+      "peak_combined_rss_bytes": 5502500864,
+      "deployed_combined_ram_gate": "NOT_MEASURED"
+    },
+    "scoring": {
+      "memory": {
+        "boundary": "worker_tree_plus_ollama_roots_and_descendants_excludes_api_ui_siblings_os_vm",
+        "sample_interval_seconds": 0.05,
+        "sample_count": 452,
+        "observed_pids": [
+          1564,
+          5424,
+          17620,
+          25612
+        ],
+        "poll_errors": 0,
+        "baseline_rss_bytes": 184000512,
+        "peak_combined_rss_bytes": 1653174272,
+        "deployed_combined_ram_gate": "NOT_MEASURED"
+      },
+      "nli_median_seconds": 0.13352360000135377
+    }
+  },
+  "files_sha256": {
+    "generation": "c9f36c8b60fce0562d4a0b2c4a1911ee53149006854d793edabd0c5891333f7b",
+    "scoring": "0d2215b92d8aa25b58b6dd5aac5d27bb4d6dfafe5c3b4bc3f9f3dfcd7186edd2",
+    "design": "d0142567b4c92b1a2e82c7541d36dccd9285bc2f8a561d0e581f2773c3fa149f"
+  }
+}

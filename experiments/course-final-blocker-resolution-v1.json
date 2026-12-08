@@ -1,0 +1,3091 @@
+{
+  "schema": "egis-course-final-blocker-resolution-v1",
+  "gate_a": {
+    "status": "FAIL",
+    "disposition": "BLOCKED_BY_VERIFIABLE_CONSTRAINT",
+    "path": "PATH_B_SELECTION_ONLY_INTAKE_REQUIRED",
+    "fresh_groups": 0,
+    "inventory_sha256": "e9afae1a2d67a2c497217b1e0cccb6892f31b5f0e3d2557cdbfedbc63ee5d877",
+    "source_routes_receipt": "source-routes.json",
+    "primary_blocker": "P1"
+  },
+  "workstreams": {
+    "P0": {
+      "priority": "P0",
+      "parent_phase": 0,
+      "dependencies": [],
+      "status": "VERIFIED",
+      "root_cause": "Archived checkpoint could be stale.",
+      "action": "Rebuild inventory/aggregate/V2 receipt",
+      "acceptance_criterion": "Exact output pins and 43/59 IDs",
+      "artifact_or_receipt": "historical-v6-recount.json",
+      "remaining_blocker": null,
+      "next_executable_action": "Rerun the same re-audit after an authorized input change.",
+      "retry_history": []
+    },
+    "P1": {
+      "priority": "P0",
+      "parent_phase": 1,
+      "dependencies": [
+        "P0"
+      ],
+      "status": "BLOCKED_EXTERNAL",
+      "root_cause": "No role-cleared triaged selection population.",
+      "action": "Recover existing grants and preflight whole components",
+      "acceptance_criterion": "Independent eligible source components with receipts",
+      "artifact_or_receipt": "source-routes.json",
+      "remaining_blocker": "Export, provenance, use rights and custody",
+      "next_executable_action": "Run Path B intake against pinned metadata.",
+      "retry_history": []
+    },
+    "P2": {
+      "priority": "P0",
+      "parent_phase": 2,
+      "dependencies": [
+        "P1"
+      ],
+      "status": "NOT RUN",
+      "root_cause": "No admitted selection incident evidence.",
+      "action": "Separate source-first references and blind model inputs",
+      "acceptance_criterion": "Approved S/C/I provenance and pre-score seal",
+      "artifact_or_receipt": null,
+      "remaining_blocker": "No selection-only inputs",
+      "next_executable_action": "Build proposer queue only after intake and role lock.",
+      "retry_history": []
+    },
+    "P3": {
+      "priority": "P1",
+      "parent_phase": 3,
+      "dependencies": [
+        "P1",
+        "P2"
+      ],
+      "status": "DEVELOPMENT_ONLY",
+      "root_cause": "Coverage and alignment not validated on fresh data.",
+      "action": "Keep V6 and exact controls without adding a tuned verifier",
+      "acceptance_criterion": "Bounded witness coverage and no new false S/C",
+      "artifact_or_receipt": "experiments/course-integrated-hybrid-final-results-v1.json",
+      "remaining_blocker": "No independent development or selection roster",
+      "next_executable_action": "Evaluate the integrated controls on allowed data.",
+      "retry_history": []
+    },
+    "P4": {
+      "priority": "P1",
+      "parent_phase": 4,
+      "dependencies": [
+        "P2",
+        "P3"
+      ],
+      "status": "NO_FIT",
+      "root_cause": "No lineage-safe calibration or adaptation validation.",
+      "action": "Measure pinned backend batch/decision parity independently",
+      "acceptance_criterion": "Actual ML parity; no claim of a validated fit",
+      "artifact_or_receipt": "development-model-batch-01/manifest.json",
+      "remaining_blocker": "No disjoint tuning population",
+      "next_executable_action": "Lock any new fit budget before scoring.",
+      "retry_history": []
+    },
+    "P5": {
+      "priority": "P0",
+      "parent_phase": 5,
+      "dependencies": [
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "status": "NOT RUN",
+      "root_cause": "No eligible grouped scores.",
+      "action": "Keep candidate and freeze null",
+      "acceptance_criterion": "Prespecified matched utility and immutable freeze",
+      "artifact_or_receipt": null,
+      "remaining_blocker": "Gate A",
+      "next_executable_action": "Compare eligible candidates on the pre-sealed selection roster.",
+      "retry_history": []
+    },
+    "P6": {
+      "priority": "P1",
+      "parent_phase": 6,
+      "dependencies": [
+        "P5"
+      ],
+      "status": "NOT RUN",
+      "root_cause": "No frozen candidate.",
+      "action": "Separate historical replay recount from candidate RQ1",
+      "acceptance_criterion": "All nine rosters and Semantic-Hard-60 on the candidate",
+      "artifact_or_receipt": "historical-v2-recount.json",
+      "remaining_blocker": "No freeze",
+      "next_executable_action": "Replay exact locked inputs after freeze.",
+      "retry_history": []
+    },
+    "P7": {
+      "priority": "P1",
+      "parent_phase": 7,
+      "dependencies": [
+        "P5"
+      ],
+      "status": "NOT RUN",
+      "root_cause": "No frozen candidate.",
+      "action": "Recount prior 10+4 exact forks only",
+      "acceptance_criterion": "Candidate-specific compatibility, CFR/UCR/CSA and scope",
+      "artifact_or_receipt": "historical-v2-recount.json",
+      "remaining_blocker": "No freeze",
+      "next_executable_action": "Replay the exact S2 forks after freeze.",
+      "retry_history": []
+    },
+    "P8": {
+      "priority": "P1",
+      "parent_phase": 8,
+      "dependencies": [
+        "P5"
+      ],
+      "status": "PARTIAL",
+      "root_cause": "No frozen candidate and therefore no acceptance runtime.",
+      "action": "Run software suites and an actual supervised NLI-only engineering probe",
+      "acceptance_criterion": "Separate technical and candidate receipts",
+      "artifact_or_receipt": "development-model-batch-01/manifest.json",
+      "remaining_blocker": "No freeze for Qwen/API/UI, worker acceptance and profiling",
+      "next_executable_action": "Run selected-candidate integration only after freeze.",
+      "retry_history": []
+    },
+    "P9": {
+      "priority": "P1",
+      "parent_phase": 9,
+      "dependencies": [
+        "P1",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "status": "PARTIAL",
+      "root_cause": "Gate A and candidate-specific evidence absent.",
+      "action": "Audit every gate and limitation without inheriting results",
+      "acceptance_criterion": "59 unchanged gates and 43 tracked limitations",
+      "artifact_or_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "remaining_blocker": "Actual candidate evidence",
+      "next_executable_action": "Revalidate affected gates against exact new receipts.",
+      "retry_history": []
+    }
+  },
+  "source_routes": {
+    "schema": "egis-course-path-b-route-evidence-v1",
+    "admitted_groups": 0,
+    "new_artifact_downloads": 0,
+    "new_admitted_bundles": 0,
+    "new_annotation_references": 0,
+    "checked_routes": [
+      {
+        "id": "offline-exports",
+        "status": "MISSING_QUALIFIED_INPUT",
+        "observation": "Development custody had no intake-named selection-only/admission or scoped-export receipt; the Phase 5 eligibility registry listed zero eligible components and bundles. This is not a claim about all owner-controlled storage.",
+        "receipt_sha256": "92b41dee9a5ec78977f164ccb0f05db090492ca4dd51e3e8deb43f78f1383d9f",
+        "next": "Owner supplies the exact already-triaged offline exports, selection-only grant, exact membership and source/run/clock/privacy receipts."
+      },
+      {
+        "id": "botsv3",
+        "status": "HOLD_AUTHENTICATED_EXPORT_AND_LINEAGE",
+        "observation": "Existing archive re-hashed without extraction; 335251397 bytes. No existing SSH client, configured alias file or agent socket in this session; no credentials read/guessed and no authentication attempted. Native export in bound receipt is NOT_RUN. Whole archive is one conservative lineage, not enough by itself.",
+        "artifact_sha256": "734b7af174347a1c0bda8bec4ed5d2e073c6075d98ff07cafac55c75b5153df1",
+        "receipt_sha256": "d3ed41ec51faf90924eb1b3894ed8769e3f5c7eecb3349c393859c869723310c",
+        "next": "Use existing grant. Owner supplies a scoped native offline export or authenticated guest route; record sensor/run/clock/tenant, source membership and exposure before admission."
+      },
+      {
+        "id": "iot23-ctu34-1",
+        "status": "ACQUIRED_QUARANTINE_ONLY",
+        "observation": "Existing Phase 5 GET receipt: 2926718 bytes, HOLD; no new payload transfer or content inspection. Exact standalone rights differ from tarball metadata; clock/sensor and triaged membership unverified. One capture.",
+        "artifact_sha256": "d69e49b2aae8c1bd33286936531658202dec47d989f0439bad3f8be180467a6e",
+        "receipt_sha256": "c19d69c447bd41ef3b8e78eab35fe4fd49fc84fba9a271c9a7b247ebebaf1a75",
+        "next": "Obtain publisher confirmation of rights to use this exact standalone file, then selection-use, custody/privacy and incident membership clearance; do not reacquire."
+      },
+      {
+        "id": "cyber-czech-kypo-winlog",
+        "status": "ACQUIRED_QUARANTINE_ONLY",
+        "observation": "Existing Phase 5 GET receipt: 73135303 bytes; exact listed object Zenodo 3746129 CC BY 4.0. Later full EOF pass and delegated reviews provide observation QA only (11 accepted source observations; no admitted incident). One exercise across two days, not two runs.",
+        "artifact_sha256": "02f03503981149cfde1635e43b1da024ab9ede27294a9be96783ba32a21c3771",
+        "receipt_sha256": "1c676c9491fc2c4a3fe0f41608a7e4404798c40e2283d4d8edcf74f5e5d2e9ec",
+        "next": "Obtain selection-only admission for exact reviewed triage, sender/sensor/tenant and clock mapping, membership, privacy and independent exposure audit."
+      },
+      {
+        "id": "splunk-nvm",
+        "status": "HOLD_UNACQUIRED",
+        "observation": "Only pinned LFS metadata is available for a 255780-byte custom-generated flow object; no source-specific selection/custody grant or original run/triage attestation.",
+        "artifact_sha256": "ee31bebad80056a8ffc9c289f85c852a437c7bbee21f495e7507926c01f9c4cb",
+        "next": "Require artifact-specific use/custody and original run/incident provenance before fetching."
+      },
+      {
+        "id": "otrf-o5",
+        "status": "HOLD_RAW_NOT_READ",
+        "observation": "Rights/custody, release and collection lineage not resolved; no raw opened.",
+        "next": "Keep raw held; only reopen exact source metadata after rights/custody and lineage disposition."
+      },
+      {
+        "id": "d-026",
+        "status": "HOLD_RAW_NOT_READ",
+        "observation": "A17/A18 continuity and activation unresolved; A14 exact membership and review missing.",
+        "next": "Resolve source-specific continuity/disposition, not an automatic selection route."
+      },
+      {
+        "id": "pds-s04-s09",
+        "status": "HOLD_INCOMPLETE_NOT_FRESH",
+        "observation": "S04 lacks required modality; S09 lacks reviewed cross-file temporal membership; existing PDS01_ALL is train-designated and exposed.",
+        "next": "May address development completeness separately; do not assume either is an independent selection source."
+      },
+      {
+        "id": "socbed-dataset-d",
+        "status": "NOT_ELIGIBLE",
+        "observation": "All 40 admitted SOCBED iterations appear in the exposed Controlled-200; shared template. PDS-01 10 scopes are train-designated; Dataset D has 28 records, train-only or HOLD without original-run proof.",
+        "next": "Keep diagnostics and training roles immutable."
+      },
+      {
+        "id": "unb-cicids2017-generated-flows",
+        "status": "METADATA_ONLY_LEAD_NOT_ADMITTED",
+        "observation": "Official UNB publisher page returned HTTP 200; license section expressly lists GeneratedLabelledFlows.zip for research with citation. HTTPS HEAD to corresponding filename redirects to UNB dataset index (302); no exact bytes/checksum, closed run/tenant membership or selection-custody clearance. Network-only, not a Windows witness replacement.",
+        "publisher": "https://www.unb.ca/cic/datasets/ids-2017.html",
+        "artifact_head": "https://cicresearch.ca/CICDataset/CIC-IDS-2017/GeneratedLabelledFlows.zip",
+        "next": "Obtain an exact official distribution identity and source-triage/membership/provenance; no payload fetched."
+      }
+    ],
+    "overlap": {
+      "admitted_scope_exact_evidence_id_overlap": 0,
+      "authorized_incoming_overlap": "NOT RUN_NO_INPUT",
+      "lexical_near_duplicate": "NOT RUN_NO_INPUT",
+      "semantic_near_duplicate": "NOT RUN_NO_INPUT",
+      "reserved_custodian_check": "NOT RUN_NO_INPUT"
+    },
+    "restriction": "No change to role, training, protected populations, Environment B, or deployment. SHA pins identify local copies, not authority."
+  },
+  "intake_preflight": {
+    "status": "HOLD",
+    "components": [],
+    "gate_a_credit": false,
+    "pending_checks": [
+      "source_admission_custody_membership_tenant_clock",
+      "catalog_coverage_and_reserved_custodian_clearance",
+      "lexical_and_semantic_near_duplicate_review",
+      "role_lock_reviewed_reference_provenance_and_class_coverage",
+      "approved_grouped_protocol_and_prescore_seal"
+    ],
+    "input_sha256": {
+      "incoming": "1798479d1257dd860c0a5ecf3e18b8a42e07e857692eaa1362c6ce212bc7ae4e",
+      "catalog": "06df6036698560dc0a5027bde62450405d540b61cb21cc728f7da4e9c1a07b13"
+    }
+  },
+  "training": {
+    "manifest_sha256": "29f0767665d7501e025ac609ea69d8f765d00fa3989e24ec818934e7446ff56a",
+    "pairs_sha256": "2d608f12f4e3b34440c80944e49ca4fb3d61375023a4f80307872d513c122b6d",
+    "count": 1335,
+    "class_counts": {
+      "supported": 528,
+      "contradicted": 451,
+      "insufficient": 356
+    },
+    "independent_training_groups": null,
+    "recorded_lineage_components": {
+      "DEVELOPMENT_UNRESOLVED_ALL": 1335
+    },
+    "rows_with_source_scope": 1335,
+    "source_scope_count": 41,
+    "dataset_expansion": false,
+    "fit_fields": [
+      "premise",
+      "claim",
+      "label target only"
+    ],
+    "new_training": "NOT RUN",
+    "rows_added": 0,
+    "adaptation": "NOT RUN",
+    "fitted_calibration": "NOT RUN"
+  },
+  "selected_candidate": null,
+  "frozen_candidate": null,
+  "software_only": {
+    "focused": {
+      "status": "PASS",
+      "tests": 45,
+      "seconds": 0.372,
+      "exit_code": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log_sha256": "2b6240a05f015a6195933dd6610f31aee629310a34c91503ae6997e6a3b7967d"
+    },
+    "security": {
+      "status": "PASS",
+      "tests": 49,
+      "seconds": 34.295,
+      "exit_code": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log_sha256": "dcc0688da52dfeb59f2ea2843526090dbbc9c568a60b1e02b67cbdc2d34538f6"
+    },
+    "full": {
+      "status": "PASS",
+      "tests": 1066,
+      "seconds": 201.039,
+      "exit_code": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log_sha256": "27a9e8e339b7c0ab1a2ab727040f884252bfb76d94e55c932424f2e77da43ef8"
+    }
+  },
+  "development_model_probe": {
+    "scope": "AUTHORED_TECHNICAL_PROBE_ONLY_NO_CANDIDATE_CREDIT",
+    "cold_load_seconds": 20.210254599980544,
+    "supervised_wall_seconds": 26.253598599985708,
+    "worker_sampled_rss_max_bytes": 1047437312,
+    "max_abs_probability_delta": 1.7881393432617188e-07,
+    "decision_parity": true,
+    "parity_pass": true,
+    "diagnostic_latency": {
+      "1": {
+        "n": 6,
+        "median_seconds": 0.15709744999185205,
+        "max_seconds": 0.20916580001357943
+      },
+      "4": {
+        "n": 6,
+        "median_seconds": 0.3031262500153389,
+        "max_seconds": 0.3225016999640502
+      }
+    },
+    "batches": 12,
+    "actual_pairs": 30,
+    "exit_code": 0,
+    "manifest_sha256": "b0526a832ed8c2b55342667526479711ae8b4114134d52d130a541247c7ec5cc"
+  },
+  "historical_v2_counts": {
+    "FAIL": 16,
+    "PASS": 40,
+    "NOT RUN": 3
+  },
+  "candidate_gate_counts": {
+    "PASS": 0,
+    "FAIL": 0,
+    "NOT RUN": 59
+  },
+  "acceptance_gates": {
+    "challenge_accuracy": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.9,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.35119047619047616,
+        "status": "FAIL",
+        "target": 0.9
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "challenge_full_class_macro_f1": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.9,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.20282741519032643,
+        "status": "FAIL",
+        "target": 0.9
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "challenge_supported_precision": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.95,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.95
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "challenge_supported_recall": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.9,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.05357142857142857,
+        "status": "FAIL",
+        "target": 0.9
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "challenge_contradicted_recall": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.8,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "FAIL",
+        "target": 0.8
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "challenge_insufficient_recall": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.8,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.8
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "challenge_fsr": {
+      "group": "frozen-model",
+      "operator": "<",
+      "target": 0.05,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "PASS",
+        "target": 0.05
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "weak150_supported_recall": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.83,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.36,
+        "status": "FAIL",
+        "target": 0.83
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "weak150_full_class_macro_f1": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.897,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.5561932089909134,
+        "status": "FAIL",
+        "target": 0.897
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "natural36_supported_recall": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.757,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.3333333333333333,
+        "status": "FAIL",
+        "target": 0.757
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "natural36_fsr": {
+      "group": "frozen-model",
+      "operator": "<",
+      "target": 0.05,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "PASS",
+        "target": 0.05
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "natural18_supported_recall": {
+      "group": "frozen-model",
+      "operator": ">=",
+      "target": 0.95,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.95
+      },
+      "limitations": [
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L13",
+        "L26",
+        "L32"
+      ]
+    },
+    "semantic_hard_full_class_macro_f1": {
+      "group": "owner-objective",
+      "operator": ">=",
+      "target": 0.8,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.16666666666666666,
+        "status": "FAIL",
+        "target": 0.8
+      },
+      "limitations": [
+        "L05",
+        "L07",
+        "L08",
+        "L09",
+        "L12",
+        "L17"
+      ]
+    },
+    "semantic_hard_supported_recall": {
+      "group": "owner-objective",
+      "operator": ">=",
+      "target": 0.8,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "FAIL",
+        "target": 0.8
+      },
+      "limitations": [
+        "L05",
+        "L07",
+        "L08",
+        "L09",
+        "L12",
+        "L17"
+      ]
+    },
+    "semantic_hard_contradicted_recall": {
+      "group": "owner-objective",
+      "operator": ">=",
+      "target": 0.8,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "FAIL",
+        "target": 0.8
+      },
+      "limitations": [
+        "L05",
+        "L07",
+        "L08",
+        "L09",
+        "L12",
+        "L17"
+      ]
+    },
+    "order_probe_supported_recall": {
+      "group": "owner-objective",
+      "operator": ">=",
+      "target": 0.9,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "FAIL",
+        "target": 0.9
+      },
+      "limitations": [
+        "L05",
+        "L07",
+        "L08",
+        "L09",
+        "L12",
+        "L17"
+      ]
+    },
+    "order_probe_contradicted_recall": {
+      "group": "owner-objective",
+      "operator": ">=",
+      "target": 0.8,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "FAIL",
+        "target": 0.8
+      },
+      "limitations": [
+        "L05",
+        "L07",
+        "L08",
+        "L09",
+        "L12",
+        "L17"
+      ]
+    },
+    "order_probe_supported_correct": {
+      "group": "owner-objective",
+      "operator": ">=",
+      "target": 15,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "FAIL",
+        "target": 15
+      },
+      "limitations": [
+        "L05",
+        "L07",
+        "L08",
+        "L09",
+        "L12",
+        "L17"
+      ]
+    },
+    "order_probe_contradicted_correct": {
+      "group": "owner-objective",
+      "operator": ">=",
+      "target": 13,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "FAIL",
+        "target": 13
+      },
+      "limitations": [
+        "L05",
+        "L07",
+        "L08",
+        "L09",
+        "L12",
+        "L17"
+      ]
+    },
+    "contribution_vs_strong-rules": {
+      "group": "useful-ml",
+      "operator": ">",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 3,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L02",
+        "L03",
+        "L04",
+        "L19",
+        "L20",
+        "L21",
+        "L22",
+        "L25",
+        "L26",
+        "L30"
+      ]
+    },
+    "contribution_vs_legacy-source-gate": {
+      "group": "useful-ml",
+      "operator": ">",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": -97,
+        "status": "FAIL",
+        "target": 0
+      },
+      "limitations": [
+        "L02",
+        "L03",
+        "L04",
+        "L19",
+        "L20",
+        "L21",
+        "L22",
+        "L25",
+        "L26",
+        "L30"
+      ]
+    },
+    "contribution_vs_anchor-without-model": {
+      "group": "useful-ml",
+      "operator": ">",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 3,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L02",
+        "L03",
+        "L04",
+        "L19",
+        "L20",
+        "L21",
+        "L22",
+        "L25",
+        "L26",
+        "L30"
+      ]
+    },
+    "hybrid_vs_matched_ml_full_class_macro_f1": {
+      "group": "descriptive-h1",
+      "operator": ">",
+      "target": null,
+      "target_basis": "EXACT_MATCHED_ML_SAME_ROSTER",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.20282741519032643,
+        "status": "FAIL",
+        "target": 0.8900163666121114
+      },
+      "limitations": [
+        "L05",
+        "L06",
+        "L19",
+        "L23",
+        "L24",
+        "L25",
+        "L26",
+        "L31",
+        "L32"
+      ]
+    },
+    "hybrid_vs_matched_ml_supported_precision": {
+      "group": "descriptive-h1",
+      "operator": ">",
+      "target": null,
+      "target_basis": "EXACT_MATCHED_ML_SAME_ROSTER",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.7567567567567568
+      },
+      "limitations": [
+        "L05",
+        "L06",
+        "L19",
+        "L23",
+        "L24",
+        "L25",
+        "L26",
+        "L31",
+        "L32"
+      ]
+    },
+    "hybrid_vs_matched_ml_fsr": {
+      "group": "descriptive-h1",
+      "operator": "<",
+      "target": null,
+      "target_basis": "EXACT_MATCHED_ML_SAME_ROSTER",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "PASS",
+        "target": 0.16071428571428573
+      },
+      "limitations": [
+        "L05",
+        "L06",
+        "L19",
+        "L23",
+        "L24",
+        "L25",
+        "L26",
+        "L31",
+        "L32"
+      ]
+    },
+    "latest_cfr": {
+      "group": "rq2",
+      "operator": ">=",
+      "target": 0.9,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.9
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "latest_ucr": {
+      "group": "rq2",
+      "operator": "<",
+      "target": 0.05,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "PASS",
+        "target": 0.05
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "latest_csa": {
+      "group": "rq2",
+      "operator": ">=",
+      "target": 0.95,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.95
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "latest_citation_validity": {
+      "group": "rq2",
+      "operator": "=",
+      "target": 1.0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 1.0
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "latest_introduced_unsupported": {
+      "group": "rq2",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "latest_exact_s2_forks": {
+      "group": "rq2",
+      "operator": "=",
+      "target": 10,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 10,
+        "status": "PASS",
+        "target": 10
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "historical_cfr": {
+      "group": "rq2",
+      "operator": ">=",
+      "target": 0.9,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.9
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "historical_ucr": {
+      "group": "rq2",
+      "operator": "<",
+      "target": 0.05,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "PASS",
+        "target": 0.05
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "historical_csa": {
+      "group": "rq2",
+      "operator": ">=",
+      "target": 0.95,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.95
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "historical_citation_validity": {
+      "group": "rq2",
+      "operator": "=",
+      "target": 1.0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 1.0
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "historical_introduced_unsupported": {
+      "group": "rq2",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "historical_exact_s2_forks": {
+      "group": "rq2",
+      "operator": "=",
+      "target": 4,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 4,
+        "status": "PASS",
+        "target": 4
+      },
+      "limitations": [
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38"
+      ]
+    },
+    "technical_failure": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L39",
+        "L41"
+      ]
+    },
+    "scope_failure": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L27",
+        "L33",
+        "L41"
+      ]
+    },
+    "dataset_population_fixed": {
+      "group": "engineering",
+      "operator": "=",
+      "target": true,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": true,
+        "status": "PASS",
+        "target": true
+      },
+      "limitations": [
+        "L27",
+        "L29",
+        "L31"
+      ]
+    },
+    "dataset_exact_development_overlap": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L23",
+        "L29",
+        "L30",
+        "L31"
+      ]
+    },
+    "deployment_lock": {
+      "group": "engineering",
+      "operator": "=",
+      "target": "0c4a440177173b6e8e7e1b0c643a0f7115b80faf384b36f1d3e196f5fce76ba4",
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": "0c4a440177173b6e8e7e1b0c643a0f7115b80faf384b36f1d3e196f5fce76ba4",
+        "status": "PASS",
+        "target": "0c4a440177173b6e8e7e1b0c643a0f7115b80faf384b36f1d3e196f5fce76ba4"
+      },
+      "limitations": [
+        "L41",
+        "L43"
+      ]
+    },
+    "paired_feature_parity": {
+      "group": "engineering",
+      "operator": "=",
+      "target": true,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": true,
+        "status": "PASS",
+        "target": true
+      },
+      "limitations": [
+        "L19",
+        "L30"
+      ]
+    },
+    "actual_fixed_training_rows": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 1335,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1335,
+        "status": "PASS",
+        "target": 1335
+      },
+      "limitations": [
+        "L27",
+        "L28"
+      ]
+    },
+    "actual_offline_smoke": {
+      "group": "engineering",
+      "operator": "=",
+      "target": "PASS_ACTUAL_MODELS_SYNTHETIC_SOURCE",
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": null,
+        "status": "NOT RUN",
+        "target": "PASS_ACTUAL_MODELS_SYNTHETIC_SOURCE"
+      },
+      "limitations": [
+        "L35",
+        "L39",
+        "L41",
+        "L43"
+      ]
+    },
+    "retrieval_scope_violations": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L33",
+        "L41"
+      ]
+    },
+    "retrieval_fields_truncated": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L33",
+        "L34"
+      ]
+    },
+    "offline_runtime_within_supervised_worker_limits": {
+      "group": "engineering",
+      "operator": "=",
+      "target": "PASS_ACTUAL_MODELS_SYNTHETIC_SOURCE",
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": null,
+        "status": "NOT RUN",
+        "target": "PASS_ACTUAL_MODELS_SYNTHETIC_SOURCE"
+      },
+      "limitations": [
+        "L39",
+        "L40",
+        "L43"
+      ]
+    },
+    "runtime_profile_measured_batches": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 12,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": null,
+        "status": "NOT RUN",
+        "target": 12
+      },
+      "limitations": [
+        "L40",
+        "L43"
+      ]
+    },
+    "focused": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L41"
+      ]
+    },
+    "full": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L41"
+      ]
+    },
+    "security": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L41"
+      ]
+    },
+    "reproducibility": {
+      "group": "engineering",
+      "operator": "=",
+      "target": 0,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0,
+        "status": "PASS",
+        "target": 0
+      },
+      "limitations": [
+        "L42"
+      ]
+    },
+    "controlled200_full_class_macro_f1": {
+      "group": "controlled-200",
+      "operator": ">=",
+      "target": 0.95,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.95
+      },
+      "limitations": [
+        "L02",
+        "L06",
+        "L07",
+        "L10",
+        "L11",
+        "L14",
+        "L15",
+        "L16",
+        "L17",
+        "L18",
+        "L25"
+      ]
+    },
+    "controlled200_supported_recall": {
+      "group": "controlled-200",
+      "operator": ">=",
+      "target": 0.95,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.95
+      },
+      "limitations": [
+        "L02",
+        "L06",
+        "L07",
+        "L10",
+        "L11",
+        "L14",
+        "L15",
+        "L16",
+        "L17",
+        "L18",
+        "L25"
+      ]
+    },
+    "controlled200_contradicted_recall": {
+      "group": "controlled-200",
+      "operator": ">=",
+      "target": 0.95,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.95
+      },
+      "limitations": [
+        "L02",
+        "L06",
+        "L07",
+        "L10",
+        "L11",
+        "L14",
+        "L15",
+        "L16",
+        "L17",
+        "L18",
+        "L25"
+      ]
+    },
+    "controlled200_insufficient_recall": {
+      "group": "controlled-200",
+      "operator": ">=",
+      "target": 0.95,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 1.0,
+        "status": "PASS",
+        "target": 0.95
+      },
+      "limitations": [
+        "L02",
+        "L06",
+        "L07",
+        "L10",
+        "L11",
+        "L14",
+        "L15",
+        "L16",
+        "L17",
+        "L18",
+        "L25"
+      ]
+    },
+    "controlled200_fsr": {
+      "group": "controlled-200",
+      "operator": "<",
+      "target": 0.05,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "PASS",
+        "target": 0.05
+      },
+      "limitations": [
+        "L02",
+        "L06",
+        "L07",
+        "L10",
+        "L11",
+        "L14",
+        "L15",
+        "L16",
+        "L17",
+        "L18",
+        "L25"
+      ]
+    },
+    "controlled200_false_contradiction_non_c": {
+      "group": "controlled-200",
+      "operator": "<",
+      "target": 0.05,
+      "target_basis": "UNCHANGED_GATE",
+      "observed": null,
+      "numerator": null,
+      "denominator": null,
+      "candidate_id": null,
+      "run_id": null,
+      "candidate_evidence": null,
+      "status": "NOT RUN",
+      "reason": "Gate A is FAIL; no candidate selected or frozen.",
+      "historical_v2": {
+        "observed": 0.0,
+        "status": "PASS",
+        "target": 0.05
+      },
+      "limitations": [
+        "L02",
+        "L06",
+        "L07",
+        "L10",
+        "L11",
+        "L14",
+        "L15",
+        "L16",
+        "L17",
+        "L18",
+        "L25"
+      ]
+    }
+  },
+  "limitation_status_counts": {
+    "PARTIALLY_RESOLVED": 29,
+    "UNRESOLVED": 4,
+    "RESOLVED": 5,
+    "BLOCKED_BY_DATA": 5
+  },
+  "limitations": {
+    "L01": {
+      "name": "Parser coverage",
+      "component": "parser",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Rigid syntax misses natural wording",
+      "criterion": "No coverage collapse",
+      "historical_evidence": "V6 keeps parser-unresolved distinct; 24/196 parser-unresolved. Coverage on Challenge still NOT RUN.",
+      "residual_risk": "Semantic vẫn sai khi tham chiếu hoặc nghĩa vụ chưa được ràng buộc.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "challenge_accuracy",
+        "challenge_full_class_macro_f1",
+        "challenge_supported_precision",
+        "challenge_supported_recall",
+        "challenge_contradicted_recall",
+        "challenge_insufficient_recall",
+        "challenge_fsr",
+        "weak150_supported_recall",
+        "weak150_full_class_macro_f1",
+        "natural36_supported_recall",
+        "natural36_fsr",
+        "natural18_supported_recall"
+      ]
+    },
+    "L02": {
+      "name": "Deterministic proof",
+      "component": "rules",
+      "source": "../docs/course-semantic-verification-2026-12-07.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Dropped legacy paths; word-set gate can misbind",
+      "criterion": "Strong exact matched comparator",
+      "historical_evidence": "Exact sound rules 180/196 with 0 false S/C in mechanism diagnostics; strong historical gate retained as an executable comparator, not a release proof.",
+      "residual_risk": "Chưa chứng minh khôi phục toàn bộ khả năng sound của gate lịch sử.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model",
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L03": {
+      "name": "ML veto",
+      "component": "fusion",
+      "source": "../docs/course-semantic-verification-2026-12-07.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Agreement veto discards previous directional decisions",
+      "criterion": "No sound proof veto",
+      "historical_evidence": "Focused test shows complete rules proof survives opposite NLI and a technical failure is flagged separately. Full candidate retrospective NOT RUN.",
+      "residual_risk": "Cần duy trì độ phủ proof và kiểm phản chứng theo nguồn.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model"
+      ]
+    },
+    "L04": {
+      "name": "Semantic fallback lockout",
+      "component": "fusion",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Parser and alignment conflated",
+      "criterion": "Semantic-hard objectives",
+      "historical_evidence": "Two parser-independent global views ran for all 196 claims; source-bound local allowed on 9, decisive on 4 with full premise and 8 with compact. Locator-only proposals not proofs.",
+      "residual_risk": "Các ngưỡng semantic-hard cần đánh giá riêng; hoạt động không đồng nghĩa đạt chất lượng.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model"
+      ]
+    },
+    "L05": {
+      "name": "Excessive abstention",
+      "component": "fusion",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "UNRESOLVED",
+      "status": "UNRESOLVED",
+      "cause_hypothesis": "Proof and fallback coverage inadequate",
+      "criterion": "S≥90%, C≥80%, I≥80%",
+      "historical_evidence": "V6 abstains on 10/67 S and 2/46 C in mixed exposed diagnostics. Historical Challenge and semantic-hard coverage for V6 NOT RUN.",
+      "residual_risk": "Không tăng recall bằng cách hạ tiêu chuẩn chứng cứ.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "challenge_accuracy",
+        "challenge_full_class_macro_f1",
+        "challenge_supported_precision",
+        "challenge_supported_recall",
+        "challenge_contradicted_recall",
+        "challenge_insufficient_recall",
+        "challenge_fsr",
+        "weak150_supported_recall",
+        "weak150_full_class_macro_f1",
+        "natural36_supported_recall",
+        "natural36_fsr",
+        "natural18_supported_recall",
+        "semantic_hard_full_class_macro_f1",
+        "semantic_hard_supported_recall",
+        "semantic_hard_contradicted_recall",
+        "order_probe_supported_recall",
+        "order_probe_contradicted_recall",
+        "order_probe_supported_correct",
+        "order_probe_contradicted_correct",
+        "hybrid_vs_matched_ml_full_class_macro_f1",
+        "hybrid_vs_matched_ml_supported_precision",
+        "hybrid_vs_matched_ml_fsr"
+      ]
+    },
+    "L06": {
+      "name": "False support",
+      "component": "fusion",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Semantic score without complete evidence",
+      "criterion": "FSR<5%, S precision≥95%",
+      "historical_evidence": "No false support in 129 non-S diagnostic pairs. Removing obligation completeness in an offline counterfactual introduces four; Controlled-200 not inherited.",
+      "residual_risk": "Còn false S với mismatch/thiếu một phần chứng cứ.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "challenge_accuracy",
+        "challenge_full_class_macro_f1",
+        "challenge_supported_precision",
+        "challenge_supported_recall",
+        "challenge_contradicted_recall",
+        "challenge_insufficient_recall",
+        "challenge_fsr",
+        "weak150_supported_recall",
+        "weak150_full_class_macro_f1",
+        "natural36_supported_recall",
+        "natural36_fsr",
+        "natural18_supported_recall",
+        "hybrid_vs_matched_ml_full_class_macro_f1",
+        "hybrid_vs_matched_ml_supported_precision",
+        "hybrid_vs_matched_ml_fsr",
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L07": {
+      "name": "False contradiction",
+      "component": "fusion",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Mismatched entity can look like refutation",
+      "criterion": "Report false C with C recall≥80%",
+      "historical_evidence": "No false contradiction in 150 non-C diagnostic pairs; completeness counterfactual introduces eight. Unrelated/different record and unsupported fields stay non-directional.",
+      "residual_risk": "Gắn C rõ vào refuting span; thiếu dữ liệu/mơ hồ không phải phủ định.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "challenge_accuracy",
+        "challenge_full_class_macro_f1",
+        "challenge_supported_precision",
+        "challenge_supported_recall",
+        "challenge_contradicted_recall",
+        "challenge_insufficient_recall",
+        "challenge_fsr",
+        "weak150_supported_recall",
+        "weak150_full_class_macro_f1",
+        "natural36_supported_recall",
+        "natural36_fsr",
+        "natural18_supported_recall",
+        "semantic_hard_full_class_macro_f1",
+        "semantic_hard_supported_recall",
+        "semantic_hard_contradicted_recall",
+        "order_probe_supported_recall",
+        "order_probe_contradicted_recall",
+        "order_probe_supported_correct",
+        "order_probe_contradicted_correct",
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L08": {
+      "name": "Temporal",
+      "component": "clock",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Narrow grammar and event/clock binding gaps",
+      "criterion": "≥15/16 S and ≥13/16 C",
+      "historical_evidence": "V6 clock mechanism 24/24 on its source-backed cohort; 36 paired correctness changes vs no-temporal. Order-32 NOT RUN.",
+      "residual_risk": "Còn thiếu bao phủ operand và diễn đạt gián tiếp.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "semantic_hard_full_class_macro_f1",
+        "semantic_hard_supported_recall",
+        "semantic_hard_contradicted_recall",
+        "order_probe_supported_recall",
+        "order_probe_contradicted_recall",
+        "order_probe_supported_correct",
+        "order_probe_contradicted_correct"
+      ]
+    },
+    "L09": {
+      "name": "Entity ambiguity",
+      "component": "roles",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Display-name collision",
+      "criterion": "No proof from ambiguous identity",
+      "historical_evidence": "Clock/host/source-reference binding verified by focused tests; 11 ambiguous traces overall. Natural identity across records still unverified on selected data.",
+      "residual_risk": "Mơ hồ vẫn có thể ảnh hưởng dự đoán ngữ nghĩa.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "semantic_hard_full_class_macro_f1",
+        "semantic_hard_supported_recall",
+        "semantic_hard_contradicted_recall",
+        "order_probe_supported_recall",
+        "order_probe_contradicted_recall",
+        "order_probe_supported_correct",
+        "order_probe_contradicted_correct"
+      ]
+    },
+    "L10": {
+      "name": "Parent/child",
+      "component": "roles",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Bag of words disregards owner order",
+      "criterion": "No ownership-transfer proof",
+      "historical_evidence": "Same-record requirement and existing role-specific field equality retained; full natural ownership coverage not established.",
+      "residual_risk": "Chưa bao phủ đề cập vai trò gián tiếp trong claim tự nhiên.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L11": {
+      "name": "Process/module",
+      "component": "roles",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Image and ImageLoaded can be conflated",
+      "criterion": "No false role transfer",
+      "historical_evidence": "Source event type and functional ownership are explicit; event existence alone does not establish added actor/action/outcome qualifiers.",
+      "residual_risk": "Bao phủ hữu hạn với thực thể và vai trò xác định được.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L12": {
+      "name": "Multi-evidence",
+      "component": "join",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Missing stable identity or conflicting observation",
+      "criterion": "No basename/zero-GUID join",
+      "historical_evidence": "Verified two distinct clock operands and no cross-record binding for same-record conjunction. Other multi-record natural inference unverified.",
+      "residual_risk": "Chưa giải đủ phản chứng nhiều bản ghi và quan hệ gián tiếp.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "semantic_hard_full_class_macro_f1",
+        "semantic_hard_supported_recall",
+        "semantic_hard_contradicted_recall",
+        "order_probe_supported_recall",
+        "order_probe_contradicted_recall",
+        "order_probe_supported_correct",
+        "order_probe_contradicted_correct"
+      ]
+    },
+    "L13": {
+      "name": "Natural paraphrases",
+      "component": "parser",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Templates don't transfer",
+      "criterion": "Natural36 S≥75.7%, FSR<5%",
+      "historical_evidence": "Pilot mechanism now 28/28, but full-local V6 loses four correct versus Grounding V2 in an older diagnostic; compact representation recovers four overall, not the same set. No fresh natural roster.",
+      "residual_risk": "Natural-36 phải đồng thời đạt S recall và FSR.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "challenge_accuracy",
+        "challenge_full_class_macro_f1",
+        "challenge_supported_precision",
+        "challenge_supported_recall",
+        "challenge_contradicted_recall",
+        "challenge_insufficient_recall",
+        "challenge_fsr",
+        "weak150_supported_recall",
+        "weak150_full_class_macro_f1",
+        "natural36_supported_recall",
+        "natural36_fsr",
+        "natural18_supported_recall"
+      ]
+    },
+    "L14": {
+      "name": "Complex predicates",
+      "component": "parser",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Extra constraints not checked",
+      "criterion": "No partial proof",
+      "historical_evidence": "Natural event observations and scoped speech-act alignment work on bounded classes. Complex unknown relations remain review cases.",
+      "residual_risk": "Cần evidence-span alignment có khả năng kiểm đủ các mệnh đề.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L15": {
+      "name": "Negation/modality",
+      "component": "parser",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Unclear polarity and scoped qualifiers",
+      "criterion": "No promotion of ambiguous claims",
+      "historical_evidence": "Typed role negation retained; speculative/modal cues do not gain permission. Broader natural modality NOT RUN.",
+      "residual_risk": "Cần thêm witness cho modality trong cách diễn đạt tự nhiên.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L16": {
+      "name": "Partial support",
+      "component": "rules",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "One matched field mistaken for all facts",
+      "criterion": "No partial proof",
+      "historical_evidence": "V2/V4 mixed conjunction tested using shared source record; counterfactual without completeness costs 11 net correctness. Controlled-200 NOT RUN.",
+      "residual_risk": "NLI câu toàn phần vẫn có nguy cơ chấm S khi thiếu một nghĩa vụ.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L17": {
+      "name": "Explicit refutation",
+      "component": "rules",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "V1 fallback excludes C",
+      "criterion": "C recall≥80%",
+      "historical_evidence": "Integrated 44/46 C on mixed diagnostic, with 0 false C. The two misses abstain; not a Challenge/Order-32 result.",
+      "residual_risk": "Cần tăng C recall mà không tăng false C.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "semantic_hard_full_class_macro_f1",
+        "semantic_hard_supported_recall",
+        "semantic_hard_contradicted_recall",
+        "order_probe_supported_recall",
+        "order_probe_contradicted_recall",
+        "order_probe_supported_correct",
+        "order_probe_contradicted_correct",
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L18": {
+      "name": "Evidence conflicts",
+      "component": "rules",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "First-match hides conflicts",
+      "criterion": "No conflicting proof",
+      "historical_evidence": "V2 conflict state retained; common source guard and incompatible clocks tested. Dedicated real conflict cohort not available.",
+      "residual_risk": "Chưa có bộ hiệu đính xung đột đa nguồn đủ rộng.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L19": {
+      "name": "Feature parity",
+      "component": "ML cache",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "RESOLVED",
+      "status": "RESOLVED",
+      "cause_hypothesis": "Prior cache representation not empirically verified",
+      "criterion": "Actual parity receipt",
+      "historical_evidence": "Model/tokenizer files are rehashed; shared inference/digests for both controls; training features unchanged and historical parity not re-run.",
+      "residual_risk": "Prior cache representation not empirically verified",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical matched features and V6 receipt independently recounted; no new candidate features.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model",
+        "hybrid_vs_matched_ml_full_class_macro_f1",
+        "hybrid_vs_matched_ml_supported_precision",
+        "hybrid_vs_matched_ml_fsr",
+        "paired_feature_parity"
+      ]
+    },
+    "L20": {
+      "name": "Frozen encoder",
+      "component": "ML",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Representation not fit for task",
+      "criterion": "Actual feasibility and receipts",
+      "historical_evidence": "Pinned ModernBERT executed 428 forwards. Improvement from role-preserving representation is observed on exposed inputs; encoder bottleneck not established.",
+      "residual_risk": "Không chọn adaptation có điểm development thấp hơn.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model"
+      ]
+    },
+    "L21": {
+      "name": "Learned classifier",
+      "component": "ML",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "UNRESOLVED",
+      "status": "UNRESOLVED",
+      "cause_hypothesis": "Representation or mechanism shift",
+      "criterion": "Actual training and unresolved comparison",
+      "historical_evidence": "No weights changed and no new fit. Previous negative adaptations were not repeated without a meaningful selection population.",
+      "residual_risk": "Chưa có head từ supervision hiện tại cải thiện control sát nhất.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model"
+      ]
+    },
+    "L22": {
+      "name": "Calibration",
+      "component": "ML",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Likelihood may mask reference limitations",
+      "criterion": "No production risk claim",
+      "historical_evidence": "NLL, Brier and ECE recounted on exposed diagnostics, including local n=9. No temperature fit or transfer/calibration claim.",
+      "residual_risk": "Dataset development nhỏ và phụ thuộc; chưa có calibration sản xuất.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model"
+      ]
+    },
+    "L23": {
+      "name": "Development saturation",
+      "component": "selection",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "BLOCKED_BY_DATA",
+      "status": "BLOCKED_BY_DATA",
+      "cause_hypothesis": "Typed proof solves entire dev roster",
+      "criterion": "Require interpretable candidate comparisons",
+      "historical_evidence": "All 40 SOCBED runs exposed, PDS-01 train-designated, and role/clock diagnostic controls are 24/24. No meaningful source-grouped fresh selection.",
+      "residual_risk": "Chỉ giải quyết tín hiệu development; không hàm ý độc lập khoa học.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "hybrid_vs_matched_ml_full_class_macro_f1",
+        "hybrid_vs_matched_ml_supported_precision",
+        "hybrid_vs_matched_ml_fsr",
+        "dataset_exact_development_overlap"
+      ]
+    },
+    "L24": {
+      "name": "Candidate selection",
+      "component": "selection",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "BLOCKED_BY_DATA",
+      "status": "BLOCKED_BY_DATA",
+      "cause_hypothesis": "ML standalone not useful net contribution",
+      "criterion": "No retrospective selection",
+      "historical_evidence": "Source inventory and Path B intake proposal complete. No eligible groups, no selection manifest, no selected or frozen V6.",
+      "residual_risk": "Không áp dụng việc chọn này cho một claim xác nhận tổng quát.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Added executable exact metadata preflight; no grouped selection executed.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "hybrid_vs_matched_ml_full_class_macro_f1",
+        "hybrid_vs_matched_ml_supported_precision",
+        "hybrid_vs_matched_ml_fsr"
+      ]
+    },
+    "L25": {
+      "name": "Historical regression",
+      "component": "evaluation",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "UNRESOLVED",
+      "status": "UNRESOLVED",
+      "cause_hypothesis": "Cross-family proof coverage loss",
+      "criterion": "Weak150 S≥83%, F1≥89.7%; natural18 S≥95%",
+      "historical_evidence": "Recounted historical V2, not a new V6 retrospective. 59 candidate gate observations remain NOT RUN.",
+      "residual_risk": "Khôi phục đồng thời các ngưỡng Weak-150 và Natural-36 nếu chưa đạt.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical V2 was recounted byte-exactly; no new candidate was scored.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model",
+        "hybrid_vs_matched_ml_full_class_macro_f1",
+        "hybrid_vs_matched_ml_supported_precision",
+        "hybrid_vs_matched_ml_fsr",
+        "controlled200_full_class_macro_f1",
+        "controlled200_supported_recall",
+        "controlled200_contradicted_recall",
+        "controlled200_insufficient_recall",
+        "controlled200_fsr",
+        "controlled200_false_contradiction_non_c"
+      ]
+    },
+    "L26": {
+      "name": "Useful ML",
+      "component": "attribution",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Weak exact comparator",
+      "criterion": "Net gain vs strong rules",
+      "historical_evidence": "On mixed diagnostics +4 correct versus exact rules, +58 vs matched ML (compact +8/+62). Not fresh selection; net -3 vs V5 for the full local arm.",
+      "residual_risk": "So với rules yếu không đủ; cần lợi ích đồng thời với control mạnh / rủi ro.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "challenge_accuracy",
+        "challenge_full_class_macro_f1",
+        "challenge_supported_precision",
+        "challenge_supported_recall",
+        "challenge_contradicted_recall",
+        "challenge_insufficient_recall",
+        "challenge_fsr",
+        "weak150_supported_recall",
+        "weak150_full_class_macro_f1",
+        "natural36_supported_recall",
+        "natural36_fsr",
+        "natural18_supported_recall",
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model",
+        "hybrid_vs_matched_ml_full_class_macro_f1",
+        "hybrid_vs_matched_ml_supported_precision",
+        "hybrid_vs_matched_ml_fsr"
+      ]
+    },
+    "L27": {
+      "name": "Dataset consistency",
+      "component": "dataset",
+      "source": "../docs/course-project-results-2026-12-06.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Potential duplicates and identical-input conflict",
+      "criterion": "Fixed population and leakage report",
+      "historical_evidence": "Verified 50 bundles / 165,306 members and pinned 1,335 training pairs unchanged; no new intake or cross-source publication.",
+      "residual_risk": "Chưa adjudicate source độc lập; không sửa hoặc gộp nhãn.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Authoritative training and admitted evidence inventory recounted unchanged.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "scope_failure",
+        "dataset_population_fixed",
+        "actual_fixed_training_rows"
+      ]
+    },
+    "L28": {
+      "name": "Label quality",
+      "component": "annotation",
+      "source": "../docs/course-project-results-2026-12-06.md",
+      "prior_status": "BLOCKED_BY_DATA",
+      "status": "BLOCKED_BY_DATA",
+      "cause_hypothesis": "No independent human annotations",
+      "criterion": "No invented gold",
+      "historical_evidence": "Diagnostic provenance NOT_GOLD; independent human adjudication not created.",
+      "residual_risk": "No independent human annotations",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "actual_fixed_training_rows"
+      ]
+    },
+    "L29": {
+      "name": "Lineage",
+      "component": "dataset",
+      "source": "../docs/course-project-results-2026-12-06.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "ID not proof of independence",
+      "criterion": "No fabricated independent splits",
+      "historical_evidence": "Inventoried 50 bundles, 28 train-only/HOLD records and screened alternatives; 2 conservative admitted components, not two independent populations.",
+      "residual_risk": "Không suy ra corpus cũ độc lập.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Exact component review queue implemented and regression-tested; source overlap/semantic clearance absent.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "dataset_population_fixed",
+        "dataset_exact_development_overlap"
+      ]
+    },
+    "L30": {
+      "name": "Shortcut learning",
+      "component": "ML",
+      "source": "../docs/course-project-results-2026-12-06.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Template or identity leakage",
+      "criterion": "No target metadata as input",
+      "historical_evidence": "Inference sees source observations only, reference labels separately scored; no benchmark IDs/features. Unseen lineage transfer cannot be measured.",
+      "residual_risk": "Audit exact không loại được shortcut ngữ nghĩa.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "contribution_vs_strong-rules",
+        "contribution_vs_legacy-source-gate",
+        "contribution_vs_anchor-without-model",
+        "dataset_exact_development_overlap",
+        "paired_feature_parity"
+      ]
+    },
+    "L31": {
+      "name": "Evaluation independence",
+      "component": "evaluation",
+      "source": "../docs/course-project-results-2026-12-06.md",
+      "prior_status": "BLOCKED_BY_DATA",
+      "status": "BLOCKED_BY_DATA",
+      "cause_hypothesis": "No permitted untouched independent reference",
+      "criterion": "No independent generalization claim",
+      "historical_evidence": "No untouched roster and all historical rosters remain exposed engineering. No confirmatory H1.",
+      "residual_risk": "No permitted untouched independent reference",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Phase 5 receipts have no eligible component; no private holdout inspected.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "hybrid_vs_matched_ml_full_class_macro_f1",
+        "hybrid_vs_matched_ml_supported_precision",
+        "hybrid_vs_matched_ml_fsr",
+        "dataset_population_fixed",
+        "dataset_exact_development_overlap"
+      ]
+    },
+    "L32": {
+      "name": "Natural class coverage",
+      "component": "evaluation",
+      "source": "../docs/course-project-results-2026-12-06.md",
+      "prior_status": "BLOCKED_BY_DATA",
+      "status": "BLOCKED_BY_DATA",
+      "cause_hypothesis": "Natural reference lacks C/I",
+      "criterion": "Do not fabricate labels",
+      "historical_evidence": "Natural C/I gaps cannot be repaired by synthetic diagnostics. Selection-only source plan includes separately attributed contrast cases.",
+      "residual_risk": "Natural reference lacks C/I",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "challenge_accuracy",
+        "challenge_full_class_macro_f1",
+        "challenge_supported_precision",
+        "challenge_supported_recall",
+        "challenge_contradicted_recall",
+        "challenge_insufficient_recall",
+        "challenge_fsr",
+        "weak150_supported_recall",
+        "weak150_full_class_macro_f1",
+        "natural36_supported_recall",
+        "natural36_fsr",
+        "natural18_supported_recall",
+        "hybrid_vs_matched_ml_full_class_macro_f1",
+        "hybrid_vs_matched_ml_supported_precision",
+        "hybrid_vs_matched_ml_fsr"
+      ]
+    },
+    "L33": {
+      "name": "Retrieval robustness",
+      "component": "RET5",
+      "source": "../docs/course-pipeline-optimization-2026-12-06.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Scope and budget can remove witnesses",
+      "criterion": "No scope crossing",
+      "historical_evidence": "Retrieval route unchanged. No selected-candidate retrieval replay or expansion justified.",
+      "residual_risk": "Scope and budget can remove witnesses",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "latest_cfr",
+        "latest_ucr",
+        "latest_csa",
+        "latest_citation_validity",
+        "latest_introduced_unsupported",
+        "latest_exact_s2_forks",
+        "historical_cfr",
+        "historical_ucr",
+        "historical_csa",
+        "historical_citation_validity",
+        "historical_introduced_unsupported",
+        "historical_exact_s2_forks",
+        "scope_failure",
+        "retrieval_scope_violations",
+        "retrieval_fields_truncated"
+      ]
+    },
+    "L34": {
+      "name": "Evidence budget",
+      "component": "encoder",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Silent truncation could lose evidence",
+      "criterion": "No silently trimmed inputs",
+      "historical_evidence": "0 over-cap items over 428 diagnostic inputs, maximum 280/2048. Not a production or representative long-context check.",
+      "residual_risk": "Kiểm budget đa witness rộng hơn mà không mất chứng cứ.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "latest_cfr",
+        "latest_ucr",
+        "latest_csa",
+        "latest_citation_validity",
+        "latest_introduced_unsupported",
+        "latest_exact_s2_forks",
+        "historical_cfr",
+        "historical_ucr",
+        "historical_csa",
+        "historical_citation_validity",
+        "historical_introduced_unsupported",
+        "historical_exact_s2_forks",
+        "retrieval_fields_truncated"
+      ]
+    },
+    "L35": {
+      "name": "Generator factuality",
+      "component": "Qwen",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Generated details can be unsupported",
+      "criterion": "No unsupported additions",
+      "historical_evidence": "Generator and repair policy untouched, no new output factuality claim.",
+      "residual_risk": "Generated details can be unsupported",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical evidence retained; candidate result unmeasured.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "latest_cfr",
+        "latest_ucr",
+        "latest_csa",
+        "latest_citation_validity",
+        "latest_introduced_unsupported",
+        "latest_exact_s2_forks",
+        "historical_cfr",
+        "historical_ucr",
+        "historical_csa",
+        "historical_citation_validity",
+        "historical_introduced_unsupported",
+        "historical_exact_s2_forks",
+        "actual_offline_smoke"
+      ]
+    },
+    "L36": {
+      "name": "Omission coverage",
+      "component": "S3",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "RESOLVED",
+      "status": "RESOLVED",
+      "cause_hypothesis": "Retrieval bounds attainable recall",
+      "criterion": "Latest and historical CFR≥90%",
+      "historical_evidence": "Historical V2 exact forks recount CFR 28/28 and 14/14; V6 CFR NOT RUN.",
+      "residual_risk": "Retrieval bounds attainable recall",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Recounted historical exact S2 forks only; candidate CFR NOT RUN.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "latest_cfr",
+        "latest_ucr",
+        "latest_csa",
+        "latest_citation_validity",
+        "latest_introduced_unsupported",
+        "latest_exact_s2_forks",
+        "historical_cfr",
+        "historical_ucr",
+        "historical_csa",
+        "historical_citation_validity",
+        "historical_introduced_unsupported",
+        "historical_exact_s2_forks"
+      ]
+    },
+    "L37": {
+      "name": "Repair errors",
+      "component": "S3",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "RESOLVED",
+      "status": "RESOLVED",
+      "cause_hypothesis": "New proof could widen release",
+      "criterion": "0 introduced unsupported",
+      "historical_evidence": "Historical V2 introduces 0 unsupported repairs; V6 RQ2 NOT RUN and no operational release changes in diagnostic.",
+      "residual_risk": "New proof could widen release",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Recounted historical repair observations only; candidate repairs NOT RUN.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "latest_cfr",
+        "latest_ucr",
+        "latest_csa",
+        "latest_citation_validity",
+        "latest_introduced_unsupported",
+        "latest_exact_s2_forks",
+        "historical_cfr",
+        "historical_ucr",
+        "historical_csa",
+        "historical_citation_validity",
+        "historical_introduced_unsupported",
+        "historical_exact_s2_forks"
+      ]
+    },
+    "L38": {
+      "name": "RQ2 compatibility",
+      "component": "S2/S3",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Different eligibility changes outcomes",
+      "criterion": "CFR≥90%, UCR<5%, CSA≥95%, citations=100%",
+      "historical_evidence": "Historical V2 compatible on 14 exact forks. V6 candidate-specific RQ2 compatibility NOT RUN.",
+      "residual_risk": "Different eligibility changes outcomes",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Historical compatibility reproduced; candidate exact-fork compatibility NOT RUN.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "latest_cfr",
+        "latest_ucr",
+        "latest_csa",
+        "latest_citation_validity",
+        "latest_introduced_unsupported",
+        "latest_exact_s2_forks",
+        "historical_cfr",
+        "historical_ucr",
+        "historical_csa",
+        "historical_citation_validity",
+        "historical_introduced_unsupported",
+        "historical_exact_s2_forks"
+      ]
+    },
+    "L39": {
+      "name": "Runtime compatibility",
+      "component": "offline runtime",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "New candidate may alter routing",
+      "criterion": "Actual candidate smoke PASS",
+      "historical_evidence": "Runtime receipt/security tests PASS but cannot replace actual selected-candidate offline smoke, NOT RUN.",
+      "residual_risk": "New candidate may alter routing",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Real pinned NLI completed a supervised authored worker; actual selected-candidate API/UI NOT RUN.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "technical_failure",
+        "actual_offline_smoke",
+        "offline_runtime_within_supervised_worker_limits"
+      ]
+    },
+    "L40": {
+      "name": "Resources",
+      "component": "CPU/RSS",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "PARTIALLY_RESOLVED",
+      "status": "PARTIALLY_RESOLVED",
+      "cause_hypothesis": "Costly encoding and runtime load",
+      "criterion": "Measured resource compatibility",
+      "historical_evidence": "Measured diagnostic load/wall/sampled memory; selected-candidate 12-batch profile NOT RUN.",
+      "residual_risk": "Chưa đo RAM tổng trên host triển khai hay SLA live.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Technical probe measured 12 batches; no candidate runtime receipt or SLA.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "offline_runtime_within_supervised_worker_limits",
+        "runtime_profile_measured_batches"
+      ]
+    },
+    "L41": {
+      "name": "Security regression",
+      "component": "scope/storage",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "RESOLVED",
+      "status": "RESOLVED",
+      "cause_hypothesis": "New paths may bypass validation",
+      "criterion": "Zero violations/failures",
+      "historical_evidence": "49 offline security tests PASS; 38 focused tests include tenant, incident, missing-field, and receipt guards. No live TLS/RBAC claim.",
+      "residual_risk": "TLS/RBAC live không được tuyên bố.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Current offline security tests: PASS; no live or candidate security inference.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "technical_failure",
+        "scope_failure",
+        "deployment_lock",
+        "actual_offline_smoke",
+        "retrieval_scope_violations",
+        "focused",
+        "full",
+        "security"
+      ]
+    },
+    "L42": {
+      "name": "Reproducibility",
+      "component": "artifacts",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "RESOLVED",
+      "status": "RESOLVED",
+      "cause_hypothesis": "Dirty source/cache identity drift",
+      "criterion": "Verified pins and exact commands",
+      "historical_evidence": "Source, model, pre-score, manifest and independent diagnostic recount verified; selected-candidate reproducibility gate NOT RUN.",
+      "residual_risk": "Kết quả tái lập theo version và phạm vi đã đo.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "Byte-exact baseline re-audit, matched archive recount and create-only receipts; no frozen candidate.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "reproducibility"
+      ]
+    },
+    "L43": {
+      "name": "Offline readiness",
+      "component": "acceptance",
+      "source": "../docs/course-final-rq1-remediation-v1-20261207.md",
+      "prior_status": "UNRESOLVED",
+      "status": "UNRESOLVED",
+      "cause_hypothesis": "Quality and engineering are independent",
+      "criterion": "Unchanged lock and comprehensive PASS",
+      "historical_evidence": "Gate A FAIL; no selection/freeze/acceptance. D03+R2 review-only remains disabled; no deployment proposal.",
+      "residual_risk": "Không đề xuất promotion hay chạy smoke nếu prerequisite chất lượng chưa đạt.",
+      "baseline_receipt": "experiments/course-integrated-hybrid-limitations-v1.json",
+      "current_evidence": "No candidate freeze; actual end-to-end smoke and pilot remain NOT RUN.",
+      "candidate_id": null,
+      "verified_candidate_resolution": false,
+      "gate_ids": [
+        "deployment_lock",
+        "actual_offline_smoke",
+        "offline_runtime_within_supervised_worker_limits",
+        "runtime_profile_measured_batches"
+      ]
+    }
+  },
+  "disposition": {
+    "model": "MODEL_QUALITY_TARGET_NOT_MET",
+    "engineering": "PRE_HOMELAB_ENGINEERING_ACCEPTANCE_NOT_MET",
+    "deployment": {
+      "status": "LOCK_UNCHANGED_DISABLED_BY_DEFAULT",
+      "sha256": "0c4a440177173b6e8e7e1b0c643a0f7115b80faf384b36f1d3e196f5fce76ba4",
+      "proposal": null,
+      "live": "NOT RUN",
+      "environment_b": "OUT OF SCOPE",
+      "rq3": "NOT RUN"
+    }
+  },
+  "baseline_sha256": {
+    "experiments/course-integrated-hybrid-final-results-v1.json": "a5703da7ef0c289fe13d4033d0f45bae48973d90ccfd197bce09af1f565b5c61",
+    "experiments/course-integrated-hybrid-limitations-v1.json": "7f75bbd2c9be05922afc6fae508b50b38440e28c6fafde5ed3b1a33319907058",
+    "experiments/course-selection-source-inventory-v1.json": "e9afae1a2d67a2c497217b1e0cccb6892f31b5f0e3d2557cdbfedbc63ee5d877"
+  },
+  "run_evidence_sha256": {
+    "historical-inventory-recount.json": "e9afae1a2d67a2c497217b1e0cccb6892f31b5f0e3d2557cdbfedbc63ee5d877",
+    "historical-v2-recount.json": "8140b4dbe730f8878ee1dac503e5e17bf306924b2ad8cc9bd0e14829b24a3d2d",
+    "historical-v6-recount.json": "a5703da7ef0c289fe13d4033d0f45bae48973d90ccfd197bce09af1f565b5c61",
+    "source-routes.json": "759b6d5ac270b199bc079b5629d8e607c75bc84c3225ca59c9e3cd41cfa40d87",
+    "intake-preflight-no-incoming.json": "1001c539a80d0da5f7a9d48c333f31b28094b76e069ec8b2f7692119584ee191",
+    "development-model-batch-01/manifest.json": "b0526a832ed8c2b55342667526479711ae8b4114134d52d130a541247c7ec5cc",
+    "development-model-batch-01.exit": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+    "focused.log": "2b6240a05f015a6195933dd6610f31aee629310a34c91503ae6997e6a3b7967d",
+    "focused.exit": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+    "security.log": "dcc0688da52dfeb59f2ea2843526090dbbc9c568a60b1e02b67cbdc2d34538f6",
+    "security.exit": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+    "full.log": "27a9e8e339b7c0ab1a2ab727040f884252bfb76d94e55c932424f2e77da43ef8",
+    "full.exit": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+  }
+}

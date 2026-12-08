@@ -1,0 +1,47 @@
+{
+  "schema": "final-reliability-development-v1",
+  "scope": "OFFLINE_EXPOSED_PDS_DEVELOPMENT_ONLY",
+  "known_case_manifest_sha256": "64d2718953559b7e9d1250c9167092e13d4a5085cc3c63d91157e63e7b8aab2e",
+  "known_case_replay_groups": [
+    "S12",
+    "S03",
+    "S06"
+  ],
+  "parity_max_absolute_score_error": 0.00001,
+  "review_required": true,
+  "automatic_admission": false,
+  "confidence": "UNCALIBRATED",
+  "encoder": {
+    "model_id": "tasksource/ModernBERT-base-nli",
+    "revision": "de4ab7e77845098b7fab7f6ab9d370ddff27b19c",
+    "tokenizer": "pinned snapshot tokenizer files in frozen V5 lock",
+    "context_cap": 2048
+  },
+  "d03": {
+    "representation": "frozen_compact_v1",
+    "serialization": "premise first, original claim second; no truncation; exact sidecar binding",
+    "embedding": "float32 final hidden state position 0",
+    "class_order": [
+      "contradicted",
+      "insufficient",
+      "supported"
+    ],
+    "classifier_sha256": "bc65338bd40849987e26ed6c5168b940511990747a0be3d4fbf0929d9383feeb"
+  },
+  "modes": {
+    "structured-v6": "structured pretrained + frozen V6",
+    "structured-r1": "structured pretrained + frozen R1",
+    "structured-r2": "structured pretrained + R2",
+    "d03-v6": "D03 compact CLS/LR + frozen V6",
+    "d03-r1": "D03 compact CLS/LR + frozen R1",
+    "d03-r2": "D03 compact CLS/LR + R2"
+  },
+  "fresh_assessment_selection": {
+    "eligibility": "source-first NOT_GOLD, authorized disjoint lineage, lock reference and candidate plan before inference",
+    "quality": "compare paired false-support numerator/rate and supported recall with evidence integrity, I and failure accounting; no promotion without independent evidence; unresolved tradeoffs stay provisional",
+    "safety": "zero scope or citation boundary escapes, review only, exact proof provenance"
+  },
+  "known_case_limitations": "one dependent lineage, weak exposed references, no threshold fitting, no scientific promotion, no inferential intervals",
+  "historical_sft": "archive only unless a separately verified compatible actual runtime is available",
+  "runtime": "shared pinned offline Qwen+ModernBERT V6 config; no changes to preview API or default"
+}

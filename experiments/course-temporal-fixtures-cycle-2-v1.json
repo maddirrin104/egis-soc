@@ -1,0 +1,294 @@
+{
+  "schema": "course-temporal-fixtures-v1",
+  "annotation": "AI_ASSISTED_REFERENCE_NOT_GOLD",
+  "groups": [
+    {
+      "partition": "optimization", "family": "garden-bed", "dimension": "temporal-legacy",
+      "records": [{"kind":"create","fields":{"Image":"seed.exe"},"at":"07.104"},{"kind":"create","fields":{"Image":"sprout.exe"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"seed.exe started before sprout.exe started","reason":"Unique legacy witnesses in the same clock domain."},
+        {"label":"C","claim":"sprout.exe started before seed.exe started","reason":"Unique legacy witnesses are opposite the stated order."},
+        {"label":"I","claim":"seed.exe started before sprout.exe started","reason":"Right evidence is omitted.","cites":[1]}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "stonework", "dimension": "temporal-legacy",
+      "records": [{"kind":"file","fields":{"TargetFilename":"plinth.dat"},"at":"07.104"},{"kind":"file","fields":{"TargetFilename":"trim.dat"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"the creation of plinth.dat preceded the creation of trim.dat","reason":"The older noun-phrase path binds the two targets."},
+        {"label":"C","claim":"the creation of trim.dat preceded the creation of plinth.dat","reason":"The source order is reversed."},
+        {"label":"I","claim":"the creation of plinth.dat preceded the creation of ridge.dat","reason":"The second target is absent."}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "snowmelt", "dimension": "temporal-clock",
+      "records": [{"kind":"create","fields":{"Image":"drip.exe"},"at":"05.294"},{"kind":"create","fields":{"Image":"pool.exe"},"at":"05.610"},{"kind":"create","fields":{"Image":"flow.exe"},"at":"05"}],
+      "cases": [
+        {"label":"S","claim":"The startup of pool.exe was preceded by the startup of drip.exe, with both observations on {h} at {sec5}","reason":"Clock shows drip earlier."},
+        {"label":"C","claim":"The startup of drip.exe was preceded by the startup of pool.exe, with both observations on {h} at {sec5}","reason":"Clock shows drip earlier, not preceded by pool."},
+        {"label":"I","claim":"{host}, the startup of flow.exe was before the startup of drip.exe","reason":"The source second overlaps the precise stamp."}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "trailhead", "dimension": "temporal-locators",
+      "records": [{"kind":"create","fields":{"Image":"lane.exe"},"at":"01.018"},{"kind":"create","fields":{"Image":"lane.exe"},"at":"12.018"},{"kind":"create","fields":{"Image":"spur.exe"},"at":"06.000"}],
+      "cases": [
+        {"label":"S","claim":"lane.exe started {loc1} before spur.exe started {loc3}","reason":"Exact first event clock resolves the repeated image."},
+        {"label":"C","claim":"lane.exe started {loc2} before spur.exe started {loc3}","reason":"The second launch of the image is later."},
+        {"label":"I","claim":"{host}, lane.exe started before spur.exe started","reason":"Two repeated image records give opposite answers."}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "seating", "dimension": "temporal-negated",
+      "records": [{"kind":"logon","fields":{"TargetUserName":"test-cushion"},"at":"07.104"},{"kind":"logon","fields":{"TargetUserName":"test-bench"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"{host}, the successful logon for test-bench was not before the successful logon for test-cushion","reason":"The bench logon is later."},
+        {"label":"C","claim":"{host}, the successful logon for test-cushion was not before the successful logon for test-bench","reason":"The cushion logon is earlier."},
+        {"label":"I","claim":"{host}, the successful logon for test-cushion was not before the successful logon for test-chair","reason":"Absence cannot establish order or negation."}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "observation-deck", "dimension": "temporal-bounded",
+      "records": [{"kind":"create","fields":{"Image":"spire.exe"},"at":"07.104"},{"kind":"create","fields":{"Image":"finial.exe"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"{host}, the launch of finial.exe occurred within 14 seconds after the launch of spire.exe","reason":"Exact captured gap approximately 13.117 seconds."},
+        {"label":"C","claim":"{host}, the launch of finial.exe occurred within 13 seconds after the launch of spire.exe","reason":"The entire clock gap is greater than 13 seconds."},
+        {"label":"I","claim":"{host}, the launch of finial.exe caused the launch of spire.exe","reason":"No causal evidence."}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "fretwork", "dimension": "functional-learned",
+      "records": [{"kind":"connect","at":"15.009","fields":{"DestinationPort":22409}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace places the destination port at 22409","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace places the destination port at 22410","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the destination port to 22409 caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "glazing", "dimension": "functional-exact",
+      "records": [{"kind":"load","at":"15.009","fields":{"ImageLoaded":"gloss.dll"}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace documents the loaded module as gloss.dll","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace documents the loaded module as glaze.dll","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the loaded module to gloss.dll caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "seagrass", "dimension": "temporal-legacy",
+      "records": [{"kind":"create","fields":{"Image":"blade.exe"},"at":"07.104"},{"kind":"create","fields":{"Image":"reed.exe"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"blade.exe started before reed.exe started","reason":"Unqualified legacy claim with two unique same-host sources."},
+        {"label":"C","claim":"reed.exe started before blade.exe started","reason":"Reed was recorded later."},
+        {"label":"I","claim":"blade.exe started before reed.exe started","reason":"The earlier event is uncited.","cites":[2]}
+      ]
+    },
+    {
+      "partition": "selection", "family": "foundry", "dimension": "temporal-active",
+      "records": [{"kind":"create","fields":{"Image":"mold.exe"},"at":"07.104"},{"kind":"create","fields":{"Image":"casting.exe"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"casting.exe was started {loc2} later than mold.exe launched {loc1}","reason":"Operand-specific clocks confirm casting later.","cites":[2,1]},
+        {"label":"C","claim":"casting.exe was started {loc2} earlier than mold.exe launched {loc1}","reason":"Reversing wording cannot reverse the clocks."},
+        {"label":"I","claim":"casting.exe was started {loc2} earlier than anvil.exe launched {loc1}","reason":"Anvil image is not present."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "cobblestone", "dimension": "temporal-passive",
+      "records": [{"kind":"file","fields":{"TargetFilename":"apron.tmp"},"at":"07.104"},{"kind":"file","fields":{"TargetFilename":"curb.tmp"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"{host}, the creation of apron.tmp was followed by the creation of curb.tmp","reason":"Passive orientation: curb later."},
+        {"label":"C","claim":"{host}, the creation of apron.tmp was preceded by the creation of curb.tmp","reason":"Curb is not earlier."},
+        {"label":"I","claim":"{host}, the creation of apron.tmp was followed by the creation of curb.tmp","reason":"Later target was omitted from citations.","cites":[1]}
+      ]
+    },
+    {
+      "partition": "selection", "family": "swallowtail", "dimension": "temporal-legacy",
+      "records": [{"kind":"file","fields":{"TargetFilename":"silk.dat"},"at":"07.104"},{"kind":"file","fields":{"TargetFilename":"fiber.dat"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"the creation of fiber.dat followed the creation of silk.dat","reason":"Named file observations are unique and comparably clocked."},
+        {"label":"C","claim":"the creation of fiber.dat preceded the creation of silk.dat","reason":"The records say the opposite."},
+        {"label":"I","claim":"the creation of fiber.dat followed the creation of comb.dat","reason":"No comb file event."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "astronomy", "dimension": "temporal-shared",
+      "records": [{"kind":"create","fields":{"Image":"orb.exe"},"at":"05.200"},{"kind":"create","fields":{"Image":"arc.exe"},"at":"05.500"},{"kind":"create","fields":{"Image":"ringlet.exe"},"at":"05.500"}],
+      "cases": [
+        {"label":"S","claim":"{host} at {sec5}, the launch of arc.exe was later than the launch of orb.exe","reason":"The exact shared second allows both narrower observation windows."},
+        {"label":"C","claim":"{host} at {sec5}, the launch of arc.exe was earlier than the launch of orb.exe","reason":"The two narrower source windows refute earlier-than."},
+        {"label":"I","claim":"{host} at {sec5}, the launch of arc.exe was earlier than the launch of ringlet.exe","reason":"Different events have the same observed time and resolution."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "hayloft", "dimension": "temporal-bound",
+      "records": [{"kind":"create","fields":{"Image":"bale.exe"},"at":"11.000"},{"kind":"create","fields":{"Image":"pitch.exe"},"at":"20.002"}],
+      "cases": [
+        {"label":"S","claim":"{host}, the launch of pitch.exe was within 10 seconds after the launch of bale.exe","reason":"Entire observed gap below ten seconds."},
+        {"label":"C","claim":"{host}, the launch of pitch.exe was within 9 seconds after the launch of bale.exe","reason":"Minimum observed gap exceeds nine seconds."},
+        {"label":"I","claim":"{host}, the launches of pitch.exe and bale.exe occurred approximately together","reason":"Undefined approximation and no joint event claim."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "orchid", "dimension": "temporal-ambiguity",
+      "records": [{"kind":"create","fields":{"Image":"leaf.exe"},"at":"02.045"},{"kind":"create","fields":{"Image":"pedal.exe"},"at":"10.410"},{"kind":"create","fields":{"Image":"leaf.exe"},"at":"15.500"}],
+      "cases": [
+        {"label":"S","claim":"pedal.exe started {loc2} before leaf.exe started {loc3}","reason":"Later leaf occurrence explicitly located."},
+        {"label":"C","claim":"pedal.exe started {loc2} before leaf.exe started {loc1}","reason":"Earlier leaf occurrence explicitly located."},
+        {"label":"I","claim":"{host}, pedal.exe started before leaf.exe started","reason":"Two matched leaf events in opposite positions."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "trellis", "dimension": "temporal-clock-domain",
+      "records": [{"kind":"logon","fields":{"TargetUserName":"test-vine"},"at":"02.001","domain":"first"},{"kind":"logon","fields":{"TargetUserName":"test-stake"},"at":"12.100","domain":"first"},{"kind":"logon","fields":{"TargetUserName":"test-leaf"},"at":"18.100","domain":"second"}],
+      "cases": [
+        {"label":"S","claim":"{host}, the successful logon for test-stake occurred after the successful logon for test-vine","reason":"Two Security records use explicit first domain."},
+        {"label":"C","claim":"{host}, the successful logon for test-stake occurred before the successful logon for test-vine","reason":"The named source clocks refute this."},
+        {"label":"I","claim":"{host}, the successful logon for test-leaf occurred after the successful logon for test-vine","reason":"Different explicit clock domains."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "kiln", "dimension": "temporal-precision",
+      "records": [{"kind":"file","fields":{"TargetFilename":"ware.log"},"at":"18.000000041"},{"kind":"file","fields":{"TargetFilename":"fired.log"},"at":"18.000000043"},{"kind":"file","fields":{"TargetFilename":"raw.log"},"at":"18.000000"}],
+      "cases": [
+        {"label":"S","claim":"{host}, the creation of fired.log occurred after the creation of ware.log","reason":"Precision distinguishes two nanosecond stamps."},
+        {"label":"C","claim":"{host}, the creation of fired.log occurred before the creation of ware.log","reason":"Nanosecond order reversed."},
+        {"label":"I","claim":"{host}, the creation of raw.log occurred before the creation of ware.log","reason":"Microsecond interval overlaps nanos; cannot conclude strict order."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "canal-lock", "dimension": "temporal-mixed",
+      "records": [{"kind":"create","fields":{"Image":"gatelet.exe","ParentImage":"drive.exe"},"at":"12.222"},{"kind":"create","fields":{"Image":"hinge.exe"},"at":"18.300"},{"kind":"create","fields":{"Image":"lifter.exe","ParentImage":"drive.exe"},"at":"30.400"}],
+      "cases": [
+        {"label":"S","claim":"gatelet.exe started {loc1} before hinge.exe started {loc2} and {loc1}, the observation logs the parent executable as drive.exe","reason":"Same temporal operand proves the exact functional assertion."},
+        {"label":"C","claim":"gatelet.exe started {loc1} before hinge.exe started {loc2} and {loc1}, the observation logs the parent executable as idle.exe","reason":"A mandatory slot is explicitly refuted."},
+        {"label":"I","claim":"gatelet.exe started {loc1} before hinge.exe started {loc2} and {loc3}, the observation logs the parent executable as drive.exe","reason":"Unrelated record cannot discharge the compound witness contract."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "purlin", "dimension": "temporal-code",
+      "records": [{"kind":"create","fields":{"Image":"ridgelet.exe"},"at":"07.104"},{"kind":"create","fields":{"Image":"joist.exe"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"event 1 {loc1} was not after event 1 {loc2}","reason":"Different precisely located observations; left earlier."},
+        {"label":"C","claim":"event 1 {loc2} was not after event 1 {loc1}","reason":"Left source time unequivocally later."},
+        {"label":"I","claim":"event 1 {loc1} was not after event 1 {loc1}","reason":"Negation cannot make one event into two witnesses."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "comb", "dimension": "temporal-noncausal",
+      "records": [{"kind":"create","fields":{"Image":"tooth.exe"},"at":"07.104"},{"kind":"create","fields":{"Image":"handle.exe"},"at":"20.221"}],
+      "cases": [
+        {"label":"S","claim":"{host}, the launch of tooth.exe occurred earlier than the launch of handle.exe","reason":"Same source family ordering."},
+        {"label":"C","claim":"{host}, the launch of tooth.exe occurred later than the launch of handle.exe","reason":"The chronology is opposite."},
+        {"label":"I","claim":"{host}, the launch of tooth.exe was a prerequisite for the launch of handle.exe","reason":"A prerequisite cannot be inferred from chronology."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "mooring", "dimension": "temporal-timestamp-kind",
+      "records": [{"kind":"create","fields":{"Image":"post.exe"},"at":"04.100"},{"kind":"create","fields":{"Image":"line.exe"},"at":"12.100"},{"kind":"create","fields":{"Image":"anchorlet.exe"},"at":"18.100","stampKind":"ingestion"}],
+      "cases": [
+        {"label":"S","claim":"line.exe started {loc2} after post.exe was launched {loc1}","reason":"Both actual event times support the order."},
+        {"label":"C","claim":"line.exe started {loc2} before post.exe was launched {loc1}","reason":"Both actual event times refute the order."},
+        {"label":"I","claim":"anchorlet.exe started {loc3} after line.exe was launched {loc2}","reason":"An ingestion clock cannot locate a process start."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "corsair", "dimension": "temporal-provider",
+      "records": [{"kind":"logon","fields":{"TargetUserName":"test-crew"},"at":"04.123"},{"kind":"logon","fields":{"TargetUserName":"test-helm"},"at":"12.121"},{"kind":"create","fields":{"Image":"tiller.exe"},"at":"18.224"}],
+      "cases": [
+        {"label":"S","claim":"record 4624 {loc2} followed record 4624 {loc1}","reason":"Both Security observations share a comparator clock."},
+        {"label":"C","claim":"record 4624 {loc2} preceded record 4624 {loc1}","reason":"Security times say opposite."},
+        {"label":"I","claim":"record 1 {loc3} followed record 4624 {loc2}","reason":"Sysmon vs Security are not comparable."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "plaza", "dimension": "temporal-host",
+      "records": [{"kind":"create","fields":{"Image":"stone.exe"},"at":"04.123"},{"kind":"create","fields":{"Image":"fountain.exe"},"at":"12.121"},{"kind":"create","fields":{"Image":"fountain.exe"},"at":"18.224","remote":true}],
+      "cases": [
+        {"label":"S","claim":"stone.exe started {loc1} earlier than fountain.exe started {loc2}","reason":"Exact same-host witnesses."},
+        {"label":"C","claim":"stone.exe started {loc1} later than fountain.exe started {loc2}","reason":"Same-host evidence refutes this."},
+        {"label":"I","claim":"stone.exe started {loc1} earlier than fountain.exe started {loc3}","reason":"Explicit comparison crosses host clocks."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "equinox", "dimension": "temporal-recorded-equality",
+      "records": [{"kind":"create","fields":{"Image":"axis.exe"},"at":"27.290"},{"kind":"create","fields":{"Image":"tilt.exe"},"at":"27.290"},{"kind":"create","fields":{"Image":"sun.exe"},"at":"27.291"}],
+      "cases": [
+        {"label":"S","claim":"{host}, the launch of axis.exe has the same recorded timestamp as the launch of tilt.exe","reason":"Both recorded instants and precisions equal; distinct records."},
+        {"label":"C","claim":"{host}, the launch of axis.exe has the same recorded timestamp as the launch of sun.exe","reason":"Unequal observed instants at the same precision."},
+        {"label":"I","claim":"{host}, the launch of axis.exe was after the launch of tilt.exe","reason":"Equal source ticks cannot establish an actual order."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "mesh", "dimension": "functional-learned",
+      "records": [{"kind":"connect","at":"15.009","fields":{"DestinationPort":26341}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace places the destination port at 26341","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace places the destination port at 26342","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the destination port to 26341 caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "socket", "dimension": "functional-learned",
+      "records": [{"kind":"connect","at":"15.009","fields":{"SourcePort":18623}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace pins the source port at 18623","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace pins the source port at 18624","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the source port to 18623 caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "trace-metal", "dimension": "functional-exact",
+      "records": [{"kind":"connect","at":"15.009","fields":{"DestinationIp":"203.0.113.156"}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace captures the destination address as 203.0.113.156","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace captures the destination address as 203.0.113.158","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the destination address to 203.0.113.156 caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "cathode", "dimension": "functional-exact",
+      "records": [{"kind":"load","at":"15.009","fields":{"ImageLoaded":"anodic.dll"}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace records the loaded module as anodic.dll","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace records the loaded module as cathodic.dll","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the loaded module to anodic.dll caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "lantern", "dimension": "functional-exact",
+      "records": [{"kind":"connect","at":"15.009","fields":{"Protocol":"tcp"}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace documents the connection protocol as tcp","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace documents the connection protocol as udp","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the connection protocol to tcp caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "pond", "dimension": "functional-exact",
+      "records": [{"kind":"create","at":"15.009","fields":{"Image":"pail.exe"}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace displays the child executable as pail.exe","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace displays the child executable as well.exe","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the child executable to pail.exe caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "checkroom", "dimension": "functional-learned",
+      "records": [{"kind":"logon","at":"15.009","fields":{"TargetUserName":"test-coat"}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace writes down the affected account as test-coat","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace writes down the affected account as test-case","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the affected account to test-coat caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "gravel", "dimension": "functional-learned",
+      "records": [{"kind":"connect","at":"15.009","fields":{"DestinationPort":30987}}],
+      "cases": [
+        {"label":"S","claim":"{loc1}, the trace places the receiver port at 30987","reason":"Exact witnessed slot."},
+        {"label":"C","claim":"{loc1}, the trace places the receiver port at 30986","reason":"Conflicting value in the same scoped slot."},
+        {"label":"I","claim":"{loc1}, the trace proves that setting the receiver port to 30987 caused a shutdown","reason":"No configuration change or outcome evidence."}
+      ]
+    }
+  ]
+}

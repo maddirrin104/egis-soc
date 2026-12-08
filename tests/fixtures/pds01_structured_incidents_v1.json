@@ -1,0 +1,28 @@
+{
+  "version": "pds01-structured-answer-free-incidents-1",
+  "classification": "SYNTHETIC_TRAIN_NO_ANSWERS",
+  "cases": [
+    {
+      "case": "process",
+      "incident_id": "SYN-STRUCT-PROCESS-1",
+      "tenant_id": "SYN-TENANT-P",
+      "query": "Image",
+      "events": [
+        {"evidence_id": "EV-P1", "event_id": 1, "host": "LAB9", "timestamp_utc": "2026-03-01T00:01:00+00:00", "provider": "SyntheticSysmon", "channel": "SyntheticOperational", "event_record_id": "R1", "event_data": {"Image": "C:/Tools/beacon.exe", "ProcessGuid": "PG-A"}},
+        {"evidence_id": "EV-P2", "event_id": 3, "host": "LAB9", "timestamp_utc": "2026-03-01T00:02:00+00:00", "provider": "SyntheticSysmon", "channel": "SyntheticOperational", "event_record_id": "R2", "event_data": {"DestinationIp": "203.0.113.7"}},
+        {"evidence_id": "EV-P3", "event_id": 11, "host": "LAB9", "timestamp_utc": "2026-03-01T00:03:00+00:00", "provider": "SyntheticSysmon", "channel": "SyntheticOperational", "event_record_id": "R3", "event_data": {"TargetFilename": "C:/tmp/run.log"}}
+      ]
+    },
+    {
+      "case": "authentication",
+      "incident_id": "SYN-STRUCT-AUTH-1",
+      "tenant_id": "SYN-TENANT-A",
+      "query": "TargetUserName",
+      "events": [
+        {"evidence_id": "EV-A1", "event_id": 4624, "host": "AUTH2", "timestamp_utc": "2026-03-02T00:01:00+00:00", "provider": "SyntheticSecurity", "channel": "SyntheticOperational", "event_record_id": "R1", "event_data": {"TargetUserName": "nora", "IpAddress": "198.51.100.9"}},
+        {"evidence_id": "EV-A2", "event_id": 4625, "host": "AUTH2", "timestamp_utc": "2026-03-02T00:02:00+00:00", "provider": "SyntheticSecurity", "channel": "SyntheticOperational", "event_record_id": "R2", "event_data": {"TargetUserName": "mira", "IpAddress": "198.51.100.10"}},
+        {"evidence_id": "EV-A3", "event_id": 1, "host": "AUTH2", "timestamp_utc": "2026-03-02T00:03:00+00:00", "provider": "SyntheticSysmon", "channel": "SyntheticOperational", "event_record_id": "R3", "event_data": {"Image": "C:/Windows/synthetic.exe"}}
+      ]
+    }
+  ]
+}

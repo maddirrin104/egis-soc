@@ -12,7 +12,7 @@ from egis_soc.integrity import canonical_bytes
 from egis_soc.w8_demo import FIXTURES, ROOT, VERSION, run_case
 
 
-DEFAULT_OUTPUT = ROOT / "experiments" / "w8_02_synthetic_demo_v5"
+DEFAULT_OUTPUT = ROOT / "experiments" / "w8_02_synthetic_demo_v11"
 SOURCE_FILES = (
     "src/egis_soc/w8_demo.py", "src/egis_soc/w8_api.py",
     "src/egis_soc/w8_splunk.py", "src/egis_soc/w8_auth.py",

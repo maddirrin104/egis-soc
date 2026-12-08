@@ -1,0 +1,19 @@
+{
+  "schema": "fasttrack-splunk-readonly-plan-1",
+  "status": "TEMPLATE_ONLY_NOT_A_RUNTIME_CONFIG",
+  "enabled": false,
+  "base_url": null,
+  "token_environment_variable": "EGIS_SPLUNK_READONLY_TOKEN",
+  "allowed_indexes": [],
+  "allowed_hosts": [],
+  "allowed_sourcetypes": [],
+  "allowed_sensor_ids": [],
+  "expected_server_ca_sha256": null,
+  "timeout_seconds": 15,
+  "max_events": 50,
+  "max_response_bytes": 1000000,
+  "request_requires": ["incident_id", "tenant_id", "original_run_id", "earliest_utc",
+    "latest_utc", "maximum_window", "reviewed_membership", "approved_privacy_disposition"],
+  "redirects_allowed": false,
+  "automatic_admission": false
+}

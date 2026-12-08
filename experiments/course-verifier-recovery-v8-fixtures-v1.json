@@ -1,0 +1,423 @@
+{
+  "schema": "course-recovery-v8-authored-fixtures-v1",
+  "annotation": "AI_ASSISTED_REFERENCE_NOT_GOLD",
+  "scope": "SOURCE_BACKED_AUTHORED_DEVELOPMENT_ONLY_EXPOSED_NOT_HISTORICAL",
+  "groups": [
+    {
+      "family": "flow-amber",
+      "records": [
+        [
+          "connect",
+          {
+            "Protocol": "tcp",
+            "SourcePort": 1741,
+            "DestinationPort": 5173
+          },
+          0
+        ]
+      ],
+      "cases": [
+        {
+          "category": "active",
+          "label": "S",
+          "claim": "{here}, the trace shows the destination port as 5173.",
+          "reason": "Exact DestinationPort"
+        },
+        {
+          "category": "passive",
+          "label": "C",
+          "claim": "{here}, the destination port was documented as 5174 in the entry.",
+          "reason": "Same record refutes asserted DestinationPort"
+        },
+        {
+          "category": "compound",
+          "label": "S",
+          "claim": "{here}, the connection protocol was TCP and the entry notes the destination port as 5173.",
+          "reason": "Both values on one record"
+        },
+        {
+          "category": "compound-refutation",
+          "label": "C",
+          "claim": "{here}, the connection protocol was TCP and the entry notes the destination port as 5174.",
+          "reason": "Complete conjunction with one explicit refutation"
+        },
+        {
+          "category": "uncovered-conjunct",
+          "label": "I",
+          "claim": "{here}, the entry notes the destination port as 5173 and 900 bytes were uploaded.",
+          "reason": "No payload or completion witness"
+        }
+      ]
+    },
+    {
+      "family": "address-azure",
+      "records": [
+        [
+          "connect",
+          {
+            "SourceIp": "192.0.2.61",
+            "DestinationIp": "192.0.2.88",
+            "DestinationPort": 9443
+          },
+          0
+        ]
+      ],
+      "cases": [
+        {
+          "category": "reverse",
+          "label": "S",
+          "claim": "{here}, 192.0.2.88 is what the record gives for the destination address.",
+          "reason": "DestinationIp in the single record"
+        },
+        {
+          "category": "role-swap",
+          "label": "C",
+          "claim": "{here}, the trace documents the source address as 192.0.2.88.",
+          "reason": "SourceIp is a different value"
+        },
+        {
+          "category": "underspecified",
+          "label": "I",
+          "claim": "The entry notes the destination address as 192.0.2.88.",
+          "reason": "No explicit locator under stated contract"
+        },
+        {
+          "category": "wrong-locator",
+          "label": "I",
+          "claim": "{later}, the entry notes the destination address as 192.0.2.88.",
+          "reason": "No record at the asserted instant"
+        }
+      ]
+    },
+    {
+      "family": "process-cedar",
+      "records": [
+        [
+          "create",
+          {
+            "Image": "maple.exe",
+            "ParentImage": "cedar.exe"
+          },
+          0
+        ]
+      ],
+      "cases": [
+        {
+          "category": "lexical",
+          "label": "S",
+          "claim": "{here}, the observation sets out the parent program as cedar.exe.",
+          "reason": "ParentImage observed"
+        },
+        {
+          "category": "negation-support",
+          "label": "S",
+          "claim": "{here}, the entry notes the parent program as not birch.exe.",
+          "reason": "Single-valued ParentImage differs"
+        },
+        {
+          "category": "negation-refutes",
+          "label": "C",
+          "claim": "{here}, the entry notes the parent program as not cedar.exe.",
+          "reason": "Observed ParentImage explicitly refutes negation"
+        },
+        {
+          "category": "role-change",
+          "label": "C",
+          "claim": "{here}, the trace shows the child process image as cedar.exe.",
+          "reason": "Child and parent roles differ"
+        },
+        {
+          "category": "modality",
+          "label": "I",
+          "claim": "{here}, the trace might show the child process image as fir.exe.",
+          "reason": "Modal statement does not assert a functional value"
+        }
+      ]
+    },
+    {
+      "family": "module-topaz",
+      "records": [
+        [
+          "load",
+          {
+            "Image": "vessel.exe",
+            "ImageLoaded": "chart.dll"
+          },
+          0
+        ]
+      ],
+      "cases": [
+        {
+          "category": "passive",
+          "label": "S",
+          "claim": "{here}, the loaded module was shown as chart.dll by the trace.",
+          "reason": "ImageLoaded observed"
+        },
+        {
+          "category": "lexical-refutes",
+          "label": "C",
+          "claim": "{here}, the entry displays the module loader as archive.exe.",
+          "reason": "Image differs on the unique module load"
+        },
+        {
+          "category": "neutral-exact",
+          "label": "S",
+          "claim": "Chart.dll was loaded by vessel.exe.",
+          "reason": "Same-record existential module load"
+        },
+        {
+          "category": "unsupported-outcome",
+          "label": "I",
+          "claim": "{here}, the record documents the loaded module as chart.dll and the load compromised the host.",
+          "reason": "No compromise predicate in the record"
+        }
+      ]
+    },
+    {
+      "family": "authentication-orchid",
+      "records": [
+        [
+          "logon",
+          {
+            "TargetUserName": "lark",
+            "LogonType": 3
+          },
+          0
+        ]
+      ],
+      "cases": [
+        {
+          "category": "active-account",
+          "label": "S",
+          "claim": "{here}, the entry writes down the target account as lark.",
+          "reason": "TargetUserName observed"
+        },
+        {
+          "category": "passive-logon",
+          "label": "C",
+          "claim": "{here}, the logon type was specified as 10 in the record.",
+          "reason": "Exact numeric mismatch on the cited record"
+        },
+        {
+          "category": "missing-field",
+          "label": "I",
+          "claim": "{here}, the entry notes the initiating account as robin.",
+          "reason": "SubjectUserName absent"
+        },
+        {
+          "category": "extra-qualifier",
+          "label": "I",
+          "claim": "{here}, the trace shows the target account as lark only after a password reset.",
+          "reason": "No reset record or temporal proof"
+        }
+      ]
+    },
+    {
+      "family": "alert-citrine",
+      "records": [
+        [
+          "alert",
+          {
+            "Priority": 2,
+            "SignatureRevision": 11
+          },
+          0
+        ]
+      ],
+      "cases": [
+        {
+          "category": "reverse-priority",
+          "label": "S",
+          "claim": "{here}, 2 is what the entry gives for the alert priority.",
+          "reason": "Observed Priority"
+        },
+        {
+          "category": "negation-priority",
+          "label": "C",
+          "claim": "{here}, the trace displays the alert priority as not 2.",
+          "reason": "Observed Priority 2 refutes claim"
+        },
+        {
+          "category": "unobserved-event-class",
+          "label": "I",
+          "claim": "{here}, the trace shows the alert priority as 2 and the entry notes the logon type as 3.",
+          "reason": "No cited logon at the locator"
+        }
+      ]
+    },
+    {
+      "family": "file-linen",
+      "records": [
+        [
+          "file",
+          {
+            "TargetFilename": "C:\\Work Folder\\report.txt"
+          },
+          0
+        ]
+      ],
+      "cases": [
+        {
+          "category": "quoted-value",
+          "label": "S",
+          "claim": "{here}, the entry notes the file target as \"C:\\Work Folder\\report.txt\".",
+          "reason": "Exact TargetFilename"
+        },
+        {
+          "category": "absolute-role",
+          "label": "C",
+          "claim": "{here}, the entry notes the file target as \"C:\\Other Folder\\report.txt\".",
+          "reason": "Explicit mismatch of full paths"
+        },
+        {
+          "category": "unbound-role",
+          "label": "I",
+          "claim": "{here}, the entry notes the loaded module as table.dll.",
+          "reason": "File creation has no loaded-module role"
+        }
+      ]
+    },
+    {
+      "family": "compound-coral",
+      "records": [
+        [
+          "connect",
+          {
+            "DestinationPort": 6181
+          },
+          0
+        ],
+        [
+          "create",
+          {
+            "ParentImage": "dawn.exe",
+            "Image": "fern.exe"
+          },
+          0
+        ]
+      ],
+      "cases": [
+        {
+          "category": "split-records",
+          "label": "I",
+          "claim": "{here}, the trace shows the destination port as 6181 and the entry notes the parent program as dawn.exe.",
+          "reason": "No single record contains both roles"
+        },
+        {
+          "category": "order-invariance",
+          "label": "I",
+          "claim": "{here}, the entry notes the parent program as dawn.exe and the trace shows the destination port as 6181.",
+          "reason": "Same invalid join, reverse citation order",
+          "citations": [
+            2,
+            1
+          ]
+        },
+        {
+          "category": "separate-observation",
+          "label": "S",
+          "claim": "{here}, the observation specifies the destination port as 6181.",
+          "reason": "Applicable record unique despite irrelevant citation"
+        }
+      ]
+    },
+    {
+      "family": "ambiguous-silver",
+      "records": [
+        [
+          "connect",
+          {
+            "DestinationPort": 4101
+          },
+          0
+        ],
+        [
+          "connect",
+          {
+            "DestinationPort": 4102
+          },
+          0
+        ]
+      ],
+      "cases": [
+        {
+          "category": "conflicting-records",
+          "label": "I",
+          "claim": "{here}, the trace shows the destination port as 4101.",
+          "reason": "Two same-locator records disagree"
+        },
+        {
+          "category": "conflicting-order",
+          "label": "I",
+          "claim": "{here}, the entry displays the destination port as 4102.",
+          "reason": "Reverse citation order cannot resolve ambiguity",
+          "citations": [
+            2,
+            1
+          ]
+        },
+        {
+          "category": "bound-single-record",
+          "label": "S",
+          "claim": "{here}, the entry notes the destination port as 4101.",
+          "reason": "Only the first record is cited",
+          "citations": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "family": "time-saffron",
+      "records": [
+        [
+          "create",
+          {
+            "Image": "elm.exe"
+          },
+          0
+        ],
+        [
+          "create",
+          {
+            "Image": "alder.exe"
+          },
+          10
+        ]
+      ],
+      "cases": [
+        {
+          "category": "positive-clock",
+          "label": "S",
+          "claim": "The event 1 {here} preceded the event 1 {later}.",
+          "reason": "Both records comparable, start before end"
+        },
+        {
+          "category": "explicit-clock-refute",
+          "label": "C",
+          "claim": "The event 1 {here} followed the event 1 {later}.",
+          "reason": "Both records comparable, stated order reversed",
+          "citations": [
+            2,
+            1
+          ]
+        },
+        {
+          "category": "missing-clock",
+          "label": "I",
+          "claim": "The event 1 {here} followed the event 1 {later}.",
+          "reason": "Required second record not cited",
+          "citations": [
+            1
+          ]
+        },
+        {
+          "category": "non-observation",
+          "label": "I",
+          "claim": "The event 1 {here} proved the account was compromised.",
+          "reason": "No outcome witness"
+        }
+      ]
+    }
+  ]
+}

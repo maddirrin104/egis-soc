@@ -1,5 +1,13 @@
 # Latest verified agent handoff
 
+## Temporal Adaptive Cycle 2 repository checkpoint — 2026-12-08
+
+- [Frozen evaluation](../course-temporal-final-rq1-rq2-results-v1.md), [historical aggregate](../../experiments/course-temporal-final-rq1-rq2-results-v1.json), [development recount](../../experiments/course-temporal-recovery-results-v1.json) and [owner receipt](../../experiments/course-temporal-owner-approval-v2.json) retain the published hashes and dispositions. Historical RQ1 was negative and the same-candidate RQ2 gate was not met.
+- The release snapshot was based on the existing remote main and excludes the local W2 custody history, raw data, protected references and per-pair receipts. Source and aggregate artifacts preserve the checkpoint; the private lock itself stays outside Git.
+- Verification on the source development worktree: `python -B -m unittest discover -s tests -q` in offline mode, **1,085 PASS**, exit 0. This is separate from the candidate-bound 26 focused, 49 security and 1,085 offline test counts in the frozen report. No model or historical inference was rerun for this checkpoint.
+- The public offline suite reports the older V6-to-V5 exact-lock test as skipped because the machine-bound V5 lock is not shipped. The existing runtime still fails closed without that lock; the public suite continues to check V6 opt-in and review boundaries.
+- **Resume:** use the report for course delivery. Do not retune from these exposed outcomes, repeat historical RQ1, run gated RQ2, or claim confirmatory or system acceptance.
+
 > The latest verified handoff is at the end of this file. Earlier records below are preserved as prior-session evidence.
 
 - Session date (UTC): 2026-10-12 13:56 UTC

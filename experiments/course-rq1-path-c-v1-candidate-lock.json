@@ -1,0 +1,1311 @@
+{
+  "schema": "course-rq1-path-c-candidate-v1",
+  "scope": "APPROVED_PATH_C_EXPOSED_RETROSPECTIVE_NOT_GOLD",
+  "candidate": "v7-compact",
+  "deployment_authorized": false,
+  "independent": false,
+  "approval_sha256": "3db07e2b63f7f0ed7591e0a71c26906d66bf62a06637dcb6ced959acbf46df26",
+  "proposal_sha256": "b1f469480f3077ed94c5b87be5b4c185edbb4d971f9f7c701c0ca794c563afeb",
+  "selection_sha256": "f02e98cfe85d84ffe8c952e444dd224b1a16ab5a36481395fd8f7283cbe2bd54",
+  "git_head": "0228669522df4eb2197a1bd982f9fa5e519d7986",
+  "source_sha256": {
+    "configs/engineering-preview-structured-20261205.json": "ea3f440875d72f22ff1d28dd804a6cf4c7106d99c64ca858c46e81a224c583a4",
+    "scripts/course_evidence_grounding_clock_v5.py": "db689095b69f663aa715fc6303dbf5094199bc17d0fbcb0de1e4a9ef4e3eaba8",
+    "scripts/course_evidence_grounding_development_v4.py": "fd254bea4590a8caa99a59695b917780af3424665f8ca7392085a3dc4dad98ec",
+    "scripts/course_evidence_grounding_v2.py": "8178e1634af162b7fba689edffe7fa573ca9ee5a03a96ee38903f3667280624b",
+    "scripts/course_evidence_grounding_witness_pilot_v3.py": "31eb32ddacb658118a9752b48085754101812c6626003ab05d81f7f9d5d14ee2",
+    "scripts/course_final_rq1_experiment_v1.py": "4994ea349361d4a9912949707c1ed065e8b539fd64872a0ce7f0def08be32405",
+    "scripts/course_final_rq1_train_v1.py": "aadc6dec4477b9df57d23d853be14c683efa2f803f3f2a2c2611da2ffb948eed",
+    "scripts/course_integrated_hybrid_diagnostic_v1.py": "fae8bd10f4c7832dc4120cd55fa907f0e565e521bbf333a38a06259688d69ecf",
+    "scripts/course_natural_generate_v1.py": "3cdcb30749a4959f5e75a63c85cc905a00ec18545365a6207e27a2a3a1c93005",
+    "scripts/course_natural_score_v1.py": "8cec5b30b36b73ce24be188e9668d336ffc3d3aedf98164888970690ea7bdf65",
+    "scripts/course_opt_diagnostics_v1.py": "9e574e20ec47caab34a9999497429f53c8806d82626be0010ed2f9fa81ddb2dc",
+    "scripts/course_opt_generate_v1.py": "e5aa522b9de32eb694a3f9b44221c481c239f4050581f4235dee70812fc3e75a",
+    "scripts/course_opt_score_v1.py": "2c0a9f6fc99b0714873e90a764ce18cdff4d63c7a7bffb6aed9f82c5a742c987",
+    "scripts/course_prehomelab_evaluate_v1.py": "d51d2ff81abc54e9233a8032cacb6bdcd17f35df33e37ce14e559b23cc475b39",
+    "scripts/course_rq12_v1.py": "281d6b70e5b112c91370db367c552c3ab143b475efcb1aae843a328c99fc0946",
+    "scripts/course_rq1_observation_development_v1.py": "1005f636d2705e13b729d44f2a617a24ce29601159acfb2ea4e3c2a4e2f37e45",
+    "scripts/course_rq1_path_c_v1.py": "0fec5263f30ea96d8eaedb1fafd93ac68004e9381cbe19db3308fbfe4feb169c",
+    "scripts/course_semantic_bench_v1.py": "94cf2fd14894ae98b8b189f42ee8da31f8021d8486c89f5fa50de52b73842452",
+    "scripts/course_semantic_dataset_v1.py": "7308f228d18d963804d83a5cde314a679a4bb8de48461eafece5f8a272d6dbf8",
+    "scripts/course_semantic_evaluate_v1.py": "9e757600cbac2c16be9edb66c69e6965064139a424f6b69ff819b0e2482693f9",
+    "scripts/course_semantic_first_replay_v1.py": "48afe6dcb272dab9e6ff07f93dc10fa9b6b6d712413f424fc38877bb804ae629",
+    "scripts/course_semantic_first_v1.py": "9744f1c1777abb538a3fb123796ba72396eaa8d7e99c91d46f273c6017540a14",
+    "scripts/course_semantic_gate_audit_v1.py": "0b1db930f01fc6be54503215489712238083b71f7bed93bb0e6991a4186f0d1a",
+    "scripts/course_semantic_generate_v1.py": "89da4af5e7166d72856e0f038e3971a923ddd01765bf396959d585a29b974851",
+    "scripts/course_socbed_v1.py": "23d90f54f0a5f3b4da1d881ca824cc519110bf7b2b887f60e9030cd4a1ecf7e6",
+    "scripts/dataset_d_complete.py": "ed8256067ee05baecf65d809e4d7f2e740dfaa32c41705946d58054447f58aa5",
+    "scripts/dataset_sprint_diagnostic.py": "46fcdcf2ef3272015a51b44e9c97d370de34d5d8a9a46d5055db8311931156a6",
+    "scripts/dataset_v2_full_evaluate.py": "d53444c23a9efa37b2f33c3e87e5b2cda5aeb395a81780dafad1772be1751908",
+    "scripts/eval_public_acquire.py": "264f7bd761de56981bcd3a652f0416e0cf9935e3e82d8bab73513ae2b6c3a70e",
+    "scripts/eval_socbed_prepare_v2.py": "b4e467c78a16c8b0790719db63f36eb8be3e287768ff048fd7679982fc539e9d",
+    "scripts/fasttrack_offline_replay.py": "1ec0e4111df915a888a4391007d2faf1e591e94198f7587caa27668c71b4348e",
+    "scripts/fasttrack_verifier.py": "39371982708a06fd2dff4762cdd05ff1e7b9e8f5f56e13a85defdb20fa5cf41e",
+    "scripts/nca_benchmark_v1.py": "694a8bd0229617c3a1d31d9b7396c1ebb3b36c14a4dd1c35507966011d27e66c",
+    "scripts/offline_v6_release.py": "2073b2b8f03da9a734581d5a6498935f7dfe0387d90592654abafd867920a6da",
+    "scripts/operational_component_validation.py": "c253473bfffff118224c96c284fdc0e6c5d3743d6ce62fe6e7f9c86cecdb9ba9",
+    "scripts/operational_readiness.py": "6f3cf1c491e30ddc1aeb16e192ef9fb28345765c2adc1b6cb6344a8043f2be66",
+    "scripts/pds01_development_experiment.py": "d40860dc7fac524f6604ac1e1bf8a1489bc91b058e5198f81137e32df7888e64",
+    "scripts/phase3_benchmark.py": "7ccf36c4887f77853f81e10a87d0ef4d98275be05528347df9fd278a090aede9",
+    "scripts/phase4_candidate_lock.py": "3ea0da99b15a6c9f2513ba16ab49a107e9c94eccd5149ca86147ab9f09a45367",
+    "scripts/phase4_development_replay.py": "f1246b2cb13b264d7da46eb27eaac620be3501ae39852ecf356c318dda26b6cd",
+    "scripts/phase4_ood_adapter.py": "ac8fe459d2eaa9c4768a663f2d9a45ccb6a6b662bf9c2b752eb29b13637e32f4",
+    "scripts/phase5_delegated_review.py": "9908b698f828ef03aff4c663faec3e00d123356936fc8084fbd1df345f0fca6c",
+    "scripts/phase5_kypo_observations.py": "69c96f287752ce614e719d852fa51cdb1b72894da2c784514b4b1e1b3ebcbf40",
+    "scripts/phase5_kypo_qualification.py": "865b355f1d7889b29c8f076f2a8fe6a194e85d587eab1dfd7094e4bafbdd339c",
+    "scripts/v4_ood_execute.py": "c2025523f3a47987b29d747fcfd12f731de55ac11b2ceb7a759c863d0643851a",
+    "scripts/v4_phase2_research.py": "a643cb7a7d5ddaee6f40bf92448fa4de76b8ed6a5f138185c6ad5773753fa1d4",
+    "scripts/v4_research.py": "01ee5ae6f2798c410cce559a351bca843859e1964007248fc3ced2e4db585b40",
+    "scripts/v6_r1_reliability.py": "336b48c2dd920518aa7cc596a706d24ec22c88a440f0b64f699f767095cd3f1e",
+    "src/egis_soc/__init__.py": "115eec8e7ca06d2758c5fc809935f2f24597137c3caeb06ef464d89cf6f363ab",
+    "src/egis_soc/accepted_evidence.py": "f481e44133220349d2fd4eba2687b8c748cfe97c53055bd6ec05e39401e2848b",
+    "src/egis_soc/adapted_hybrid_v2.py": "1f56d5ec89ea7f278e9fda90891932481ad041ef157930bbd6abcd8feac8463a",
+    "src/egis_soc/annotation_store.py": "2eac4672f0bde59e94ca3238b1837d88a94c72c18888cfbf33dc490692828108",
+    "src/egis_soc/canonical_ingestion.py": "51329bd6e1fcffe13421975934adfa70079a7be75430daf847b675471a4cca6c",
+    "src/egis_soc/course_evidence_grounding_clock_v5.py": "45df111a1eb7c77361b67f9a5852a67af6c78eace9562abb13c5c400a02ac691",
+    "src/egis_soc/course_evidence_grounding_obligations_v4.py": "988845199cb96db4b6cdc50759e7fd39be11ee216a884bbcf3faa901fa49609e",
+    "src/egis_soc/course_evidence_grounding_v2.py": "5a09c137079bb8d71796de3632845ce8359dc01befe6655bf9b88dbd814b24b4",
+    "src/egis_soc/course_evidence_grounding_witness_v3.py": "04b7135651306d67a692e4b03a60be40b0cd103a4c481317903881338a24fdb4",
+    "src/egis_soc/course_final_rq1_model_v1.py": "502a94d1f52df4bf41977c8fd41889f324cfa153500211406eee160e5c12020f",
+    "src/egis_soc/course_final_rq1_verifier_v1.py": "70dab843f8e565721b011f21d7bb80106ebbc11f9ab20978c6a517fb15bb3da5",
+    "src/egis_soc/course_integrated_hybrid_verifier_v6.py": "709eeef122218d6e3fcd65149cbc4413c7e384ad30d9aa2ae2f2ba591a55f975",
+    "src/egis_soc/course_integrated_hybrid_verifier_v7.py": "fdabd1e702b00ac46e8632a908605357a82140d092ec10cc5f9a0ab46254db6b",
+    "src/egis_soc/course_optimization_v1.py": "03001f461e72b41a5d4d43d15daaa908516b8cceeeca15831426a4649fdc153c",
+    "src/egis_soc/course_optimization_verifier_v1.py": "8c9dbb83747ad21d377dee81fd0b0e5e13fc77d74fdd76d7ace2da32a5e3f0fb",
+    "src/egis_soc/course_proof_compatibility_v3.py": "d4809a552e407f35582138ee827741d9dbc59510bb9013739814a26692aeefc0",
+    "src/egis_soc/course_scoped_proof_v2.py": "ff9eedc1ac6fd7304fb21768b4e988aaf451cc34e4d7c1a0d658c345cf07cdc0",
+    "src/egis_soc/course_semantic_first_v1.py": "9496be33713ccdfa214bb8bdb43d3ce85e984a265a296f537bccfbfa2f8d1034",
+    "src/egis_soc/course_semantic_relations_v1.py": "46b54a764a3a56de8d06487281e2b1179f61cf6604f12cc893f54ee80cb1b697",
+    "src/egis_soc/course_semantic_verifier_v1.py": "48a95bc88605c432a6d80b0bf72af4811aa88a24092c9c3de863758768ae9221",
+    "src/egis_soc/dataset_d.py": "b48957d8293bee4366dde80f7b3d9865a060548ac0704eadf4913b0c924382cb",
+    "src/egis_soc/dataset_v2.py": "2644fc0dd4d3a474fbe6e088d7ff7eb4a20aca3610fcc0460e09726312fd0b80",
+    "src/egis_soc/development/__init__.py": "9fe685aa80c36edf9551712102c6c4208491204a0f1ea02d209f3757d5ef202c",
+    "src/egis_soc/development/benchmark.py": "b9af19a7e9387541fd319600dfe0631e783e73421d84efb4f2021b1c194e587f",
+    "src/egis_soc/development/benchmark_run.py": "5ebd8a438394734268be9f119bb73d024f296a2aa11d86308ddfb4dd4a6e5aae",
+    "src/egis_soc/development/contract.py": "ed4fdd6a8a89d9bb54ac4c0fd58957f7b5c1725300afccd2317cab85bcec30c5",
+    "src/egis_soc/development/data.py": "fae8deaa9a340f3f184f864e3db9d5951e2f94ce9bab20a4c8d58166382f65ba",
+    "src/egis_soc/development/fusion.py": "b50417994036ca7afb5e075d76d972ecbe262d969b030add0644899a5c57908c",
+    "src/egis_soc/development/matched_evaluation.py": "0e10ce04866e731d2fdfd534f5450c4a1238e4f9445044faaef566858b444357",
+    "src/egis_soc/development/qa.py": "fb9f3c66d9b91960a1aa4721a974bca7c9a3684a43e2498724287e106019eb3e",
+    "src/egis_soc/development/retrieval.py": "8209d4134b45a3bc6d1e158a578a0ffb301d5db50249d592d861abe462a197c5",
+    "src/egis_soc/development/rules.py": "6cfa74548c12a06ee397d1e7ad07bfe638d1f1bf72725e112d2e7e3f2fd48e1b",
+    "src/egis_soc/development/v1.py": "d85be24377733e75980a990e2820a16f0618ea9f74b3296e0ddd29e6fdf5a93d",
+    "src/egis_soc/development/v2.py": "48417811f338eefc7939370ade12b37e1e797f1677da0606b93ee3da8f619da2",
+    "src/egis_soc/development/w4_diagnostic.py": "28af684ba6263f3aa5084956611ff67e4f831aba2186a9f8b31c5834e96610e3",
+    "src/egis_soc/development_benchmark.py": "c32a5e1198dffc72783ece09accbe11e7cc963785b50de3aef418ffbe8f9b02a",
+    "src/egis_soc/development_benchmark_run.py": "86f00a85215dbad18cb42ca18e691cce9a28b994bbf65e3b4fa715fa84335bd2",
+    "src/egis_soc/development_data.py": "fb3bfcd836522192f12f963e4e843eff912f234f9d38c8fc4fcc64e746baef2f",
+    "src/egis_soc/development_lineage.py": "ca4f5093d235e07cb68790fcafeca6d2660bd869615895ee71be0e79539349b0",
+    "src/egis_soc/development_retrieval.py": "a3b39b0b7f4ed216447625331f24baddeb1bb4586fe9218bf1678ceb661f1186",
+    "src/egis_soc/development_review.py": "8bc1e6b8011df9c13afdf516837845c9e3c0acb55c22bf9ebd392dd143ae41b4",
+    "src/egis_soc/development_v1.py": "bd06da48a4981f4b1704db4e2f5751ec5d39b633375fdbedb6461ad761bea100",
+    "src/egis_soc/development_v2.py": "0074c364bfc4217bc998731709a762c73d7959fe7da8db4071c1a587fb8809bb",
+    "src/egis_soc/development_v2_qa.py": "0eaf553787a46e46081dabb7c2af1d950c15a32b7f4dd702eac603977b40bd2a",
+    "src/egis_soc/engineering_preview.py": "d512f2be0b4a697c02bb516d3d731126d3fc6ac8176a8f61fc47d3241f3adc1c",
+    "src/egis_soc/evaluation_boundary.py": "4e9948b8bba98584960902967cc43c96b8a6a1ce5b6167763e0b51655e5c62ae",
+    "src/egis_soc/evidence/__init__.py": "42a6b3dc3b2ecbc22c7ebc216f18af15f60cd362dc842354739961b1a28fa9a4",
+    "src/egis_soc/evidence/accepted_evidence.py": "a3fd1a1e757826102a7037aa9d3bcb04454107cd80c6b3667ef94545b68daeab",
+    "src/egis_soc/evidence/annotation_store.py": "2e2632f594880b6867f618f5aabc0d5e558768d30d559ea510d424a3aa0da89b",
+    "src/egis_soc/evidence/canonical_ingestion.py": "26fcb380954ed8e89c4d13e5df8d78a9400419112c58c80925883ad54c505e85",
+    "src/egis_soc/evidence/evidence_identity.py": "b82f89ea87e2266374e15886e477cd6bd1f9fe96113ed39178683fae10df2481",
+    "src/egis_soc/evidence/evidence_store.py": "324416d93005d64a542bc82263fda0d6c11a949ce67a9ea6db840fd09ea746f0",
+    "src/egis_soc/evidence/incident_scope.py": "fdd8afb1fe9269eb925df9afd4e86000e9a4c394aa27f2fdcf41995e52cea919",
+    "src/egis_soc/evidence/pilot_dataset.py": "24e7c9a888c7072c03853a59be02cce6106806a21eab344798fe259134de53dc",
+    "src/egis_soc/evidence/real_evidence_ledger.py": "fe92c27216daeb63a77137e42270854770c541dd29e1ef9dd89ff037b599ff02",
+    "src/egis_soc/evidence/real_incident_scope.py": "142692e0e1057c29cea859214db9f2ac26ab31da2f26af8d9bfb5fc4b4dce47e",
+    "src/egis_soc/evidence_identity.py": "9fb714d3edc1f3284c7245300fd450fd29ada7a5b3212aae8122b1bd65b89481",
+    "src/egis_soc/evidence_store.py": "8d2ee0550182a671de392ae0e1be08c30e38b3bee1e0b5e27f3056e54e7e27da",
+    "src/egis_soc/fresh_validation.py": "3595163564513c3e9b036b89d6fdbbf016e46d6aa0007107fc0b51e80a139e3b",
+    "src/egis_soc/governance/__init__.py": "6becc001ed2b5edb4c071345b1560411261da22186c600a8d50e16f464508389",
+    "src/egis_soc/governance/development_lineage.py": "25ccc3d785d1741716f1df77df1d6e1dc3e1348106912a523b253a53bbd05deb",
+    "src/egis_soc/governance/development_review.py": "0d82d54ed4a3ce1efbf8447528cca8de3a374a1b72557950e39ae50f5c74b7cd",
+    "src/egis_soc/governance/evaluation_boundary.py": "655fd3e18bad8616ee77454946cac7c71808862098c93c5aa85f7c840ae2ac97",
+    "src/egis_soc/governance/integrity.py": "7cf5b55ebd1248df932c875a4e0019c591fb4f839671b63facba763df24cd3e9",
+    "src/egis_soc/governance/lineage.py": "598b1b28c7b0f0cb12ab8afeb501ee6dc80c568f7b1044359ce9be969b292a06",
+    "src/egis_soc/governance/split_freeze.py": "574c3917f21fef9d05587f300220097130b315092970af42cdef975641b2080b",
+    "src/egis_soc/governance/train_mutations.py": "a9203eb5dc4c103a29bbba271abe34d5bea1d89014b8fb4b6d6610eea8bff461",
+    "src/egis_soc/governance/train_negative_proposals.py": "6dcadcae8dc816540858878ac6a1e34a6e36b3708652670760fc0dead3d7ec0c",
+    "src/egis_soc/homelab_admission_v1.py": "69eb93ec7dcd0aeee3604ebe166a246660789497d2c7b8559ba8f0f640ff7fc2",
+    "src/egis_soc/homelab_course_optimization_v1.py": "875595f8ecb2bb96ef6c38e312de4c62f7a2d905048e2e968e1c5ae9ddab5bee",
+    "src/egis_soc/homelab_course_semantic_v1.py": "d044b548bb11180281e8db10010bba3e5549fdd4225151ebd4877aef398e939e",
+    "src/egis_soc/homelab_runtime_v1.py": "49c1da304fb208f45c3c6961ec961d43501b50380257eec2a32fac0565c5381c",
+    "src/egis_soc/homelab_splunk_v1.py": "7b13678324dbf020fb8a0e63a8bdd2dc840abf033d7ab66f2bddf75243f1366c",
+    "src/egis_soc/homelab_worker_v1.py": "7a93a9cca7e91b44d067a0fd9f2af89bc9ca0b579cd0da6d7bb60003d43ab481",
+    "src/egis_soc/incident_scope.py": "3af1cd6a51341859d328713f69fe0e6a685a16b0f0e729ffc8ef653643f836d6",
+    "src/egis_soc/ingestion.py": "e95943b24d20c5b0ab5ffe312aaeeff9e94503587658f253df5151b9d5f67cdb",
+    "src/egis_soc/integrity.py": "ac623675f0ecf98a1acaabbe4015d07f536a7115635f590d5fe28973a071b9be",
+    "src/egis_soc/lineage.py": "38dda3a77f84f940a81f222ebb49c05e03264391a278912d7204e63952d0a237",
+    "src/egis_soc/o5_adapter.py": "dcd17ab21bb3ce9bc3fbaf367ba4ebe09a0b360b50db73dc5e487b409fde71c1",
+    "src/egis_soc/o5_binding.py": "33830b2088430280a28b19afd3bd08288b352ddd3eb33378a9cc995e1b2f39df",
+    "src/egis_soc/o5_private_diagnostic.py": "7be9dcf4b0f68132b33094b39f7bf320f2b134e95dc1a7722f22cc987d292c40",
+    "src/egis_soc/o5_run_diagnostic.py": "79366efb0b5e138b857af84292d01aefa557c8198d2fad18d9f719ec400d1eb2",
+    "src/egis_soc/offline_v6.py": "b245a8addeb49918398002c87cd3787a826e64961e3c4dbd7a757c9667f30c14",
+    "src/egis_soc/operational_quality.py": "62e076b40f4e33cdd67936fd8d50a27be2003fe66a309a8f1234070df1f7540b",
+    "src/egis_soc/operational_runtime.py": "5cb51db4ab553cdebc10150b8bf9dda21443a1e65ab67ab78b8edd1453e862c7",
+    "src/egis_soc/otrf_replay_preview.py": "31d9ad01df20effc3148ddbfcc3253a3b2b56c38fb30115cb950ea155c3d00f6",
+    "src/egis_soc/pds01/__init__.py": "52e9e66c3593ae3772b817d77db4a743fd3fa4e25c249454de1411cded6d9ba1",
+    "src/egis_soc/pds01/accepted_development.py": "c4af66376e4d59ba8128960e497f2c5737264658c9ac21dd96897bea736caebc",
+    "src/egis_soc/pds01/applicability_hybrid_v1.py": "c2ac32e13a4083cec7f696c1dbc36726a2ca2a1c6a996b07944a99682cf9de3f",
+    "src/egis_soc/pds01/course_natural_observation_v2.py": "fdafdb32e0cdb5fbbca8deed2a2753acdd048d3bcb43db4de81814b5a8b9f61d",
+    "src/egis_soc/pds01/course_natural_v1.py": "3bcd3e474a6056f23d0cf693e5ee2a1b0645b031301cb7eb4e2bafffae386eeb",
+    "src/egis_soc/pds01/d03_review_runtime.py": "fc3a65016f614f1db6a1955b69cb1fd9f3e90400a468db55217417198d34a9ee",
+    "src/egis_soc/pds01/development_candidate_v6.py": "a52412dc7188740a74ab261f82fc39de6e17d7ed3e9c316d5bcace7bca97a099",
+    "src/egis_soc/pds01/development_claim_contract_v1.py": "12b90134008673f88d44ff0867617e79cf574f808acd5428f618124216659e84",
+    "src/egis_soc/pds01/development_runtime.py": "576485dbfc1783fa503343145823ed84a1f909d39864c759070f594c1895f33a",
+    "src/egis_soc/pds01/evidence_nli_compact_v1.py": "563bc7491c301e65c71e6e2a7f645b933d7ef6dee860575308ba9314d97acaa4",
+    "src/egis_soc/pds01/hybrid_compact_v1.py": "a13778b65197741d9f3348721db808f2bfb16428efd1a85dea8427a702986c4c",
+    "src/egis_soc/pds01/hybrid_nca_candidate_v1.py": "b232f2a2a8255f849ddeaf91317d7f6656aabc256f01b1b2fb3ce76feb29c1b8",
+    "src/egis_soc/pds01/natural_claim_adapter_v1.py": "99a7bfa0536cf01f3d8badcc477da45d1c19d215f8c8cb57b51c3dd9864c540f",
+    "src/egis_soc/pds01/natural_claim_adapter_v2.py": "5364d41723d89cb453860693c8dc56025897b998009ad81bcc404c1d51b2c2e9",
+    "src/egis_soc/pds01/omission_repair_v2.py": "fef271c556dbc0b497bccb510235e4fb4ca6b0a9bd8080b7fe05011518a35068",
+    "src/egis_soc/pds01/pds01_boundary_manifest.py": "4b43071f344e765c8a84515c3c081317aafcd98def23a407ec3170a5e94c983b",
+    "src/egis_soc/pds01/pds01_fixed_population.py": "88abaddbf79e207352bbfa9b000da50cec8920e85376c2af7a6ce3b9ba74cd7f",
+    "src/egis_soc/pds01/pds01_owner_response.py": "cf19c168e941679289d8c2a92cc4fe41d5d84d3094a602630646c70c14704ded",
+    "src/egis_soc/pds01/pds01_owner_review.py": "70e81723df664891e35bccb772690c48c06bdad0211b9c40f48359c632f80fd4",
+    "src/egis_soc/pds01/pds01_review_acceptance.py": "9b1d5de3ad1477e0f9f861c354c893517edc619a32041b40298d304a0413e7d0",
+    "src/egis_soc/pds01/pds01_review_workflow.py": "be985aa0e48eccfb6c0dfeced68d649a38d283b0b75d45030c42f201f9b9144d",
+    "src/egis_soc/pds01/pds01_v3_ledger.py": "76b0917d474414e2d78ab16a12713b792cb5e23cb4c07d3b6f410c17e62d7521",
+    "src/egis_soc/pds01/reliability_candidate_v6_r1.py": "0213014d69497615325ca566d48ba526909573ed4663a3d12fbbb777ee2c4590",
+    "src/egis_soc/pds01/reliability_decision_v2.py": "f86b71f0999973a6b8a9127a956c06cc10155c290813a8c04aa49f17bad1e23f",
+    "src/egis_soc/pds01/remediation_candidate_v1.py": "5336e67e04aaff14576a251095af66285320aa75cd4a59a22ebc5c348115f674",
+    "src/egis_soc/pds01/remediation_candidate_v2.py": "9f26aa51566941aa953a705419c0cf180c4af09cd15fc69923cea362652c3e95",
+    "src/egis_soc/pds01/remediation_candidate_v3.py": "751bf5c65282a08dc635e3f6a4e71a89e2f3efa99e3e7cde4219e72c196037d1",
+    "src/egis_soc/pds01/scenario_review_packet.py": "eaa43303fb26480915f8f6ed7409db09ef098276c8fb39404386e8bd6b5c5685",
+    "src/egis_soc/pds01/semantic_hybrid_v5.py": "69ce80e48dc3beab28e9dd85d6c35bdb819585ac95caef5e8df18c4cfbf91481",
+    "src/egis_soc/pds01/semantic_rules_v6.py": "965bd1c21ad97a72d9a1aade38c0954ad1c500bc619b2cf83bd3062b163a4cea",
+    "src/egis_soc/pds01/semantic_verifier_v1.py": "3c7139fbbb6cbdbe26df9ab9365505b96f16ff094ea5f10df5dc603d0eb9a80d",
+    "src/egis_soc/pds01/structured_candidate.py": "92bbe477f94a197da7385870c053eda9482f641bd2418adb15abc07febfb1df6",
+    "src/egis_soc/pds01_automated_review.py": "4af110b881e0e3b49043ab2f5445271951aa529cd780b2be45644b9b566c2802",
+    "src/egis_soc/pds01_boundary_manifest.py": "277e7ef365e892ffa25bbd38de44701425cfa330ccf8ba13758122ce9ead7adc",
+    "src/egis_soc/pds01_owner_response.py": "629efba660b5a049d5ddb52c9f7cda2df38cbd60707fe854f03ba2e038dd4b29",
+    "src/egis_soc/pds01_owner_review.py": "004e749bbcbe46b812b8aed998676264c087c041140671f2dbf3ce6722c5e4a3",
+    "src/egis_soc/pds01_provisional.py": "7a91c4bc931ab13f0be94ba7d67151d7f03b8ca50a33cbd3c37ca3b2c4c00e56",
+    "src/egis_soc/pds01_review_acceptance.py": "e5b09c9b0070eb3430cdc64bc93509c60f82dad13e2277f784355f201171e106",
+    "src/egis_soc/pds01_review_workflow.py": "5b7fe91f400f2801f87e4d842ab9d9b885d8896017b20a6d582f8f2f943d7e42",
+    "src/egis_soc/pds01_v3_ledger.py": "97fc31c2bdb110cb20388e469c3cc36dbef7f75846f925540abaa1c50199a497",
+    "src/egis_soc/pilot_dataset.py": "db30e5aef166539939c12a1ba8b0a73aff29563e1513b9caee9ea898eb111243",
+    "src/egis_soc/prospective_lab_v2.py": "c6b33c01f53c5cce3eb3a549d0acc778c504b748ff1568dbbfddc2faadf0b7c1",
+    "src/egis_soc/public_dev_intake.py": "14b1254923ee8645d3d385312159c7374e0fade4bad5cbda6afdf8fae206b4b0",
+    "src/egis_soc/public_pilot_activation.py": "add754d0d3a44a88aa8f7b36f23a1f9d17ed3f2b3e60dc7d8c9c675a0edd0a4f",
+    "src/egis_soc/public_pilot_intake.py": "c8eb0725762a14180cf535040a09d62814f7448ff873706bd47129c920abe0e1",
+    "src/egis_soc/public_xml_boundary_preview.py": "2de20c266f38764954492dace216ded1fa419dfe1f68c91075a4fde5b22f5729",
+    "src/egis_soc/real_evidence_ledger.py": "33b9cb4763eb4550a906f01cfdea46fa0c1ce110a153649f977e4e1c7c4149df",
+    "src/egis_soc/real_identity_preview.py": "a4d4a3b7e4e6a6d00dd64b3a4d66cb087f86c090478ea7934b41197a4938f5b5",
+    "src/egis_soc/real_incident_scope.py": "c5e8dbee90e61dfb5e18ce5590d749b50758050b3f10e2467ed2c89674993824",
+    "src/egis_soc/scenario_review_packet.py": "ad69d2273c3b488afd81c636ef16376c80e5312188b71b3dfb9385f39bdcc37f",
+    "src/egis_soc/schemas.py": "b74031915749de1e3ad0c79e6305510f5a220a051b052aa9c8d540ffd8289e69",
+    "src/egis_soc/solo_development_authorization.py": "96ee2238fbad5f55f397f4b56158520f42cace7627a98267d015508f130dd2bd",
+    "src/egis_soc/source_authorization.py": "4a737d099aeef030316c33fff0f0c9a99d52cda8349abb984fd154ba9494bb7b",
+    "src/egis_soc/source_registry.py": "9286ce32c08644b17492afb6cc7c2d78f69c84083e875fc6712cd383b4aaa81a",
+    "src/egis_soc/sources/__init__.py": "a510f81cd59af554644d003a76e437c6e05eddb68b3b163e3ff5560b16902804",
+    "src/egis_soc/sources/o5_adapter.py": "cc94a257d2dd1ab1af19435b3925063b98caa4a836fd2583335cf193d4e517b4",
+    "src/egis_soc/sources/o5_binding.py": "02b6bb2c066dac1d2df41d6fcde020adec9fa390284796ff6ac90a604cc0e27d",
+    "src/egis_soc/sources/o5_private_diagnostic.py": "f2703acc49e836b5074a343750166b572f51a06b448dc87d3c4244ed6bee0db8",
+    "src/egis_soc/sources/o5_run_diagnostic.py": "1b1bfab930c58d50bf53481be3a81c59097d094ddaa77d6fbdcc623cf9dc71a3",
+    "src/egis_soc/sources/otrf_replay_preview.py": "b66bb9ba1692ff7d79c3843f0eb0a64de62de0d68cd97c7572801cbf517e3c12",
+    "src/egis_soc/sources/public_dev_intake.py": "760be44970d8d76eaebffbb77f43d38fb575f689bf6b0ef5fd8a7618eaba83f0",
+    "src/egis_soc/sources/public_pilot_intake.py": "d8fd6b307848089ef9b5feeae9b4b6e27311fa776b4a63a319ad7582bd8d3824",
+    "src/egis_soc/sources/public_xml_boundary_preview.py": "fb4f1a1f3b5ffabe1b5ff42e22267f213c62f334361f42c522a3db5ad75b4a77",
+    "src/egis_soc/sources/real_identity_preview.py": "a912e5ba45e64fa4340d1ec9a9d3dc6075ff8fa9247d9d704812bc56b49435d8",
+    "src/egis_soc/sources/source_authorization.py": "9db52a736e5f5da3b4c1286e74fb86432933a060eabdc29e57527d1f8eb4320d",
+    "src/egis_soc/sources/splunk_xml_replay.py": "7f6ad7ac0a6748c6dd9971fa12a97661fb7465016d8540be8f0a87afe819c989",
+    "src/egis_soc/split_freeze.py": "0be1d2365fcf22a5a84f4b2bc020f85df5ad8e6f3aa2b54ec1870bb6bf5947fb",
+    "src/egis_soc/splunk_xml_replay.py": "ce57292a10bea6cb261005a540dc5f239918d35d1bc08955a7fcabc98da1680e",
+    "src/egis_soc/summarization/__init__.py": "5307ec1c3e53ec835be006e9868d9122ed944f9111bb4aeb00d485a6ce100cd1",
+    "src/egis_soc/summarization/atomization.py": "f9c4a485e70e7b0e99cbc3c16c3ca779600198d19a4f2f0f4913885daabd3f09",
+    "src/egis_soc/summarization/contract.py": "926ffc50158918bddf28559ff123715e3571e94eb90a67e2b617d825eded6d55",
+    "src/egis_soc/summarization/final_report.py": "661167321fd5c8df6a18bc0d419c7ca7515ca89b2f30627a192a18eaee009a20",
+    "src/egis_soc/summarization/generation.py": "d723769030b4d5db260408de9c97a4045ac3207b0fffaa0fcd3ca30b16e3bd0f",
+    "src/egis_soc/summarization/omission.py": "dc396ce89601d51ec687146dfee91824da808c28d119548c1ab4e05118f5771e",
+    "src/egis_soc/summarization/qa.py": "f89924fc4dd6c194113b4697af8142b414e2c4848e6d7487dc11113fd3c308b1",
+    "src/egis_soc/summarization/review_api.py": "2a488211e58fdf5e514c238cae3e78a06887bce0c936a7dc34225fbea773e2e7",
+    "src/egis_soc/summarization/review_v2.py": "90490489d0e97b6fc6ae4b8fd6213f3116c28c4c462b633207a72df74fe4be5e",
+    "src/egis_soc/summarization/s1.py": "9c0037a7e376c03709c065ab19342de5a47398950b2e6bcfe3964e9b73c43219",
+    "src/egis_soc/summarization/s2.py": "5e85a89ea9703537d2477810a9d21a8e00700a41e54c76f4c46927944dda7465",
+    "src/egis_soc/summarization/s3.py": "41e8d523e84edfaf8459cc43df5f0f36b3360bca3dfc5c177f7849c007e11f73",
+    "src/egis_soc/temporal_grounding_v3.py": "07695d0b4cce264a975018d07927939c936b1c2ea42a3220ff496b4773ca92ac",
+    "src/egis_soc/train_mutations.py": "775386d5bb8bc939341e9fa6b9f03a804aefcc466c6482347d9730c3d838ca7c",
+    "src/egis_soc/train_negative_proposals.py": "6d6c23148c1f9ae30ec3a39b1189262c03f9cafc9f09777e6fdf17d73deba18d",
+    "src/egis_soc/w6_environment_b.py": "58c74786367d7635d1cfc5635f4c731c9537795e341b8240c2952428a4fc4c08",
+    "src/egis_soc/w6_profiling.py": "ee02ae49a1c6b4efff594fcd3d193d32f1838dfc88fd50abb1647f46eb193924",
+    "src/egis_soc/w6_robustness.py": "eaa23d2bf9f5b5fa3a0f22eb22d86654b09979a3ca78572023732535a0604407",
+    "src/egis_soc/w7/__init__.py": "6b834d6a969d2c155bf87a1d2b01258ac6482bf825eda635b554499b523c52bf",
+    "src/egis_soc/w7/ablation.py": "41ae803f961b8868e7de1cbea022a706c8a1bd261c5830fe8b9f7941db19f967",
+    "src/egis_soc/w7/agreement.py": "0ee4f4cec57938ccb8098ef147da30b9d35cf95fb67636e0b0d06af4a127f448",
+    "src/egis_soc/w7/bootstrap.py": "82c23cb0f2f1892afed07915519a0a8ea65a800c4ac104bf821e5c1b109e2de7",
+    "src/egis_soc/w7/calibration.py": "4deb3cfec8c864a9b71438043b238bc047c6370fdac48546efdbb0f8ff9aa340",
+    "src/egis_soc/w7/count_cache.py": "59d4f93fbedb57de1c7dd802598b2d3a7c67b1d4d9e86d89a19479a91dacce17",
+    "src/egis_soc/w7/metrics.py": "57b4874507cfdcef3baa0f037a6f9cb259240696a64e21288c784922a48ae2d9",
+    "src/egis_soc/w7/readiness.py": "107f43c14060a60a67401506ac1b0dfcef862d521ee1cbcf76cf6fb3e05dead1",
+    "src/egis_soc/w7/scenario_catalog.py": "f5427450e49ef1bc3440e9d08e1344febf8ac52c073ef91c9ad4b6d7d0640ab9",
+    "src/egis_soc/w8_actual.py": "c596b4eb42c6b743df9c193eba3d3d7103a963107648617f154ca82027924d49",
+    "src/egis_soc/w8_api.py": "59b143ef94475300b8d6e254d4a6d65027df2affa07266ac29d61d97fa2b7386",
+    "src/egis_soc/w8_auth.py": "55620c2f914d59b2590e346adc246b7b34b990b4975223e65126395277e14a8f",
+    "src/egis_soc/w8_demo.py": "de9c58e8b5ef29e8c2762c72c8fe518792332611e7cb149fe596783bf3201a7a",
+    "src/egis_soc/w8_splunk.py": "df548e2cab516cf8bcd7f6b198b1fb71be6a7eb40b32e12afd808e910bffa1ec"
+  },
+  "model_lock_sha256": "fc9d372376256da950930797ee8eb62db6febd280d679f2999b56f6d3d03ec2b",
+  "model": {
+    "context_cap": 2048,
+    "file_sha256": {
+      "README.md": "c1d2045f515eb23e6edee371c86b000697ad3039521933d21ff5b53b8b631fbe",
+      "config.json": "f0d479a376b7deb30d5a00c14114f40b937097d0791ec20ca95e57347ae76391",
+      "model.safetensors": "86c32c52ce38b8f26e028ca959b06daee3a5f3f6947c63258bc8695dde88a465",
+      "special_tokens_map.json": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+      "tokenizer.json": "05c5c40d6a7c23400de4486f6cb365b9a858de6da81bdcbfe1aff016d2a2cc23",
+      "tokenizer_config.json": "9654072f7c873161814043cf08cb5ed72f71d0b935abcd4e267935cb34352c21"
+    },
+    "id2label": {
+      "0": "entailment",
+      "1": "neutral",
+      "2": "contradiction"
+    },
+    "model_id": "tasksource/ModernBERT-base-nli",
+    "revision": "de4ab7e77845098b7fab7f6ab9d370ddff27b19c",
+    "tokenizer_configuration": {
+      "added_tokens_decoder": {
+        "0": {
+          "content": "|||IP_ADDRESS|||",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "1": {
+          "content": "<|padding|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        "50254": {
+          "content": "                        ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50255": {
+          "content": "                       ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50256": {
+          "content": "                      ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50257": {
+          "content": "                     ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50258": {
+          "content": "                    ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50259": {
+          "content": "                   ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50260": {
+          "content": "                  ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50261": {
+          "content": "                 ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50262": {
+          "content": "                ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50263": {
+          "content": "               ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50264": {
+          "content": "              ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50265": {
+          "content": "             ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50266": {
+          "content": "            ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50267": {
+          "content": "           ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50268": {
+          "content": "          ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50269": {
+          "content": "         ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50270": {
+          "content": "        ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50271": {
+          "content": "       ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50272": {
+          "content": "      ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50273": {
+          "content": "     ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50274": {
+          "content": "    ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50275": {
+          "content": "   ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50276": {
+          "content": "  ",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50277": {
+          "content": "|||EMAIL_ADDRESS|||",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50278": {
+          "content": "|||PHONE_NUMBER|||",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50279": {
+          "content": "<|endoftext|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        "50280": {
+          "content": "[UNK]",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        "50281": {
+          "content": "[CLS]",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        "50282": {
+          "content": "[SEP]",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        "50283": {
+          "content": "[PAD]",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        "50284": {
+          "content": "[MASK]",
+          "lstrip": true,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        "50285": {
+          "content": "[unused0]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50286": {
+          "content": "[unused1]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50287": {
+          "content": "[unused2]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50288": {
+          "content": "[unused3]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50289": {
+          "content": "[unused4]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50290": {
+          "content": "[unused5]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50291": {
+          "content": "[unused6]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50292": {
+          "content": "[unused7]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50293": {
+          "content": "[unused8]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50294": {
+          "content": "[unused9]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50295": {
+          "content": "[unused10]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50296": {
+          "content": "[unused11]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50297": {
+          "content": "[unused12]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50298": {
+          "content": "[unused13]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50299": {
+          "content": "[unused14]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50300": {
+          "content": "[unused15]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50301": {
+          "content": "[unused16]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50302": {
+          "content": "[unused17]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50303": {
+          "content": "[unused18]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50304": {
+          "content": "[unused19]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50305": {
+          "content": "[unused20]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50306": {
+          "content": "[unused21]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50307": {
+          "content": "[unused22]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50308": {
+          "content": "[unused23]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50309": {
+          "content": "[unused24]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50310": {
+          "content": "[unused25]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50311": {
+          "content": "[unused26]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50312": {
+          "content": "[unused27]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50313": {
+          "content": "[unused28]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50314": {
+          "content": "[unused29]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50315": {
+          "content": "[unused30]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50316": {
+          "content": "[unused31]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50317": {
+          "content": "[unused32]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50318": {
+          "content": "[unused33]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50319": {
+          "content": "[unused34]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50320": {
+          "content": "[unused35]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50321": {
+          "content": "[unused36]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50322": {
+          "content": "[unused37]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50323": {
+          "content": "[unused38]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50324": {
+          "content": "[unused39]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50325": {
+          "content": "[unused40]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50326": {
+          "content": "[unused41]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50327": {
+          "content": "[unused42]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50328": {
+          "content": "[unused43]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50329": {
+          "content": "[unused44]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50330": {
+          "content": "[unused45]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50331": {
+          "content": "[unused46]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50332": {
+          "content": "[unused47]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50333": {
+          "content": "[unused48]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50334": {
+          "content": "[unused49]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50335": {
+          "content": "[unused50]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50336": {
+          "content": "[unused51]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50337": {
+          "content": "[unused52]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50338": {
+          "content": "[unused53]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50339": {
+          "content": "[unused54]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50340": {
+          "content": "[unused55]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50341": {
+          "content": "[unused56]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50342": {
+          "content": "[unused57]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50343": {
+          "content": "[unused58]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50344": {
+          "content": "[unused59]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50345": {
+          "content": "[unused60]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50346": {
+          "content": "[unused61]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50347": {
+          "content": "[unused62]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50348": {
+          "content": "[unused63]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50349": {
+          "content": "[unused64]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50350": {
+          "content": "[unused65]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50351": {
+          "content": "[unused66]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50352": {
+          "content": "[unused67]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50353": {
+          "content": "[unused68]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50354": {
+          "content": "[unused69]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50355": {
+          "content": "[unused70]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50356": {
+          "content": "[unused71]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50357": {
+          "content": "[unused72]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50358": {
+          "content": "[unused73]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50359": {
+          "content": "[unused74]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50360": {
+          "content": "[unused75]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50361": {
+          "content": "[unused76]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50362": {
+          "content": "[unused77]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50363": {
+          "content": "[unused78]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50364": {
+          "content": "[unused79]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50365": {
+          "content": "[unused80]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50366": {
+          "content": "[unused81]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        "50367": {
+          "content": "[unused82]",
+          "lstrip": false,
+          "normalized": true,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        }
+      },
+      "clean_up_tokenization_spaces": true,
+      "cls_token": "[CLS]",
+      "extra_special_tokens": {},
+      "mask_token": "[MASK]",
+      "model_input_names": [
+        "input_ids",
+        "attention_mask"
+      ],
+      "model_max_length": 1000000000000000019884624838656,
+      "pad_token": "[PAD]",
+      "sep_token": "[SEP]",
+      "tokenizer_class": "PreTrainedTokenizerFast",
+      "unk_token": "[UNK]"
+    }
+  },
+  "deployment_lock_sha256": "0c4a440177173b6e8e7e1b0c643a0f7115b80faf384b36f1d3e196f5fce76ba4",
+  "case_contract": "existing fixed_roster; cited incident/tenant evidence only, no retrieval expansion",
+  "views": "typed relation + source graph + eligible same-record local; compact local for compact candidates",
+  "policy": {
+    "local_minimum": 0.8,
+    "local_margin": 0.2,
+    "global": "unchanged combined_label",
+    "batch_size": 6,
+    "fit_or_calibration": false
+  },
+  "metric_source": "course_semantic_bench_v1.metrics_for; original 59-gate roster",
+  "gate_matrix_source_sha256": "a5703da7ef0c289fe13d4033d0f45bae48973d90ccfd197bce09af1f565b5c61",
+  "historical_baseline_manifest_sha256": "2149d2de0c0b4cad5c8f13be848e41a754deb9d36465d6b134aac80a667ea2b0",
+  "cohorts": {
+    "challenge": {
+      "count": 168,
+      "requests_sha256": "3862477664f2c30a773a2dcea99a9c171889e1502f749f520324b696afbba047",
+      "references_sha256": "7e43af7e87c3aca208581626b6b7a637d6ad7b71565038ff4e455a7b7114cc03",
+      "class_counts": {
+        "supported": 56,
+        "contradicted": 56,
+        "insufficient": 56
+      }
+    },
+    "order_probe": {
+      "count": 32,
+      "requests_sha256": "f2c084bc2cd96f67dae6d0cdb484c1c8187c992a029aef27a761f82daf690bc4",
+      "references_sha256": "c9ed25c362be05864b351562515e2a68237b6fb1bc085e50bb53ec94a4253b98",
+      "class_counts": {
+        "contradicted": 16,
+        "supported": 16
+      }
+    },
+    "new_natural": {
+      "count": 48,
+      "requests_sha256": "59d5c0cceffbb001ca3731f50c6b9236e22a3c49909bd227ad3c0f574e77bb35",
+      "references_sha256": "c1ad9abe7736dea4a076c0fb35a0dd12bfb95b1d23030315222b267429e9cdde",
+      "class_counts": {
+        "supported": 48
+      }
+    },
+    "natural_s0": {
+      "count": 9,
+      "requests_sha256": "5ab3d56961de0e7210cc479f8c1a2b2a2ed6aea4a5ae08f12403a3eb8363b5df",
+      "references_sha256": "fe688feb6eb3ad5a4f9d3a955392aeef46d26fdf6ecfcb54e862b1443e67a8bd",
+      "class_counts": {
+        "supported": 8,
+        "insufficient": 1
+      }
+    },
+    "natural18": {
+      "count": 18,
+      "requests_sha256": "31da14249407b3320037095fdfdb16b5caf751f07bc65ad18f8837d568e6c1e5",
+      "references_sha256": "44dc27c60029afc2071ad8ee4bec609d6f8c48e8c914b2784a747e1b70b733f2",
+      "class_counts": {
+        "supported": 18
+      }
+    },
+    "controlled200": {
+      "count": 200,
+      "requests_sha256": "c2204d72d9fe44a493ff5f5334f97cb893d695d8076ed545dc359aa3b120f3e5",
+      "references_sha256": "9d4427517cbb78b1901fc24391548ecd178081f1abe83497f9c92bf7fc4b7c66",
+      "class_counts": {
+        "supported": 40,
+        "contradicted": 40,
+        "insufficient": 120
+      }
+    },
+    "draft20": {
+      "count": 20,
+      "requests_sha256": "0dfba47380d302fae5b00f3d85715255de85816e6008e3abc1310249c2275ac4",
+      "references_sha256": "374b3548bf2c723760e6a9020752797a9679f22a27652ae5c4cfee693d7528d6",
+      "class_counts": {
+        "supported": 15,
+        "insufficient": 4,
+        "contradicted": 1
+      }
+    },
+    "natural36": {
+      "count": 36,
+      "requests_sha256": "f354623f8fae0418b5c80e146bad6bf52fa4c33f04111388773ba9c3e9be1aa4",
+      "references_sha256": "8ef35df85eb1f421a2740b8ab672ce30a94afaa0d0a7707dcd8b247733daa571",
+      "class_counts": {
+        "insufficient": 15,
+        "supported": 21
+      }
+    },
+    "weak150": {
+      "count": 150,
+      "requests_sha256": "a614fd0a81e6719e1c2bb1a709ec7caa86d4d10abdcb77212a70386606081f3f",
+      "references_sha256": "31cbb518ecaa2fcb3f5222571244d23e52c73f79354bb860dccec4192099c654",
+      "class_counts": {
+        "supported": 50,
+        "contradicted": 50,
+        "insufficient": 50
+      }
+    }
+  },
+  "semantic_hard_id_set_sha256": "e468e562f6166d62cc5bff126e866196a574cc24448cc66751087c8b9f46a032",
+  "semantic_hard_count": 60
+}

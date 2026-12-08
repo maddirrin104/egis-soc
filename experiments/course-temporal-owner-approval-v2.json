@@ -1,0 +1,14 @@
+{
+  "decision_id": "COURSE-RQ1-RQ2-TEMPORAL-V2",
+  "disposition": "OWNER_APPROVED_EXACT_DOCUMENT",
+  "proposal": "docs/course-rq1-rq2-temporal-authorization-v2.md",
+  "proposal_sha256": "7dae8853845390a4b7efe1db9a94284dffb294fca02df8be199681d58c4b8211",
+  "qualifying_receipt_sha256": "0676fe55741f7f5a14bdaf09c5b0d9ad169d05c360c12f5aa654313beee15bc3",
+  "qualifying_implementation_sha256": "23937265d1f195ff99cfc9cdb3cb9344f3dfffe3b7bb1f5381d0410b515e7693",
+  "evidence": "Explicit project-owner approval in the execution session, naming the exact proposal, qualifying Cycle 2 receipt, and implementation hashes. Preconditions verified against the sealed receipt and source.",
+  "scope": "EXPOSED_ENGINEERING_FREEZE_ONE_RQ1_REPLAY_CONDITIONAL_SAME_CANDIDATE_ONE_RQ2_REPLAY",
+  "gate_a_waived": false,
+  "confirmatory_h1_h2_authorized": false,
+  "protected_evaluation_authorized": false,
+  "operational_promotion_authorized": false
+}

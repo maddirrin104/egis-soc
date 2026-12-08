@@ -1,0 +1,6 @@
+{
+  "source_archive": "w8_02_actual_positive_v5/generation",
+  "draft_text": "Actor alice attempted a logon on host WS01 which failed [E-P1]. Subsequently, alice successfully logged onto host WS01 [E-P2] and created the process cmd.exe [E-P3].",
+  "draft_text_sha256": "317c6ca04ec98c704c406e01e68bc405bc00c4cb356d96222ac1aaf31a6750ba",
+  "response_json_sha256": "03b1cdb81eb86c5d25f46ed86f75aaceed1f271ea0bec3d1bfa5819f1c9677d9"
+}

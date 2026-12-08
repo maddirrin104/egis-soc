@@ -1,0 +1,21 @@
+diff --git a/docs/research-protocol.md b/docs/research-protocol.md
+--- a/docs/research-protocol.md
++++ b/docs/research-protocol.md
+@@ -173,0 +174,2 @@
++
++**W2 solo development pilots (D-020).** A named project owner may act as raw-data custodian and sole human reviewer for authorized Environment A development pilots only. Fix the source/evidence snapshot before review and retain the actual actor identity, UTC time, source/run and incident-boundary evidence, S/C/I and critical-fact rationales, corrections, and access audit. This owner review is not independent double annotation or confirmatory gold and must not enter held-out test/OOD or a primary confirmatory pair/fact manifest through the development-only path. The preceding test/OOD double-annotation, blinding, gold-isolation and adjudication requirements remain unchanged. If those gates cannot be met before W7 evaluation, report the deviation and actual missing counts and downgrade the affected RQ claims to exploratory/feasibility.
+diff --git a/docs/annotation-guidelines.md b/docs/annotation-guidelines.md
+--- a/docs/annotation-guidelines.md
++++ b/docs/annotation-guidelines.md
+@@ -151,0 +152,2 @@
++
++**W2 solo development review (D-020).** Outside held-out test/OOD and confirmatory gold, the owner may manually review source-derived development-pilot claims and critical-fact candidates against a fixed, incident/tenant-scoped evidence snapshot. AI proposals remain pending until an actual human action records the owner's real identity, UTC time, snapshot and evidence IDs, S/C/I judgment, observability, criticality, uncertainty, reason code, rationale and correction history in a restricted audit. Mark the audit `review_mode=solo_owner`; a W1 `annotation_source="human_reviewed"` value requires that actual action and does not imply independent review. A self-correction is not an independent adjudication. Keep development labels and fact inventory separate from inference input and from confirmatory evaluation gold.
+@@ -157,0 +160,2 @@
++
++**Solo-review reporting (D-020).** Do not calculate Cohen's kappa, Gwet's AC1 or two-rater agreement from one person. If the owner later reannotates blinded units after a delay, call it intra-rater consistency and report the timing and limits. The test/OOD double-annotation subset and its prespecified agreement procedure remain required for confirmatory claims; absent that evidence, affected claims are exploratory/feasibility.
+diff --git a/docs/split-freeze-policy.md b/docs/split-freeze-policy.md
+--- a/docs/split-freeze-policy.md
++++ b/docs/split-freeze-policy.md
+@@ -151,0 +152,2 @@
++
++**D-020 development-only role scope.** If approved, the named sole researcher may combine custodian, source reviewer and annotator roles only for restricted W2 Environment A development pilots with an explicit solo-review audit. This does not satisfy the independent Environment B, held-out gold, split-freeze, W7 runner or unseal roles above; those remain pending owner review. A development-pilot record cannot be relabeled or exported as independently reviewed confirmatory evidence.

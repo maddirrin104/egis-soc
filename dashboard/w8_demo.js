@@ -53,17 +53,23 @@ async function loadReview() {
 }
 
 async function run() {
-  byId("status").textContent = "Running fixed synthetic pipeline...";
+  byId("status").textContent = "Loading synthetic report...";
   byId("packet").hidden = true;
   try {
     report = await api("/api/run", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({case:byId("case").value})});
-    clear("warnings", "overview", "timeline", "final", "draft", "omissions", "repair", "queue", "evidence");
+    clear("warnings", "overview", "timeline", "final", "draft", "nliDiagnostics", "omissions", "repair", "queue", "evidence");
+    byId("modelDiagnostics").hidden = true;
     byId("scope").textContent = `${report.incident_id} / ${report.tenant_id}; ${report.w8_demo.mode}; ${report.w8_demo.model_trace_id_note}; gold ${report.gold_status}.`;
     for (const warning of report.warnings) byId("warnings").append(node("li", warning));
     byId("overview").textContent = report.structured_report.incident_overview || "No verified free-text overview; inspect the claims below.";
     for (const claim of report.final_claims) card(byId("final"), `${claim.claim_id}: ${claim.prediction}`, claim);
     if (!report.final_claims.length) byId("final").append(node("p", "No verified final claims."));
     for (const claim of report.draft_candidates) card(byId("draft"), `${claim.claim_id}: ${claim.prediction || "unassessed"} / ${claim.s2_action}`, claim);
+    if (report.w8_demo.mode === "ACTUAL_LOCAL_MODELS") {
+      const result = await api("/api/diagnostics/" + encodeURIComponent(report.incident_id));
+      for (const item of result.diagnostics) card(byId("nliDiagnostics"), `${item.claim_id}: V2 ${item.nli_only}; rules ${item.rule_only}; V3 ${item.hybrid}`, item);
+      byId("modelDiagnostics").hidden = false;
+    }
     for (const item of report.omission_findings) card(byId("omissions"), `${item.fact_id}: ${item.outcome}`, item);
     for (const item of report.repair_history) card(byId("repair"), `Round ${item.round}: ${item.action} / ${item.result}`, item);
     for (const item of report.review_queue) card(byId("queue"), item.reason, item);
@@ -74,7 +80,7 @@ async function run() {
     byId("export").href = "/api/export/" + encodeURIComponent(report.incident_id);
     byId("export").hidden = false;
     byId("packet").hidden = false;
-    byId("status").textContent = "Synthetic pipeline complete. Analyst review is separate from evaluation gold.";
+    byId("status").textContent = `${report.w8_demo.mode} report loaded. Analyst review is separate from evaluation gold.`;
     await loadReview();
   } catch (error) { byId("status").textContent = error.message; }
 }

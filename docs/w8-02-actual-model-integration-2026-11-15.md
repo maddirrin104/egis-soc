@@ -1,0 +1,48 @@
+# W8-02 actual-model integration and readiness — 2026-11-15
+
+**W8-02C follow-up (2026-11-19):** The exact pinned NLI checkpoint was recovered from the W6 backup and one actual Qwen+NLI end-to-end synthetic case completed. The positive case failed conservative atomization after generation. See the [observed W8-02C execution report](./w8-02c-actual-model-execution-2026-11-19.md); the older readiness and blocked records below remain historical.
+
+## Scope and preflight
+
+Task: connect actual local LLM and pinned pretrained NLI to the W8 synthetic orchestrator, then attempt two model smokes without changing research protocol or frozen data. Preflight `main` HEAD remained `0228669` with extensive pre-existing uncommitted W1–W8 work; no reset, clean, checkout, commit, merge or push was performed. The two W8-01 external selected-file backups were present; their recorded manifest hashes matched, and independent relative-path/size/SHA-256 rechecks found zero errors across 266/278 protected files. The existing W8 v4 archive and controlled research files were not edited.
+
+Forbidden surfaces stayed untouched: gold labels, held-out/OOD data, split IDs, metric denominators, D-032, controlled protocol, thresholds, live Splunk and credentials. The EGIS experiment guard found no change to V2/V3 evidence representation, NLI label mapping, fusion thresholds, S2/S3 policy or research evaluation inputs.
+
+## Implementation
+
+- `src/egis_soc/w8_actual.py` is an opt-in W8 path. It loads the pinned local NLI checkpoint before generation, runs incident-scoped W1/W3 retrieval, W5 Ollama generation/archive, atomization, V2/rule/V3 diagnostics, authored-review binding, S2, source-only omission, bounded S3 and final-report projection. Default W8 `run_case` remains deterministic for offline regression.
+- The W8-only `LocalOnlyNLIBackend` subclasses the W3 pretrained NLI adapter, reuses its scoring code, and loads the same exact tokenizer/checkpoint with `local_files_only=True`. The W3 adapter source and W5 pinned source hash remain unchanged.
+- `scripts/w8_actual_demo.py` creates a new archive only, writes report/diagnostics on success or a reason-coded failure on blockage, and hashes source, fixture and output bytes. `--check` validates recorded bytes without model calls. The CLI exits nonzero for blocked runs.
+- The local API/server can load only a checked `ACTUAL_LOCAL_MODELS` archive by explicit `--actual-archive`. The same scoped report/evidence/export routes and authenticated review store then use that packet. The UI displays its mode and does not equate review with gold. A blocked archive cannot be loaded.
+- Generated claims only inherit an existing authored synthetic semantic citation review on **exact** text and citation-ID match. Otherwise they remain unreviewed, can be scored diagnostically by V2/V3, and cannot be promoted. An unknown/foreign citation fails closed; missing citations remain review warnings.
+
+## Model inventory and observed smokes
+
+Ollama was installed but not serving at preflight. A loopback-only local server was started; `/api/tags` reported `qwen3.5:4b-q4_K_M`, full digest `d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04`, GGUF Q4_K_M, 4.2B and 3,324,173,934-byte catalog size. The actual W5 generator used seed 31, temperature 0, context 2048 and output cap 192. No model replacement or download occurred.
+
+| Synthetic case | Actual local LLM output | Token counts | Full LLM + NLI smoke |
+| --- | --- | --- | --- |
+| Positive | Two sentences: failed logon `[E-P1]`; successful logon `[E-P2]` and `cmd.exe` process `[E-P3]`. Saved in `experiments/w8_02_positive_llm_v1/`; manifest SHA-256 `34b6371f6a887d7237dcd0b0af7299de7643c32c202b17cdf1a60366711069d2`. | 631 prompt / 52 output; `done_reason=stop` | **BLOCKED**: pinned NLI absent |
+| Negative | One sentence: bob's logon failure on WS02 with timestamp and `[E-N1]`. Saved in `experiments/w8_02_negative_llm_v1/`; manifest SHA-256 `6a853e2f172a7366cad37c3985dcda376a55b2211ab05f262630cca62e1c54c6`. | 326 prompt / 56 output; `done_reason=stop` | **BLOCKED**: pinned NLI absent |
+
+Both W5 generation archives passed their existing offline `verify_archive` check. The negative raw evidence included prompt-injection text; this single generation did not echo the instruction. That observation does not prove general prompt-injection resistance or factual support. The outputs were not independently semantically annotated. The positive model text is natural language and does not exactly match the authored structured fixture review, so it would remain unpromoted until a separate review. The negative model did not hallucinate the fixture's contradictory or causal claims; no such behavior is claimed.
+
+The configured NLI identity is `cross-encoder/nli-distilroberta-base` revision `b14d131f9d32668a5e6a982729b57ff6ed5dfcbd`. An explicit `local_files_only=True` load failed with `LocalEntryNotFoundError` / `OSError`: the revision and tokenizer were not cached. Current create-only positive and negative attempt archives `experiments/w8_02_actual_positive_v4/` and `experiments/w8_02_actual_negative_v4/` record status `BLOCKED` and reason `PINNED_NLI_UNAVAILABLE_OR_MISMATCH`, with manifest SHA-256 `8f999c4bbc69d8d17f901f4a3be83fc688fee32201ddabe467a506e95989d03e` and `11a2fdb72bf79b55555222ae94032d836ece8f4d5accaaf98c888cee4765477c`, respectively. Their `--check` commands confirmed recorded blocked status and exited nonzero by design. Historical v1–v3 attempts are retained but their current-code hash checks are stale after W8-02 source changes. The blocked archives contain no generated W8 report and no actual NLI prediction. No tokenizer compatibility or checkpoint label order was established at runtime.
+
+## Profiling and compatibility limits
+
+The observed positive/negative generation commands completed in 22.43/13.61 seconds wall time, respectively; those include Python startup, retrieval, local model load/inference and archiving, so they are **not isolated generation latency**. Per-stage actual-model latency, peak process-tree RSS, CPU/GPU utilization, NLI timing, repair timing and total full-pipeline latency were **NOT MEASURED**. The host reported Windows 11 Home, AMD Ryzen AI 7 H 450 (8 cores/16 logical CPUs), Radeon 860M and 32,675,512 KiB total visible RAM, with 12,672,840 KiB free at one preflight sample. There are only two generation observations; p50/p95 is not reported. No comparison with the W6 synthetic workload or research efficiency claim is made.
+
+API/UI compatibility was exercised with an injected-backend packet in offline tests. Browser smoke loaded both deterministic cases with the updated source/status display and scoped evidence; the negative case displayed one repair record. A blocked actual-model archive was rejected by the server. Actual archived report loading and authenticated review **NOT RUN** because no full actual-model report exists. A review packet remains `NOT_GOLD` even when an analyst acts on it.
+
+## Engineering and research acceptance
+
+Actual LLM generation on two synthetic incidents: **PASS**. Actual NLI integration code and no-download boundary: **implemented, offline-tested; runtime BLOCKED**. Full actual end-to-end, actual S/C/I and hybrid decisions, actual repair and analyst review of an actual report: **BLOCKED / NOT RUN**. Focused W8 **24/24 PASS**, final full offline regression **536/536 PASS**. W5-08 v2/W6 v3/W7 v8 checks PASS. The new create-only default offline archive `experiments/w8_02_synthetic_demo_v8/` passed create and replay check; manifest SHA-256 `32ac2f8be0023cbafbe5aa75eba23b4cc5614af88569aab84dfc718176d5f005`. Historical W8 v4–v7 checks are stale after subsequent API/UI/source changes and were not edited. Real Splunk: **NOT RUN**. W2/M1, W4-05, W5-09, D-032, independent Environment B, official W7 calibration and held-out RQ1–RQ3 remain open; no research acceptance or CFR/UCR/CSA result follows.
+
+Next: owner supplies or authorizes acquisition of the **exact pinned NLI revision** and verifies local tokenizer/model files and rights. Then rerun `scripts/w8_actual_demo.py` at new output paths for both cases, check the manifests, inspect actual V2/rule/V3 traces and route a successful packet into a fresh authenticated local review store. Keep any confirmatory evaluation separate from these development smokes.
+
+## Readiness reconfirmation — 2026-11-19
+
+No W8 code or model binding was changed. On `main` at `0228669522df4eb2197a1bd982f9fa5e519d7986`, the configured `.venv` was Python 3.14.7 with `transformers` 5.22.1 and `torch` 2.15.0. A direct `LocalOnlyNLIBackend()` attempt with `HF_HUB_OFFLINE=1` failed at the pinned tokenizer/config lookup with `LocalEntryNotFoundError` and `OSError`; no download occurred. The Ollama executable remained installed, but its loopback API was not serving during this check. The prior positive/negative actual LLM generation archives remain the only observed W8 model executions. No new actual NLI, hybrid, repair, final report or authenticated actual-report review was run.
+
+Focused W8 offline tests **24/24 PASS** and full offline regression **536/536 PASS**. Both W8 positive/negative actual LLM generation archives passed W5 `verify_archive`; W5-08 v2, W6 v3, W7 v8 and W8 offline v8 archive checks all exited 0. Both existing W8 actual-attempt archives rechecked as `BLOCKED` and the CLI returned exit 2 by design. The W8-01 pre/post backup manifests retained their recorded hashes; independent copied-file size/SHA-256 checks found **0 errors across 266/278 files**. This is a blocker reconfirmation, not a new model performance or research result.

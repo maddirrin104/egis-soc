@@ -1,0 +1,664 @@
+{
+  "selected": "v7-compact",
+  "ranked_eligible": [
+    "v7-compact",
+    "v6-compact",
+    "v6-full"
+  ],
+  "evaluations": {
+    "v6-full": {
+      "checks": {
+        "technical_scope_and_eligibility": true,
+        "no_added_false_s_c_vs_exact_rules": true,
+        "positive_net_vs_both_controls": true,
+        "development_correctness_not_reduced": true,
+        "development_no_added_false_s_c": true
+      },
+      "diag_metrics": {
+        "n": 196,
+        "class_order": [
+          "supported",
+          "contradicted",
+          "insufficient"
+        ],
+        "prediction_columns": [
+          "supported",
+          "contradicted",
+          "insufficient",
+          "FAILED"
+        ],
+        "confusion_matrix": [
+          [
+            57,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            44,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            83,
+            0
+          ]
+        ],
+        "failed_predictions": 0,
+        "per_class": {
+          "supported": {
+            "precision": {
+              "numerator": 57,
+              "denominator": 57,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 57,
+              "denominator": 67,
+              "value": 0.8507462686567164
+            },
+            "f1": 0.9193548387096774
+          },
+          "contradicted": {
+            "precision": {
+              "numerator": 44,
+              "denominator": 44,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 44,
+              "denominator": 46,
+              "value": 0.9565217391304348
+            },
+            "f1": 0.9777777777777777
+          },
+          "insufficient": {
+            "precision": {
+              "numerator": 83,
+              "denominator": 95,
+              "value": 0.8736842105263158
+            },
+            "recall": {
+              "numerator": 83,
+              "denominator": 83,
+              "value": 1.0
+            },
+            "f1": 0.9325842696629213
+          }
+        },
+        "macro_f1": 0.9432389620501255,
+        "false_support": {
+          "numerator": 0,
+          "denominator": 129,
+          "value": 0.0
+        },
+        "false_contradiction": {
+          "numerator": 0,
+          "denominator": 150,
+          "value": 0.0
+        },
+        "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+        "accuracy": 0.9387755102040817,
+        "observed_class_macro_f1": 0.9432389620501255,
+        "full_three_class_quality_established": true,
+        "reference_class_counts": {
+          "supported": 67,
+          "contradicted": 46,
+          "insufficient": 83
+        },
+        "insufficient_to_contradicted": 0,
+        "decisive_n": 101,
+        "full_class_macro_f1": 0.9432389620501255,
+        "macro_precision": 0.9578947368421052,
+        "macro_recall": 0.9357560025957171,
+        "weighted_f1": 0.9386686038436154
+      },
+      "development_metrics": {
+        "n": 168,
+        "class_order": [
+          "supported",
+          "contradicted",
+          "insufficient"
+        ],
+        "prediction_columns": [
+          "supported",
+          "contradicted",
+          "insufficient",
+          "FAILED"
+        ],
+        "confusion_matrix": [
+          [
+            56,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            56,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            56,
+            0
+          ]
+        ],
+        "failed_predictions": 0,
+        "per_class": {
+          "supported": {
+            "precision": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "f1": 1.0
+          },
+          "contradicted": {
+            "precision": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "f1": 1.0
+          },
+          "insufficient": {
+            "precision": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "f1": 1.0
+          }
+        },
+        "macro_f1": 1.0,
+        "false_support": {
+          "numerator": 0,
+          "denominator": 112,
+          "value": 0.0
+        },
+        "false_contradiction": {
+          "numerator": 0,
+          "denominator": 112,
+          "value": 0.0
+        },
+        "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+        "accuracy": 1.0,
+        "observed_class_macro_f1": 1.0,
+        "full_three_class_quality_established": true,
+        "reference_class_counts": {
+          "supported": 56,
+          "contradicted": 56,
+          "insufficient": 56
+        },
+        "insufficient_to_contradicted": 0,
+        "decisive_n": 112,
+        "full_class_macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "weighted_f1": 1.0
+      },
+      "diagnostic_net_gains": {
+        "exact-v6-rules": 4,
+        "matched-full_local": 58
+      }
+    },
+    "v6-compact": {
+      "checks": {
+        "technical_scope_and_eligibility": true,
+        "no_added_false_s_c_vs_exact_rules": true,
+        "positive_net_vs_both_controls": true,
+        "development_correctness_not_reduced": true,
+        "development_no_added_false_s_c": true
+      },
+      "diag_metrics": {
+        "n": 196,
+        "class_order": [
+          "supported",
+          "contradicted",
+          "insufficient"
+        ],
+        "prediction_columns": [
+          "supported",
+          "contradicted",
+          "insufficient",
+          "FAILED"
+        ],
+        "confusion_matrix": [
+          [
+            59,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            46,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            83,
+            0
+          ]
+        ],
+        "failed_predictions": 0,
+        "per_class": {
+          "supported": {
+            "precision": {
+              "numerator": 59,
+              "denominator": 59,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 59,
+              "denominator": 67,
+              "value": 0.8805970149253731
+            },
+            "f1": 0.9365079365079365
+          },
+          "contradicted": {
+            "precision": {
+              "numerator": 46,
+              "denominator": 46,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 46,
+              "denominator": 46,
+              "value": 1.0
+            },
+            "f1": 1.0
+          },
+          "insufficient": {
+            "precision": {
+              "numerator": 83,
+              "denominator": 91,
+              "value": 0.9120879120879121
+            },
+            "recall": {
+              "numerator": 83,
+              "denominator": 83,
+              "value": 1.0
+            },
+            "f1": 0.9540229885057471
+          }
+        },
+        "macro_f1": 0.9635103083378945,
+        "false_support": {
+          "numerator": 0,
+          "denominator": 129,
+          "value": 0.0
+        },
+        "false_contradiction": {
+          "numerator": 0,
+          "denominator": 150,
+          "value": 0.0
+        },
+        "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+        "accuracy": 0.9591836734693877,
+        "observed_class_macro_f1": 0.9635103083378945,
+        "full_three_class_quality_established": true,
+        "reference_class_counts": {
+          "supported": 67,
+          "contradicted": 46,
+          "insufficient": 83
+        },
+        "insufficient_to_contradicted": 0,
+        "decisive_n": 105,
+        "full_class_macro_f1": 0.9635103083378945,
+        "macro_precision": 0.9706959706959707,
+        "macro_recall": 0.9601990049751243,
+        "weighted_f1": 0.9588262234286161
+      },
+      "development_metrics": {
+        "n": 168,
+        "class_order": [
+          "supported",
+          "contradicted",
+          "insufficient"
+        ],
+        "prediction_columns": [
+          "supported",
+          "contradicted",
+          "insufficient",
+          "FAILED"
+        ],
+        "confusion_matrix": [
+          [
+            56,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            56,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            56,
+            0
+          ]
+        ],
+        "failed_predictions": 0,
+        "per_class": {
+          "supported": {
+            "precision": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "f1": 1.0
+          },
+          "contradicted": {
+            "precision": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "f1": 1.0
+          },
+          "insufficient": {
+            "precision": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "f1": 1.0
+          }
+        },
+        "macro_f1": 1.0,
+        "false_support": {
+          "numerator": 0,
+          "denominator": 112,
+          "value": 0.0
+        },
+        "false_contradiction": {
+          "numerator": 0,
+          "denominator": 112,
+          "value": 0.0
+        },
+        "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+        "accuracy": 1.0,
+        "observed_class_macro_f1": 1.0,
+        "full_three_class_quality_established": true,
+        "reference_class_counts": {
+          "supported": 56,
+          "contradicted": 56,
+          "insufficient": 56
+        },
+        "insufficient_to_contradicted": 0,
+        "decisive_n": 112,
+        "full_class_macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "weighted_f1": 1.0
+      },
+      "diagnostic_net_gains": {
+        "exact-v6-rules": 8,
+        "matched-compact_local": 62
+      }
+    },
+    "v7-compact": {
+      "checks": {
+        "technical_scope_and_eligibility": true,
+        "no_added_false_s_c_vs_exact_rules": true,
+        "positive_net_vs_both_controls": true,
+        "development_correctness_not_reduced": true,
+        "development_no_added_false_s_c": true
+      },
+      "diag_metrics": {
+        "n": 196,
+        "class_order": [
+          "supported",
+          "contradicted",
+          "insufficient"
+        ],
+        "prediction_columns": [
+          "supported",
+          "contradicted",
+          "insufficient",
+          "FAILED"
+        ],
+        "confusion_matrix": [
+          [
+            65,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            46,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            83,
+            0
+          ]
+        ],
+        "failed_predictions": 0,
+        "per_class": {
+          "supported": {
+            "precision": {
+              "numerator": 65,
+              "denominator": 65,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 65,
+              "denominator": 67,
+              "value": 0.9701492537313433
+            },
+            "f1": 0.9848484848484849
+          },
+          "contradicted": {
+            "precision": {
+              "numerator": 46,
+              "denominator": 46,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 46,
+              "denominator": 46,
+              "value": 1.0
+            },
+            "f1": 1.0
+          },
+          "insufficient": {
+            "precision": {
+              "numerator": 83,
+              "denominator": 85,
+              "value": 0.9764705882352941
+            },
+            "recall": {
+              "numerator": 83,
+              "denominator": 83,
+              "value": 1.0
+            },
+            "f1": 0.9880952380952381
+          }
+        },
+        "macro_f1": 0.990981240981241,
+        "false_support": {
+          "numerator": 0,
+          "denominator": 129,
+          "value": 0.0
+        },
+        "false_contradiction": {
+          "numerator": 0,
+          "denominator": 150,
+          "value": 0.0
+        },
+        "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+        "accuracy": 0.9897959183673469,
+        "observed_class_macro_f1": 0.990981240981241,
+        "full_three_class_quality_established": true,
+        "reference_class_counts": {
+          "supported": 67,
+          "contradicted": 46,
+          "insufficient": 83
+        },
+        "insufficient_to_contradicted": 0,
+        "decisive_n": 111,
+        "full_class_macro_f1": 0.990981240981241,
+        "macro_precision": 0.9921568627450981,
+        "macro_recall": 0.9900497512437811,
+        "weighted_f1": 0.9897793532997615
+      },
+      "development_metrics": {
+        "n": 168,
+        "class_order": [
+          "supported",
+          "contradicted",
+          "insufficient"
+        ],
+        "prediction_columns": [
+          "supported",
+          "contradicted",
+          "insufficient",
+          "FAILED"
+        ],
+        "confusion_matrix": [
+          [
+            56,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            56,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            56,
+            0
+          ]
+        ],
+        "failed_predictions": 0,
+        "per_class": {
+          "supported": {
+            "precision": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "f1": 1.0
+          },
+          "contradicted": {
+            "precision": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "f1": 1.0
+          },
+          "insufficient": {
+            "precision": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "recall": {
+              "numerator": 56,
+              "denominator": 56,
+              "value": 1.0
+            },
+            "f1": 1.0
+          }
+        },
+        "macro_f1": 1.0,
+        "false_support": {
+          "numerator": 0,
+          "denominator": 112,
+          "value": 0.0
+        },
+        "false_contradiction": {
+          "numerator": 0,
+          "denominator": 112,
+          "value": 0.0
+        },
+        "uncertainty_caveat": "PAIRWISE_DESCRIPTIVE_ONLY_WITHIN_INCIDENT_DEPENDENCE_NOT_GENERALIZATION_CI",
+        "accuracy": 1.0,
+        "observed_class_macro_f1": 1.0,
+        "full_three_class_quality_established": true,
+        "reference_class_counts": {
+          "supported": 56,
+          "contradicted": 56,
+          "insufficient": 56
+        },
+        "insufficient_to_contradicted": 0,
+        "decisive_n": 112,
+        "full_class_macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "weighted_f1": 1.0
+      },
+      "diagnostic_net_gains": {
+        "exact-v7-rules": 8,
+        "matched-compact_local": 68
+      }
+    }
+  },
+  "development_manifest_sha256": "7eea20671b5c063a8d797e10ed27f3d850358949cc462146f3b0ff829b1add3a",
+  "development_design_sha256": "afe61f53bef8a5519c450f1733c0dace00f25fc88a054e31c6db56a1005619f5",
+  "development_scope": "196 DIAGNOSTIC + 168 DEVELOPMENT, EXPOSED, NOT_GOLD, NOT INDEPENDENT"
+}

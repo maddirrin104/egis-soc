@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-04T08:48:34.874138+00:00",
+  "validation_receipt_sha256": "526b2c358239f4163a4976eddcc819ea2e503b77f1fda8c1f3d8e659acea3acb",
+  "context_exit_code": 0,
+  "whitespace_exit_code": 0,
+  "focused_tests": 39,
+  "release_pins": 158,
+  "v5_pins": 173,
+  "full_training_C": "COMPLETE_ACTUAL_540_SAMPLES_68_STEPS",
+  "expanded_D": "NOT_RUN_ACTUAL_SOURCE_ADMISSION_PENDING",
+  "new_source_admissions": 0,
+  "new_human_QA_received": 0,
+  "independent_validation": false,
+  "candidate_promoted": false,
+  "original_checkout_status_paths": 382,
+  "old48_unmodified": true,
+  "no_redownload_ollama_splunk_cloud_ait_git_destructive_actions": true
+}

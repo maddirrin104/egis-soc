@@ -1,0 +1,20 @@
+{
+  "version": "operational-runtime-1",
+  "configuration_revision": "matched-visible-generation-3",
+  "generation_prompt_revision": 2,
+  "verifier": "v5-seh",
+  "rollback_verifier": "historical-v3",
+  "generation": {
+    "model_name": "qwen3.5:4b-q4_K_M",
+    "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "num_ctx": 16384,
+    "num_predict": 1536,
+    "timeout_seconds": 180
+  },
+  "retrieval_limit": 3,
+  "max_claims": 6,
+  "max_repair_iterations": 2,
+  "torch_threads": 8,
+  "automatic_admission": false,
+  "mandatory_analyst_review": true
+}

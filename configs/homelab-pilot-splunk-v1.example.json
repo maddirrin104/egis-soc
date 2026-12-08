@@ -1,0 +1,16 @@
+{
+  "endpoint": "https://splunk.example.invalid:8089",
+  "ca_path": "D:/private-egis/REPLACE-approved-ca.pem",
+  "ca_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "scopes": [
+    {
+      "tenant_id": "REPLACE-TENANT",
+      "incident_id": "REPLACE-ALREADY-TRIAGED-INCIDENT",
+      "index": "egis_pilot",
+      "host": "isolated.lab.invalid",
+      "earliest_utc": "2026-12-06T08:00:00Z",
+      "latest_utc": "2026-12-06T08:15:00Z",
+      "sourcetype": "XmlWinEventLog"
+    }
+  ]
+}

@@ -59,20 +59,34 @@ def _write_new(path: Path, raw: bytes) -> None:
 class AuthenticatedReviewStore(ReviewStore):
     """Use W5's report-bound hash-chain reader with immutable W8 snapshots."""
 
-    def __init__(self, root: Path, report: dict):
+    def __init__(self, root: Path, report: dict, *,
+                 actual_archive: Path | None = None):
+        mode = report.get("w8_demo", {}).get("mode") if type(report) is dict else None
         if (type(report) is not dict or report.get("gold_status") != "NOT_GOLD"
-                or report.get("w8_demo", {}).get("mode") != "SYNTHETIC_OFFLINE"):
+                or mode not in {"SYNTHETIC_OFFLINE", "ACTUAL_LOCAL_MODELS"}):
             raise ValueError("synthetic_w8_report_required")
         case = report["w8_demo"]["case"]
-        if stable_report(run_case(case)) != stable_report(report):
-            raise ValueError("w8_report_source_drift")
+        if mode == "SYNTHETIC_OFFLINE":
+            if (actual_archive is not None
+                    or stable_report(run_case(case)) != stable_report(report)):
+                raise ValueError("w8_report_source_drift")
+        else:
+            if actual_archive is None:
+                raise ValueError("w8_actual_archive_required")
+            from w8_actual_demo import check
+
+            manifest = check(actual_archive)
+            if (manifest["status"] != "PASS" or manifest["case"] != case
+                    or (Path(actual_archive) / "report.json").read_bytes()
+                    != canonical_bytes(report)):
+                raise ValueError("w8_report_source_drift")
         self.base_report = stable_report(report)
         self.source_hash = _sha(canonical_bytes(self.base_report))
-        self.report_id = "W8R-" + _sha(canonical_bytes({
-            "incident_id": report["incident_id"],
-            "tenant_id": report["tenant_id"],
-            "mode": "SYNTHETIC_OFFLINE",
-        }))[:24]
+        identity = {"incident_id": report["incident_id"],
+                    "tenant_id": report["tenant_id"], "mode": mode}
+        if mode == "ACTUAL_LOCAL_MODELS":
+            identity["source_sha256"] = self.source_hash
+        self.report_id = "W8R-" + _sha(canonical_bytes(identity))[:24]
         root = Path(root)
         if not root.is_dir() or root.is_symlink():
             raise ValueError("review_root_must_exist")

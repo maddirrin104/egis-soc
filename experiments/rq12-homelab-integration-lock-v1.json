@@ -1,0 +1,26 @@
+{
+    "version":  "rq12-homelab-integration-v1",
+    "scope":  "OFFLINE_VERIFIED_DEPLOYMENT_TEMPLATE_NOT_LIVE_AUTHORIZATION",
+    "activation_default":  "disabled",
+    "files_sha256":  {
+                         "api/homelab_operational_v1.py":  "7a0e03c25daf987cb736c686243e09d834932902523e1cbecb0fae70823093ca",
+                         "api/homelab_pilot_v1.py":  "5a8dffb3abec7b2a351d42ac47e0e3b1abf087404eea6d5185f5b80cc308fe0a",
+                         "configs/engineering-preview-structured-20261205.json":  "ea3f440875d72f22ff1d28dd804a6cf4c7106d99c64ca858c46e81a224c583a4",
+                         "configs/final-reliability-development-v1.json":  "a39a60fef1a10dfacdd36852aabaa3e06b4b0550bbf2f07ee075a687192ce0c4",
+                         "configs/homelab-operational-admission-v1.example.json":  "3c77d0e6d9c4b7b1bd5722302be2df8655fc570e7520ebb11189cfac464e846a",
+                         "configs/homelab-pilot-splunk-v1.example.json":  "aa9eb323fc5bacc4e57eed004c787164309bbf06905f5964b1c1e16c32909abc",
+                         "configs/homelab-pilot-v1.env.example.ps1":  "5f5f09aeb89664dd3940c946852f004dcefb8fcffa5c9ddf174c1d4860f0230b",
+                         "dashboard/homelab_pilot_v1.py":  "c0281089f62d61f924e18af35f04791dd91d803a5fdfade313e6bca7dffe6363",
+                         "docs/homelab-pilot-v1-deployment.md":  "91e27625b7bd3db10e29f29562a84f6a9a77d6b81b17effcd6c03bfb96bcd49e",
+                         "experiments/final-reliability-development-lock-v1.json":  "9062047f1f7928fa64498f12edc7d31df72bde6616837d3a84a0ae09e16147c9",
+                         "experiments/phase4_v5_candidate_lock_20261203.json":  "fc9d372376256da950930797ee8eb62db6febd280d679f2999b56f6d3d03ec2b",
+                         "experiments/v6-development-freeze-20261205-01.json":  "4415e7fc852dad77466a1f089fa88de8a04e123181f2f0625d885e6eac5282df",
+                         "scripts/homelab_splunk_v1.py":  "4fcc2d8a5bf3d4d55c4cd2ce1b1f9bbf16ec0161ad1d90223bb1e609fc8e3453",
+                         "src/egis_soc/homelab_admission_v1.py":  "69eb93ec7dcd0aeee3604ebe166a246660789497d2c7b8559ba8f0f640ff7fc2",
+                         "src/egis_soc/homelab_runtime_v1.py":  "49c1da304fb208f45c3c6961ec961d43501b50380257eec2a32fac0565c5381c",
+                         "src/egis_soc/homelab_splunk_v1.py":  "7b13678324dbf020fb8a0e63a8bdd2dc840abf033d7ab66f2bddf75243f1366c",
+                         "src/egis_soc/homelab_worker_v1.py":  "7a93a9cca7e91b44d067a0fd9f2af89bc9ca0b579cd0da6d7bb60003d43ab481",
+                         "src/egis_soc/w8_splunk.py":  "df548e2cab516cf8bcd7f6b198b1fb71be6a7eb40b32e12afd808e910bffa1ec",
+                         "tests/test_homelab_operational_v1.py":  "96c9a8ca77a643dc6ef44d740022cf69b61e36f76201ee9539cceff4fb5b2fad"
+                     }
+}

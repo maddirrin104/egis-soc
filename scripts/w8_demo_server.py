@@ -17,6 +17,8 @@ def main() -> int:
     parser.add_argument("--port", type=int, default=8768)
     parser.add_argument("--review-dir", type=Path,
                         help="Existing owner-protected directory outside this repository")
+    parser.add_argument("--actual-archive", type=Path, action="append", default=[],
+                        help="Checked W8-02 actual-model archive; one per case")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     identity = ReviewIdentity.from_environment()
@@ -36,7 +38,8 @@ def main() -> int:
         )
         if checked.returncode != 0:
             raise ValueError("review_directory_acl_check_failed") from None
-    app = create_app(root, sessions=sessions, review_directory=review_dir)
+    app = create_app(root, sessions=sessions, review_directory=review_dir,
+                     actual_archives=tuple(args.actual_archive))
     with make_server("127.0.0.1", args.port, app) as server:
         print(f"W8 synthetic offline demo: http://127.0.0.1:{server.server_port}/", flush=True)
         print("Analyst review: " + ("AUTHENTICATED_LOCAL" if sessions else "DISABLED"),

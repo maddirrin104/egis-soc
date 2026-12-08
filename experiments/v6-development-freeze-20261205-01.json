@@ -1,0 +1,27 @@
+{
+    "frozen_utc":  "2026-12-05T04:10:37.5060904Z",
+    "frozen_v5_lock_sha256":  "fc9d372376256da950930797ee8eb62db6febd280d679f2999b56f6d3d03ec2b",
+    "head":  "0228669522df4eb2197a1bd982f9fa5e519d7986",
+    "training_allowed":  false,
+    "historical_results_role":  "EXPOSED_AI_ONLY_NOT_SELECTION",
+    "calibration":  "UNAVAILABLE",
+    "automatic_admission":  false,
+    "candidates":  [
+                       "v6-compact",
+                       "v6-structured"
+                   ],
+    "schema":  "V6_DEVELOPMENT_FREEZE_1",
+    "source_sha256":  {
+                          "src/egis_soc/pds01/development_claim_contract_v1.py":  "12b90134008673f88d44ff0867617e79cf574f808acd5428f618124216659e84",
+                          "src/egis_soc/pds01/semantic_rules_v6.py":  "965bd1c21ad97a72d9a1aade38c0954ad1c500bc619b2cf83bd3062b163a4cea",
+                          "src/egis_soc/pds01/omission_repair_v2.py":  "fef271c556dbc0b497bccb510235e4fb4ca6b0a9bd8080b7fe05011518a35068",
+                          "src/egis_soc/pds01/natural_claim_adapter_v2.py":  "5364d41723d89cb453860693c8dc56025897b998009ad81bcc404c1d51b2c2e9",
+                          "src/egis_soc/pds01/development_candidate_v6.py":  "a52412dc7188740a74ab261f82fc39de6e17d7ed3e9c316d5bcace7bca97a099"
+                      },
+    "qualified_fresh_incidents":  0,
+    "status":  "FROZEN_DEVELOPMENT_NOT_SELECTED",
+    "max_repair_iterations":  2,
+    "mandatory_review":  true,
+    "selected_candidate":  null,
+    "evidence_context_cap":  2048
+}

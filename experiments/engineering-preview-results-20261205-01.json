@@ -1,0 +1,327 @@
+{
+  "schema": "ENGINEERING_PREVIEW_RESULTS_1",
+  "observed_utc": "2026-12-05T11:37:59.935305+00:00",
+  "release_status": "ENGINEERING PREVIEW - NOT OPERATIONALLY ACCEPTED",
+  "provisional_demo_candidate": "V6 Structured",
+  "selected_final_model": null,
+  "regression": {
+    "collected": 893,
+    "executed": 893,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed": 893,
+    "success": true,
+    "seconds": 122.19741590000922,
+    "failures": [],
+    "error_tests": [],
+    "skip_reasons": []
+  },
+  "packaged_subset_tests": {
+    "executed": 104,
+    "passed": 104,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "actual_HTTP_profile": {
+    "runs": [
+      {
+        "index": 1,
+        "run_id": "a956dd37c2924e36a559a9acc34e0212",
+        "condition": "new_API_worker_first_inference",
+        "HTTP_wall_seconds": 48.73825629998464,
+        "stage_seconds": {
+          "retrieval": 0.0003945999778807163,
+          "generation": 22.437971500039566,
+          "model_load": 24.794614899961744,
+          "verification": 0.8352019999874756,
+          "source_inventory": 0.00012930005323141813,
+          "omission_priority": 0.000395099981687963,
+          "repair_and_reverification": 0.42302619997644797
+        },
+        "pipeline_seconds": 48.53148930001771,
+        "generation": {
+          "context_cap": 16384,
+          "input_plus_output_upper_bound": 2720,
+          "budget_method": "UTF8_BYTE_BPE_PLUS_TEMPLATE_AND256_SPECIAL_ALLOWANCE",
+          "prompt_sha256": "5b25eab4c08b6b874e51cd85b7f53aa25d2478a6220c0cc4456119bfaf82f298",
+          "model_called": true,
+          "output_budget": 1536,
+          "generation_prompt_revision": 2,
+          "done_reason": "stop",
+          "prompt_tokens": 244,
+          "output_tokens": 128
+        },
+        "semantic_calls": 5,
+        "claims": 3,
+        "S3_claims": 3,
+        "reverified_repairs": 2,
+        "resource": {
+          "boundary": "controller_and_owned_API_UI_server_children_plus_Ollama_trees",
+          "sample_interval_seconds": 0.05,
+          "sample_count": 437,
+          "observed_pids": [
+            6852,
+            8280,
+            9004,
+            12212,
+            17672,
+            21692,
+            21852,
+            23516,
+            25156,
+            27616,
+            29372,
+            30656,
+            31404
+          ],
+          "poll_errors": 1,
+          "baseline_rss_bytes": 251527168,
+          "peak_combined_rss_bytes": 5481586688,
+          "deployed_combined_ram_gate": "NOT_MEASURED",
+          "limitations": "summed_RSS_not_unique_physical_RAM;browser_OS_VM_VRAM_excluded;UI_initially_idle"
+        },
+        "contention_HTTP": 409,
+        "human_reference_metrics": {
+          "CFR": null,
+          "UCR": null,
+          "CSA": null,
+          "accuracy": null
+        }
+      },
+      {
+        "index": 2,
+        "run_id": "e33aec96d7414fd1995092ecbf6d9a35",
+        "condition": "same_API_worker_OS_cache_warm_models_reloaded",
+        "HTTP_wall_seconds": 25.68478489998961,
+        "stage_seconds": {
+          "retrieval": 0.0004393000272102654,
+          "generation": 19.470627299975604,
+          "model_load": 4.947672100039199,
+          "verification": 0.6213146999944001,
+          "source_inventory": 5.4800009820610285e-05,
+          "omission_priority": 0.00021510000806301832,
+          "repair_and_reverification": 0.44882079999661073
+        },
+        "pipeline_seconds": 25.532635899959132,
+        "generation": {
+          "context_cap": 16384,
+          "input_plus_output_upper_bound": 2720,
+          "budget_method": "UTF8_BYTE_BPE_PLUS_TEMPLATE_AND256_SPECIAL_ALLOWANCE",
+          "prompt_sha256": "5b25eab4c08b6b874e51cd85b7f53aa25d2478a6220c0cc4456119bfaf82f298",
+          "model_called": true,
+          "output_budget": 1536,
+          "generation_prompt_revision": 2,
+          "done_reason": "stop",
+          "prompt_tokens": 244,
+          "output_tokens": 128
+        },
+        "semantic_calls": 5,
+        "claims": 3,
+        "S3_claims": 3,
+        "reverified_repairs": 2,
+        "resource": {
+          "boundary": "controller_and_owned_API_UI_server_children_plus_Ollama_trees",
+          "sample_interval_seconds": 0.05,
+          "sample_count": 227,
+          "observed_pids": [
+            2488,
+            8280,
+            9004,
+            12212,
+            17672,
+            18908,
+            19704,
+            21692,
+            21852,
+            22352,
+            23516,
+            25768,
+            29372,
+            30656,
+            31404
+          ],
+          "poll_errors": 0,
+          "baseline_rss_bytes": 643203072,
+          "peak_combined_rss_bytes": 5866987520,
+          "deployed_combined_ram_gate": "NOT_MEASURED",
+          "limitations": "summed_RSS_not_unique_physical_RAM;browser_OS_VM_VRAM_excluded;UI_initially_idle"
+        },
+        "contention_HTTP": null,
+        "human_reference_metrics": {
+          "CFR": null,
+          "UCR": null,
+          "CSA": null,
+          "accuracy": null
+        }
+      },
+      {
+        "index": 3,
+        "run_id": "32ad46cb4b944f6990f5afb36c0ae75a",
+        "condition": "same_API_worker_OS_cache_warm_models_reloaded",
+        "HTTP_wall_seconds": 22.480263900011778,
+        "stage_seconds": {
+          "retrieval": 0.00014020001981407404,
+          "generation": 16.606425900012255,
+          "model_load": 4.592480899998918,
+          "verification": 0.6355921999784186,
+          "source_inventory": 8.620001608505845e-05,
+          "omission_priority": 0.00021029997151345015,
+          "repair_and_reverification": 0.4315377000020817
+        },
+        "pipeline_seconds": 22.287858099967707,
+        "generation": {
+          "context_cap": 16384,
+          "input_plus_output_upper_bound": 2720,
+          "budget_method": "UTF8_BYTE_BPE_PLUS_TEMPLATE_AND256_SPECIAL_ALLOWANCE",
+          "prompt_sha256": "5b25eab4c08b6b874e51cd85b7f53aa25d2478a6220c0cc4456119bfaf82f298",
+          "model_called": true,
+          "output_budget": 1536,
+          "generation_prompt_revision": 2,
+          "done_reason": "stop",
+          "prompt_tokens": 244,
+          "output_tokens": 128
+        },
+        "semantic_calls": 5,
+        "claims": 3,
+        "S3_claims": 3,
+        "reverified_repairs": 2,
+        "resource": {
+          "boundary": "controller_and_owned_API_UI_server_children_plus_Ollama_trees",
+          "sample_interval_seconds": 0.05,
+          "sample_count": 200,
+          "observed_pids": [
+            3300,
+            8280,
+            9004,
+            12212,
+            17672,
+            20528,
+            20544,
+            21692,
+            21852,
+            23516,
+            24144,
+            29372,
+            30404,
+            30656,
+            31404
+          ],
+          "poll_errors": 0,
+          "baseline_rss_bytes": 654610432,
+          "peak_combined_rss_bytes": 5868990464,
+          "deployed_combined_ram_gate": "NOT_MEASURED",
+          "limitations": "summed_RSS_not_unique_physical_RAM;browser_OS_VM_VRAM_excluded;UI_initially_idle"
+        },
+        "contention_HTTP": null,
+        "human_reference_metrics": {
+          "CFR": null,
+          "UCR": null,
+          "CSA": null,
+          "accuracy": null
+        }
+      }
+    ],
+    "owned_services": {
+      "api": {
+        "pid": 21692,
+        "create_time": 1796469446.3195243,
+        "startup_seconds": 2.8292018999927677,
+        "ready_wait_seconds": 2.8160535999923013
+      },
+      "ui": {
+        "pid": 8280,
+        "create_time": 1796469449.1498,
+        "startup_seconds": 3.3044325000373647,
+        "ready_wait_seconds": 3.261806400027126
+      }
+    },
+    "initial_Ollama_resident_model_count": 0,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "logical_CPUs": 16,
+    "host_physical_memory_bytes": 33459724288,
+    "fully_resident_warm": "NOT_MEASURED_FROZEN_KEEP_ALIVE_0_NO_RETAINED_NLI_INSTANCE",
+    "p95": "NOT_ESTIMATED_THREE_RUNS",
+    "4GB_8GB_12GB_target_machines": "NOT_MEASURED",
+    "scientific_selection": "NOT_RUN",
+    "operational_acceptance": "NOT_GRANTED"
+  },
+  "actual_CLI_final_ZIP": {
+    "status": "PASS",
+    "execution": "ACTUAL_LOCAL_MODELS",
+    "seconds": 55.34460399998352,
+    "Qwen_calls": 1,
+    "ModernBERT_calls": 5,
+    "reverified_repairs": 2,
+    "archive_manifest_sha256": "6dafbb5160abc34f5f3f223c781bf238f5103b6d8b5fa7d21b5d9a55c7b9a0df"
+  },
+  "new_actual_session_totals": {
+    "Qwen_calls": 4,
+    "ModernBERT_calls": 20,
+    "reverified_repairs": 8,
+    "human_judgments": 0
+  },
+  "package": {
+    "schema": "ENGINEERING_PREVIEW_RELEASE_1",
+    "status": "ENGINEERING PREVIEW — NOT OPERATIONALLY ACCEPTED",
+    "archive": "egis-soc-engineering-preview-20261205-02.zip",
+    "archive_sha256": "0382d9e5ee1926eb7e4a7606851866756106d9758eb260d03aacd5e16a43ecbc",
+    "archive_bytes": 974378,
+    "original_RC_pins_preserved": 335,
+    "demo_candidate": "V6 Structured provisional",
+    "selected_final_model": null,
+    "operational_acceptance": "NOT_GRANTED",
+    "portable_release": false,
+    "clean_dependencies_installed": false,
+    "model_weights_included": false,
+    "private_telemetry_or_gold_included": false,
+    "README_links": "Companion report/repository references are external to this minimal runtime ZIP"
+  },
+  "known_case_NOT_FRESH": {
+    "population": "ORIGINAL48_NONATOMIC_PARENT_KNOWN_CASE_AI_EXPLORATORY",
+    "n": 48,
+    "macro_f1_by_saved_arm": {
+      "adapter-compact": 0.42869198312236284,
+      "rules-compact": 0.9759477124183006,
+      "full-compact": 0.9759477124183006,
+      "nli-compact": 0.42869198312236284,
+      "frozen-v5": 0.42869198312236284,
+      "adapter-structured": 0.4776608187134503,
+      "rules-structured": 1.0,
+      "full-structured": 1.0,
+      "nli-structured": 0.4776608187134503
+    },
+    "formal_metrics": "NA",
+    "inference_rerun": false
+  },
+  "source_tasks": {
+    "SOCBED": "HOLD_DEFERRED",
+    "BOTSV3": "ACQUIRED_HOLD_NATIVE_EXPORT_DEFERRED",
+    "new_acquisition": "DEFERRED",
+    "analyst_constructed_amendment": "NOT_APPLIED",
+    "fresh_selection": "NOT_RUN",
+    "independent_acceptance": "NOT_READY"
+  },
+  "clean_install": {
+    "status": "CLEAN_ENV_DEPS_UNAVAILABLE_NO_OFFLINE_WHEELHOUSE_PROVIDED",
+    "reused_environment_is_clean_install": false,
+    "network_download_attempted": false,
+    "exit_code": 1
+  },
+  "limitations": [
+    "single repeated normalized synthetic fixture",
+    "same-host existing dependencies/model caches/private historical archive prerequisites",
+    "summedRSS excludes browserOSVMVRAM and is not unique physical RAM",
+    "p95/resident-warm/4GB-8GB-12GB target experiments NOT_MEASURED",
+    "genuine owner review and fresh independent gold not created"
+  ],
+  "failures_and_corrections": [
+    "initial private test-runner explicit top-level discovery invocation corrected before actual full runs",
+    "intermediate ZIP01 missing authored test helper;3 import errors;revision02 packaged104 tests PASS",
+    "browser role-selector attempt timed out;current snapshot-ref actions succeeded",
+    "clean venv import fails missing FastAPI;offline clean-install prerequisite unresolved"
+  ]
+}

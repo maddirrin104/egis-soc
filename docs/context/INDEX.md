@@ -1,5 +1,10 @@
 # Context entry point
 
+## Frozen Temporal Adaptive Cycle 2 — 2026-12-08
+
+- [Final report and scorecard](../course-temporal-final-rq1-rq2-results-v1.md) · [Raw-free 59-gate aggregate](../../experiments/course-temporal-final-rq1-rq2-results-v1.json) · [Exact approval](../../experiments/course-temporal-owner-approval-v2.json).
+- [Development report](../course-rq1-rq2-temporal-results-v1.md) · [Development recount](../../experiments/course-temporal-recovery-results-v1.json). Qualification on authored cases did not transfer to the historical replay.
+
 **Public synthetic-demo branch:** start with the [README](../../README.md), then the [current state](CURRENT_STATE.md), [task board](TASK_BOARD.md) and [latest handoff](HANDOFF.md). This branch contains a reviewed synthetic source subset; local unpublished research/custody work is outside its scope. Historical W1 records below remain for provenance.
 
 **Read in this order** (avoid opening the complete research plan unless task-relevant):

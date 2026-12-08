@@ -1,0 +1,39 @@
+{
+  "version": "pds01-structured-authored-train-1",
+  "classification": "SYNTHETIC_TRAIN_NOT_GOLD",
+  "incident_id": "SYN-STRUCTURED-TRAIN-1",
+  "tenant_id": "SYN-TENANT",
+  "events": [
+    {"evidence_id": "EV-A", "event_id": 4624, "host": "AUTH1", "timestamp_utc": "2026-02-01T00:00:00+00:00", "provider": "SyntheticSecurity", "event_data": {"TargetUserName": "mira"}},
+    {"evidence_id": "EV-P", "event_id": 1, "host": "HOST1", "timestamp_utc": "2026-02-01T00:01:00+00:00", "provider": "SyntheticSysmon", "event_data": {"Image": "C:/Tools/tool.exe", "ProcessGuid": "PG-1"}},
+    {"evidence_id": "EV-N", "event_id": 3, "host": "HOST1", "timestamp_utc": "2026-02-01T00:02:00+00:00", "provider": "SyntheticSysmon", "event_data": {"DestinationIp": "192.0.2.4"}},
+    {"evidence_id": "EV-F", "event_id": 11, "host": "FILE1", "timestamp_utc": "2026-02-01T00:03:00+00:00", "provider": "SyntheticSysmon", "event_data": {"TargetFilename": "C:/tmp/a.txt"}},
+    {"evidence_id": "EV-M1", "event_id": 1, "host": "HOST2", "timestamp_utc": "2026-02-01T00:04:00+00:00", "provider": "SyntheticSysmon", "event_data": {"Image": "C:/Tools/shared.exe"}},
+    {"evidence_id": "EV-M2", "event_id": 1, "host": "HOST2", "timestamp_utc": "2026-02-01T00:05:00+00:00", "provider": "SyntheticSysmon", "event_data": {"Image": "C:/Tools/other.exe"}},
+    {"evidence_id": "EV-M3", "event_id": 1, "host": "HOST2", "timestamp_utc": "2026-02-01T00:06:00+00:00", "provider": "SyntheticSysmon", "event_data": {"Image": "C:/Tools/shared.exe"}}
+  ],
+  "cases": [
+    {"case_id": "S01", "family": "authentication", "expected": "supported", "field": "TargetUserName", "value": "mira", "host": "AUTH1", "event_code": 4624, "time_utc": null, "evidence_ids": ["EV-A"]},
+    {"case_id": "S02", "family": "process", "expected": "supported", "field": "Image", "value": "C:/Tools/tool.exe", "host": "HOST1", "event_code": 1, "time_utc": null, "evidence_ids": ["EV-P"]},
+    {"case_id": "S03", "family": "network", "expected": "supported", "field": "DestinationIp", "value": "192.0.2.4", "host": "HOST1", "event_code": 3, "time_utc": null, "evidence_ids": ["EV-N"]},
+    {"case_id": "S04", "family": "file", "expected": "supported", "field": "TargetFilename", "value": "C:/tmp/a.txt", "host": "FILE1", "event_code": 11, "time_utc": null, "evidence_ids": ["EV-F"]},
+    {"case_id": "S05", "family": "multi_evidence", "expected": "supported", "field": "Image", "value": "C:/Tools/shared.exe", "host": "HOST2", "event_code": 1, "time_utc": null, "evidence_ids": ["EV-M1", "EV-M3"]},
+    {"case_id": "S06", "family": "temporal", "expected": "supported", "field": "TargetUserName", "value": "mira", "host": "AUTH1", "event_code": 4624, "time_utc": "2026-02-01T00:00:00+00:00", "evidence_ids": ["EV-A"]},
+    {"case_id": "C01", "family": "authentication", "expected": "contradicted", "field": "TargetUserName", "value": "nora", "host": "AUTH1", "event_code": 4624, "time_utc": null, "evidence_ids": ["EV-A"]},
+    {"case_id": "C02", "family": "temporal", "expected": "contradicted", "field": "TargetUserName", "value": "mira", "host": "AUTH1", "event_code": 4624, "time_utc": "2026-02-01T00:09:00+00:00", "evidence_ids": ["EV-A"]},
+    {"case_id": "C03", "family": "process", "expected": "contradicted", "field": "Image", "value": "C:/Tools/other.exe", "host": "HOST1", "event_code": 1, "time_utc": null, "evidence_ids": ["EV-P"]},
+    {"case_id": "C04", "family": "network", "expected": "contradicted", "field": "DestinationIp", "value": "192.0.2.5", "host": "HOST1", "event_code": 3, "time_utc": null, "evidence_ids": ["EV-N"]},
+    {"case_id": "C05", "family": "file", "expected": "contradicted", "field": "TargetFilename", "value": "C:/tmp/b.txt", "host": "FILE1", "event_code": 11, "time_utc": null, "evidence_ids": ["EV-F"]},
+    {"case_id": "C06", "family": "entity_mismatch", "expected": "contradicted", "field": "Image", "value": "C:/Tools/tool.exe", "host": "HOST9", "event_code": 1, "time_utc": null, "evidence_ids": ["EV-P"]},
+    {"case_id": "I01", "family": "missing_auth_telemetry", "expected": "insufficient", "field": "Image", "value": "tool.exe", "host": "AUTH1", "event_code": 4624, "time_utc": null, "evidence_ids": ["EV-A"]},
+    {"case_id": "I02", "family": "missing_process_telemetry", "expected": "insufficient", "field": "User", "value": "mira", "host": "HOST1", "event_code": 1, "time_utc": null, "evidence_ids": ["EV-P"]},
+    {"case_id": "I03", "family": "missing_network_telemetry", "expected": "insufficient", "field": "SourceIp", "value": "192.0.2.8", "host": "HOST1", "event_code": 3, "time_utc": null, "evidence_ids": ["EV-N"]},
+    {"case_id": "I04", "family": "missing_file_telemetry", "expected": "insufficient", "field": "Image", "value": "tool.exe", "host": "FILE1", "event_code": 11, "time_utc": null, "evidence_ids": ["EV-F"]},
+    {"case_id": "I05", "family": "mixed_multi_evidence", "expected": "insufficient", "field": "Image", "value": "C:/Tools/shared.exe", "host": "HOST2", "event_code": 1, "time_utc": null, "evidence_ids": ["EV-M1", "EV-M2"]},
+    {"case_id": "I06", "family": "irrelevant_extra_evidence", "expected": "insufficient", "field": "DestinationIp", "value": "192.0.2.4", "host": "HOST1", "event_code": 3, "time_utc": null, "evidence_ids": ["EV-N", "EV-P"]}
+  ],
+  "rejected_generation": [
+    {"claim_type": "caused_compromise", "reason": "unsupported_causal_inference"},
+    {"evidence_ids": ["EV-FOREIGN"], "reason": "cross_incident_citation"}
+  ]
+}

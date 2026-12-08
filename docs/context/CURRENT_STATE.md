@@ -1,5 +1,11 @@
 # Current project state
 
+## Frozen Temporal Adaptive Cycle 2 — 2026-12-08
+
+- [Final report](../course-temporal-final-rq1-rq2-results-v1.md) · [59-gate aggregate](../../experiments/course-temporal-final-rq1-rq2-results-v1.json) · [Owner approval](../../experiments/course-temporal-owner-approval-v2.json). Candidate `course-temporal-adaptive-cycle-2`, SHA-256 `607d3117cf6a96a72ad797df047c77e90ce84902f014297c0e32ee7de0c1d10e`.
+- Historical RQ1: 681/681 decisions identical to V7; **11 PASS, 18 FAIL, 2 NOT ESTABLISHED**. Challenge: 56/168, Macro-F1 16.67%; Order: 0/32. RQ2: **12 NOT RUN**, prerequisite not met. Engineering: **10 PASS, 6 NOT RUN**; 12/12 model-only profile batches passed.
+- Gate A **FAIL**; confirmatory H1/H2 **NOT ESTABLISHED**; System Acceptance **NOT MET**. No promotion, live integration or RQ3. The public checkpoint contains source, authored fixtures and raw-free results; private inputs, custody records and per-pair receipts remain local.
+
 ## Public synthetic demo branch — 2026-11-15
 
 - This branch is based on public `origin/main` at `37e9703208fa0e077f319149bd5c2f478a725e9d`. It includes a reviewed W3–W5 synthetic source subset from the previously verified W5-CP path inventory, plus W4 rule/fusion dependencies and W6–W8 synthetic code, fixtures, tests and current archives. The local research worktree and its unpublished W2–W4 commits are separate; this branch does not claim to contain the complete private development tree.

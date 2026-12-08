@@ -24,7 +24,7 @@ Use the approved [architecture v1](architecture-v1.md) as design context. Distin
 
 ## 6. Dataset and Annotation Methodology
 
-Describe candidate source rights, immutable provenance, incident and tenant boundaries, connected lineage, split isolation and independent S/C/I plus critical-fact annotation using the approved [annotation guidelines](annotation-guidelines.md). **Observed status:** W2 has no qualifying accepted real pilot cohort or independently reviewed gold for final evaluation. Do not treat W8 authored fixtures or operational fact inventory as gold.
+Describe candidate source rights, immutable provenance, incident and tenant boundaries, connected lineage, split isolation and independent S/C/I plus critical-fact annotation using the approved [annotation guidelines](annotation-guidelines.md). **Observed status (2026-11-21):** W2 has 10/10 accepted **development-only** PDS-01 pilots with 50 reviewed pairs and 20 reviewed facts under `AI_ASSISTED_SOLO_DEVELOPMENT / NOT_GOLD`. Original M1 remains 0/10; no independently reviewed gold or eligible confirmatory population exists. Do not treat these development judgments, W8 authored fixtures or operational fact inventory as independent gold.
 
 ## 7. Evidence Retrieval
 
@@ -32,7 +32,7 @@ Describe structured filtering followed by incident-scoped BM25 and an exact evid
 
 ## 8. Hybrid Evidence Verification
 
-Describe V0 rule checks, V2 pinned NLI baseline and V3 fusion with Supported, Contradicted and Insufficient plus a separate review flag. RQ1 compares V3 versus V2 on identical evidence/checkpoint under [approved protocol](research-protocol.md). D-032 thresholds and real-data use gates remain open. W8 fixed logits are a mock, not NLI performance.
+Describe V0 rule checks, V2 pinned NLI baseline and V3 fusion with Supported, Contradicted and Insufficient plus a separate review flag. RQ1 compares V3 versus V2 on identical evidence/checkpoint under [approved protocol](research-protocol.md). D-032 thresholds and real-data use gates remain open. The W8 narrow natural logon mapping is synthetic engineering, with exact six-field/citation checks and unchanged V3 policy; W8 fixed logits are injected adapters, not NLI performance.
 
 ## 9. Omission-Aware Controlled Repair
 
@@ -67,7 +67,7 @@ Small incident/lineage counts, correlated claims, source-selection bias, annotat
 
 ## 14. Limitations
 
-Current W8 is synthetic/offline, local and single-owner. Authentication protects only configured local analyst mutations; file-system ACLs and human custody remain operational requirements. Real Splunk and W8 actual-model inference are NOT RUN. W2/M1, W4-05, W5-09, D-032, independent B and W7 calibration block confirmatory acceptance.
+Current W8 engineering demo is synthetic/offline, local and single-owner. Authentication protects only configured local analyst mutations; file-system ACLs and human custody remain operational requirements. Historical actual Qwen/NLI positive and negative v6 diagnostics ran but retained zero final natural claims. The new natural train archive retains one claim with injected adapters. A fresh actual Qwen/NLI train run generated one cited claim but retained zero: its wording omitted record ID and timestamp, so V0/V3 were Insufficient and S2 abstained. Real Splunk remains NOT RUN. Original M1, real W4-05/W5-09, D-032, independent B and W7 calibration block confirmatory acceptance.
 
 ## 15. Conclusion
 
@@ -75,4 +75,4 @@ Current W8 is synthetic/offline, local and single-owner. Authentication protects
 
 ## 16. Reproducibility Statement
 
-Record exact code commit, source hashes, eligible dataset rights and lineage manifests, model revisions/digests, prompt/decoding settings, environment versions, seeds, frozen test population, evaluation scripts, per-incident outputs, missing-data handling and independent annotation audit. The current W8 synthetic archive is reproducible within the dirty development environment; a clean complete checkout and real-data reproduction are unverified.
+Record exact code commit, source hashes, eligible dataset rights and lineage manifests, model revisions/digests, prompt/decoding settings, environment versions, seeds, frozen test population, evaluation scripts, per-incident outputs, missing-data handling and independent annotation audit. The current [synthetic engineering package](../experiments/w8_engineering_package_v3/) contains source-pinned exploratory tables, the actual negative diagnostic and explicit N/A fields; current W8 archives are reproducible within the dirty development environment. A clean complete checkout and real-data reproduction are unverified.

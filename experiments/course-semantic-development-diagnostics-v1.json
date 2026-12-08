@@ -1,0 +1,75 @@
+{
+    "schema":  "egis-semantic-development-diagnostics-v1",
+    "annotation":  "AI_ASSISTED_REFERENCE_NOT_GOLD",
+    "fixture_source":  "course-semantic-development-fixtures-v1.json",
+    "fixture_sha256":  "2efb5d2970349b8c2a3153834298cd30babc30812a9a58687c7b3a32d3c79eb3",
+    "scope":  "independently authored fictional software fixtures; diagnostic-only; not added train/evidence/incident data",
+    "partitions":  {
+                       "tuning":  {
+                                      "case_count":  27,
+                                      "lineage_count":  9,
+                                      "classes":  {
+                                                      "supported":  9,
+                                                      "contradicted":  9,
+                                                      "insufficient":  9
+                                                  },
+                                      "relation_families":  [
+                                                                "paraphrase",
+                                                                "role",
+                                                                "process_module",
+                                                                "attribute",
+                                                                "temporal",
+                                                                "multi_evidence",
+                                                                "missing",
+                                                                "causality",
+                                                                "path_structure"
+                                                            ],
+                                      "reference_sha256":  "18e5347f2f3a3fe4cff52ae7012200dbc42f0e549dd34676e953258744c94adb"
+                                  },
+                       "selection":  {
+                                         "case_count":  27,
+                                         "lineage_count":  9,
+                                         "classes":  {
+                                                         "supported":  9,
+                                                         "contradicted":  9,
+                                                         "insufficient":  9
+                                                     },
+                                         "relation_families":  [
+                                                                   "voice",
+                                                                   "parent_child",
+                                                                   "endpoints",
+                                                                   "negation",
+                                                                   "reversed_order",
+                                                                   "partial",
+                                                                   "conflict",
+                                                                   "outcome",
+                                                                   "normalization"
+                                                               ],
+                                         "reference_sha256":  "2d0b1cef1357ec52f684b2cd8b955ebd1f3b010a694908c396a069a8b7890065"
+                                     }
+                   },
+    "reserved_development_partition":  null,
+    "rejected_count":  2,
+    "rejected_reasons":  [
+                             "No reference date or timezone.",
+                             "Independent clocks and unknown precision prevent a reference."
+                         ],
+    "selection_policy":  {
+                             "partition":  "selection",
+                             "contenders_frozen_before_selection":  true,
+                             "require_positive_correctness_delta_vs_exact_rules_and_matched_ml":  true,
+                             "require_supported_and_contradicted_on_rules_unresolved":  true,
+                             "require_no_added_false_supports_or_false_contradictions_vs_matched_ml":  true,
+                             "rank":  [
+                                          "macro_f1",
+                                          "contradicted_recall",
+                                          "lower_false_supports"
+                                      ],
+                             "ties":  "retain pretrained control; no retrospective selection"
+                         },
+    "selection_pre_score_sha256":  "5a594a57df3348032c83247a236f2ff6b3293c8e32d8f14475cb3f0e5e6fbf48",
+    "obligation_provenance_sha256":  "92d5c69963b4bfac1ed4b8e209b156ff58426637d3136674adcb61a50d5185b1",
+    "no_training_samples_added":  true,
+    "historic_populations_used_for_fixture_construction":  false,
+    "independent_test":  false
+}

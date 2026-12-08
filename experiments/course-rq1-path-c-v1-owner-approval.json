@@ -1,0 +1,12 @@
+{
+  "decision_id": "COURSE-RQ1-PATH-C-V1",
+  "disposition": "OWNER_APPROVED_EXACT_DOCUMENT",
+  "proposal": "docs/course-rq1-path-c-engineering-v1-proposal.md",
+  "proposal_sha256": "b1f469480f3077ed94c5b87be5b4c185edbb4d971f9f7c701c0ca794c563afeb",
+  "evidence": "Explicit project-owner approval in the execution session, naming the proposal and SHA-256; exact document hash verified before recording.",
+  "scope": "EXPOSED_ENGINEERING_SELECTION_AND_ONE_FROZEN_RQ1_RETROSPECTIVE",
+  "gate_a_waived": false,
+  "confirmatory_h1_authorized": false,
+  "protected_evaluation_authorized": false,
+  "operational_promotion_authorized": false
+}

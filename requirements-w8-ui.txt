@@ -1,0 +1,8 @@
+# Optional local synthetic FastAPI/Streamlit demo, tested on Windows/Python 3.14.7.
+-r requirements-w8-offline.txt
+fastapi==0.165.0
+starlette==1.10.0
+a2wsgi==1.10.10
+uvicorn==0.55.0
+httpx==0.29.0
+streamlit==1.68.0

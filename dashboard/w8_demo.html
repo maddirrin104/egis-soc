@@ -8,7 +8,7 @@
 </head>
 <body>
   <h1>EGIS-SOC synthetic incident review demo</h1>
-  <p class="warning">SYNTHETIC DEMO with deterministic adapters. Automated verdicts are development diagnostics, not human gold or real model inference. Analyst approval never creates evaluation gold.</p>
+  <p class="warning">SYNTHETIC DEVELOPMENT DEMO. The selected report identifies whether adapters were deterministic or actual local models. Automated verdicts are development diagnostics. Analyst approval never creates evaluation gold.</p>
   <section>
     <label for="case">Synthetic incident</label>
     <select id="case"><option value="positive">Positive evidence case</option><option value="negative">Unsupported claim and omission case</option></select>
@@ -30,6 +30,7 @@
     <section><h2>Overview and timeline</h2><div id="overview"></div><div id="timeline"></div></section>
     <section><h2>Verified final claims</h2><div id="final"></div></section>
     <section><h2>Draft claims and S/C/I verdicts</h2><div id="draft"></div></section>
+    <section id="modelDiagnostics" hidden><h2>Actual NLI, rules and hybrid diagnostics</h2><div id="nliDiagnostics"></div></section>
     <section><h2>Omission candidates</h2><div id="omissions"></div></section>
     <section><h2>Controlled repair and review queue</h2><div id="repair"></div><div id="queue"></div></section>
     <section><h2>Scoped citations and evidence</h2><div id="evidence"></div></section>

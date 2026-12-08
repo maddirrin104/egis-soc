@@ -1,0 +1,10 @@
+{
+  "authorized_offline_disposable_guest": false,
+  "environment_id": "LAB-REPLACE",
+  "authorization_id": "AUTH-REPLACE",
+  "guest_host": "GUEST-REPLACE",
+  "guest_uuid": "00000000-0000-0000-0000-000000000000",
+  "development_host": "DEV-REPLACE",
+  "test_account": "egislabtest",
+  "one_failed_logon_authorized": false
+}

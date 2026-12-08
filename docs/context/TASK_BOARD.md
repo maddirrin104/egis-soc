@@ -1,5 +1,14 @@
 # Task board (statuses require human/verified evidence)
 
+## Frozen Temporal Adaptive Cycle 2 — 2026-12-08
+
+| Workstream | Verified disposition |
+| --- | --- |
+| Candidate freeze and historical RQ1 | DONE / QUALITY FAIL. [Scorecard](../course-temporal-final-rq1-rq2-results-v1.md): 11/31 PASS, 18 FAIL, 2 NOT ESTABLISHED. |
+| Current-candidate RQ2 | NOT RUN (12 gates). Do not inherit archival PASS or replay under the existing approval. |
+| Candidate-bound engineering | 10 PASS, 6 NOT RUN, including 12/12 model-only profile batches measured. |
+| Acceptance | Gate A FAIL; H1/H2 NOT ESTABLISHED; System Acceptance NOT MET. No operational promotion. |
+
 ## Public synthetic demo scope — 2026-11-15
 
 | Task | Status | Evidence / remaining gate |

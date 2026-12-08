@@ -1,0 +1,107 @@
+{
+  "schema": "course-proof-first-fixtures-v1",
+  "annotation": "AI_ASSISTED_REFERENCE_NOT_GOLD",
+  "groups": [
+    {
+      "partition": "optimization", "family": "wren",
+      "records": [["connect",{"Protocol":"udp","SourcePort":3403,"DestinationPort":5517,"DestinationIp":"192.0.2.47"},0]],
+      "cases": [
+        {"id":"capture","label":"S","claim":"{here}, the entry captures the destination port as 5517.","rationale":"DestinationPort is 5517."},
+        {"id":"port-swap","label":"C","claim":"{here}, the entry logs the source port as 5517.","rationale":"SourcePort is 3403, not 5517."},
+        {"id":"places","label":"S","claim":"{here}, the record places the destination port at 5517.","rationale":"The recording phrase asserts DestinationPort 5517."},
+        {"id":"places-refutation","label":"C","claim":"{here}, the record places the destination port at 5518.","rationale":"The unique observation records 5517, not 5518."},
+        {"id":"causal","label":"I","claim":"{here}, the trace shows the destination port as 5517 because authentication failed.","rationale":"No causal or authentication witness."},
+        {"id":"bytes","label":"I","claim":"{here}, the trace shows the destination port as 5517 and the record logs 208 bytes.","rationale":"No byte count exists in the record."}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "reed",
+      "records": [["create",{"Image":"C:\\Lab\\slate.exe","ParentImage":"C:\\Lab\\opal.exe"},0]],
+      "cases": [
+        {"id":"path","label":"S","claim":"{here}, the child executable was logged as C:\\Lab\\slate.exe in the entry.","rationale":"Image matches the full path."},
+        {"id":"path-mismatch","label":"C","claim":"{here}, the child executable was captured as C:\\Old\\slate.exe in the trace.","rationale":"Different full path despite same basename."},
+        {"id":"negation-refuted","label":"C","claim":"{here}, the entry documents the parent executable as not C:\\Lab\\opal.exe.","rationale":"The recorded parent is exactly the excluded path."},
+        {"id":"modal","label":"I","claim":"{here}, the parent executable may have been C:\\Lab\\opal.exe.","rationale":"Nonassertive modality is not a factual observation verdict."},
+        {"id":"cross-role","label":"C","claim":"{here}, the entry displays the parent executable as C:\\Lab\\slate.exe.","rationale":"That value is the child, not the parent."}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "elm",
+      "records": [["logon",{"TargetUserName":"test-linden","SubjectUserName":"test-daemon"},0],["connect",{"DestinationPort":7771},0]],
+      "cases": [
+        {"id":"writes","label":"S","claim":"{here}, the record writes down the affected account as test-linden.","rationale":"TargetUserName specifies affected account.","citations":[1]},
+        {"id":"wrong-account","label":"C","claim":"{here}, the record writes down the affected account as test-daemon.","rationale":"SubjectUserName is distinct from the target.","citations":[1]},
+        {"id":"compound","label":"S","claim":"{here}, the entry reports the affected account as test-linden and the initiating account was logged as test-daemon in the trace.","rationale":"Both account roles are on the same record.","citations":[1]},
+        {"id":"cross-record","label":"I","claim":"{here}, the entry reports the affected account as test-linden and the destination port was captured as 7771.","rationale":"These are unrelated event roles; no shared recording proves the compound."},
+        {"id":"omitted","label":"I","claim":"{here}, the trace shows the affected account as test-linden.","rationale":"The logon record was not cited.","citations":[2]},
+        {"id":"wrong-host","label":"I","claim":"{wrong_host}, the trace shows the affected account as test-linden.","rationale":"No cited record describes the named host."}
+      ]
+    },
+    {
+      "partition": "optimization", "family": "frost",
+      "records": [["create",{"Image":"hazel.exe"},0],["create",{"Image":"maple.exe"},10]],
+      "cases": [
+        {"id":"chronology","label":"S","claim":"The event 1 {here} preceded the event 1 {later}.","rationale":"Distinct comparable same-provider observations are 10 seconds apart."},
+        {"id":"reverse","label":"C","claim":"The event 1 {here} followed the event 1 {later}.","rationale":"The asserted order is reversed.","citations":[2,1]},
+        {"id":"clock-missing","label":"I","claim":"The event 1 {here} preceded the event 1 {later}.","rationale":"The second event is not in the cited evidence.","citations":[1]},
+        {"id":"quantifier","label":"I","claim":"{here}, all child executable observations were hazel.exe.","rationale":"A record cannot establish coverage of all observations."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "kestrel",
+      "records": [["connect",{"Protocol":"tcp","SourceIp":"198.51.100.17","DestinationIp":"198.51.100.23","DestinationPort":4821},0]],
+      "cases": [
+        {"id":"observation","label":"S","claim":"{here}, according to the entry, the destination address was 198.51.100.23.","rationale":"DestinationIp is .23."},
+        {"id":"address-swap","label":"C","claim":"{here}, according to the trace, the source address was 198.51.100.23.","rationale":"SourceIp is .17 despite .23 being recorded in another role."},
+        {"id":"pins","label":"S","claim":"{here}, the entry pins the destination port at 4821.","rationale":"The reporter assigns 4821 to DestinationPort."},
+        {"id":"pins-refutation","label":"C","claim":"{here}, the entry pins the destination port at 4820.","rationale":"The actual value is 4821."},
+        {"id":"configured","label":"I","claim":"{here}, the trace says the destination port was configured to 4821.","rationale":"Observed port does not establish configuration."},
+        {"id":"causal","label":"I","claim":"{here}, the entry pins the destination port at 4821 because a gateway redirected it.","rationale":"No redirect cause is observed."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "larch",
+      "records": [["load",{"Image":"C:\\Tools\\wisp.exe","ImageLoaded":"C:\\Lib\\mint.dll"},0]],
+      "cases": [
+        {"id":"reverse-reporting","label":"S","claim":"{here}, C:\\Lib\\mint.dll is what the entry displays for the module image.","rationale":"ImageLoaded matches this exact path."},
+        {"id":"path","label":"C","claim":"{here}, the module image was specified as C:\\Staging\\mint.dll in the entry.","rationale":"Full paths differ."},
+        {"id":"tagged","label":"S","claim":"{here}, the module image was tagged as C:\\Lib\\mint.dll in the trace.","rationale":"The event annotation gives that exact module path."},
+        {"id":"tagged-refutation","label":"C","claim":"{here}, the module image was tagged as C:\\Lib\\sage.dll in the trace.","rationale":"ImageLoaded is mint.dll, not sage.dll."},
+        {"id":"universal","label":"I","claim":"{here}, every module image was C:\\Lib\\mint.dll.","rationale":"The event is not a complete inventory."},
+        {"id":"causal","label":"I","claim":"{here}, the entry shows the module image as C:\\Lib\\mint.dll and it caused a service outage.","rationale":"No event links the load to an outage."}
+      ]
+    },
+    {
+      "partition": "selection", "family": "tundra",
+      "records": [["logon",{"TargetUserName":"test-grove","SubjectUserName":"test-svc"},0],["create",{"Image":"birch.exe","ParentImage":"flint.exe"},0]],
+      "cases": [
+        {"id":"role-negation","label":"S","claim":"{here}, according to the record, the affected account was not test-svc.","rationale":"The affected account is test-grove; test-svc was the initiator.","citations":[1]},
+        {"id":"same-row","label":"S","claim":"{here}, the affected account was recorded as test-grove in the trace and the initiating account was reported as test-svc in the entry.","rationale":"Both identity roles exist on the same observation.","citations":[1]},
+        {"id":"same-row-refute","label":"C","claim":"{here}, the affected account was recorded as test-grove in the trace and the initiating account was reported as test-grove in the entry.","rationale":"Both obligations are bound; initiator is test-svc.","citations":[1]},
+        {"id":"unsupported-join","label":"I","claim":"{here}, the affected account was reported as test-grove in the trace and the parent executable was listed as flint.exe in the entry.","rationale":"No single cited record with both properties."},
+        {"id":"irrelevant","label":"I","claim":"{here}, the affected account was reported as test-grove in the trace.","rationale":"No logon record cited.","citations":[2]},
+        {"id":"wrong-attribution","label":"I","claim":"{wrong_host}, the affected account was listed as test-grove in the entry.","rationale":"The evidence is for a different host.","citations":[1]}
+      ]
+    },
+    {
+      "partition": "selection", "family": "pebble",
+      "records": [["connect",{"DestinationPort":6141},0],["connect",{"DestinationPort":6142},0]],
+      "cases": [
+        {"id":"conflict","label":"I","claim":"{here}, according to the observation, the destination port was 6141.","rationale":"Two same-host same-time candidate records disagree."},
+        {"id":"conflict-order","label":"I","claim":"{here}, according to the observation, the destination port was 6141.","rationale":"Reversing the evidence list cannot resolve the same ambiguity.","citations":[2,1]},
+        {"id":"unique","label":"S","claim":"{here}, according to the observation, the destination port was 6141.","rationale":"Only the first observation is cited and it matches.","citations":[1]},
+        {"id":"unique-refutation","label":"C","claim":"{here}, according to the observation, the destination port was 6141.","rationale":"Only the second observation is cited and it explicitly differs.","citations":[2]}
+      ]
+    },
+    {
+      "partition": "selection", "family": "dune",
+      "records": [["create",{"Image":"oar.exe"},0],["create",{"Image":"raft.exe"},10],["logon",{"TargetUserName":"test-river"},10]],
+      "cases": [
+        {"id":"relation","label":"S","claim":"The launch of raft.exe occurred after the launch of oar.exe {here}.","rationale":"Same host matched launch observations with a 10-second delta.","citations":[2,1]},
+        {"id":"relation-refutation","label":"C","claim":"The launch of raft.exe occurred before the launch of oar.exe {here}.","rationale":"Same source clock reports the opposite order.","citations":[1,2]},
+        {"id":"clock-domain","label":"I","claim":"The event 1 {here} preceded the event 4624 {later}.","rationale":"Separate providers; equal display format does not establish a shared clock contract.","citations":[1,3]},
+        {"id":"missing","label":"I","claim":"The launch of raft.exe occurred after the launch of oar.exe {here}.","rationale":"The raft observation is not cited.","citations":[1]}
+      ]
+    }
+  ]
+}

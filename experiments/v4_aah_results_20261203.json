@@ -1,0 +1,637 @@
+{
+  "scope": "AI_AUTHORED_SOURCE_CONTRACT_DEVELOPMENT_NOT_GOLD",
+  "population": 36,
+  "reference_counts": {
+    "contradicted": 12,
+    "insufficient": 12,
+    "supported": 12
+  },
+  "independent_validation": false,
+  "independent_original_incidents": 0,
+  "lineage_components": 1,
+  "frozen_default": "conflict_aware",
+  "arms": {
+    "V0": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.5,
+          "precision": 0.3333333333333333,
+          "predicted": 36,
+          "recall": 1.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        }
+      },
+      "contradiction_recall": 0.0,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.16666666666666666,
+      "prediction_coverage": 0.0,
+      "review_n": 36,
+      "review_rate": 1.0,
+      "rule_applicability_n": 0,
+      "rule_applicability_rate": 0.0,
+      "selective_risk": null,
+      "supported_precision": null,
+      "supported_recall": 0.0,
+      "classification_abstention_n": 36,
+      "decision_only_latency_ns_p50": null,
+      "decision_only_latency_ns_p95": null
+    },
+    "V2": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.5,
+          "precision": 0.3333333333333333,
+          "predicted": 36,
+          "recall": 1.0,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 12,
+          "insufficient": 0,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 12,
+          "insufficient": 0,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 12,
+          "insufficient": 0,
+          "supported": 0
+        }
+      },
+      "contradiction_recall": 1.0,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.16666666666666666,
+      "prediction_coverage": 1.0,
+      "review_n": 0,
+      "review_rate": 0.0,
+      "rule_applicability_n": null,
+      "rule_applicability_rate": null,
+      "selective_risk": 0.6666666666666666,
+      "supported_precision": null,
+      "supported_recall": 0.0,
+      "classification_abstention_n": 0,
+      "decision_only_latency_ns_p50": null,
+      "decision_only_latency_ns_p95": null
+    },
+    "V3": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.5,
+          "precision": 0.3333333333333333,
+          "predicted": 36,
+          "recall": 1.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        }
+      },
+      "contradiction_recall": 0.0,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.16666666666666666,
+      "prediction_coverage": 0.0,
+      "review_n": 36,
+      "review_rate": 1.0,
+      "rule_applicability_n": 0,
+      "rule_applicability_rate": 0.0,
+      "selective_risk": null,
+      "supported_precision": null,
+      "supported_recall": 0.0,
+      "classification_abstention_n": 36,
+      "decision_only_latency_ns_p50": null,
+      "decision_only_latency_ns_p95": null
+    },
+    "V4_agreement": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "predicted": 8,
+          "recall": 0.6666666666666666,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.6,
+          "precision": 0.42857142857142855,
+          "predicted": 28,
+          "recall": 1.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 8,
+          "insufficient": 4,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        }
+      },
+      "contradiction_recall": 0.6666666666666666,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.4666666666666666,
+      "prediction_coverage": 0.0,
+      "review_n": 36,
+      "review_rate": 1.0,
+      "rule_applicability_n": 16,
+      "rule_applicability_rate": 0.4444444444444444,
+      "selective_risk": null,
+      "supported_precision": null,
+      "supported_recall": 0.0,
+      "classification_abstention_n": 28,
+      "decision_only_latency_ns_p50": 170700,
+      "decision_only_latency_ns_p95": 511700
+    },
+    "V4_applicability": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "predicted": 8,
+          "recall": 0.6666666666666666,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.75,
+          "precision": 0.6,
+          "predicted": 20,
+          "recall": 1.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "predicted": 8,
+          "recall": 0.6666666666666666,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 8,
+          "insufficient": 4,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 0,
+          "insufficient": 4,
+          "supported": 8
+        }
+      },
+      "contradiction_recall": 0.6666666666666666,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.7833333333333333,
+      "prediction_coverage": 0.0,
+      "review_n": 36,
+      "review_rate": 1.0,
+      "rule_applicability_n": 16,
+      "rule_applicability_rate": 0.4444444444444444,
+      "selective_risk": null,
+      "supported_precision": 1.0,
+      "supported_recall": 0.6666666666666666,
+      "classification_abstention_n": 20,
+      "decision_only_latency_ns_p50": 406500,
+      "decision_only_latency_ns_p95": 1508400
+    },
+    "V4_confidence": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "predicted": 8,
+          "recall": 0.6666666666666666,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.6,
+          "precision": 0.42857142857142855,
+          "predicted": 28,
+          "recall": 1.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 8,
+          "insufficient": 4,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        }
+      },
+      "contradiction_recall": 0.6666666666666666,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.4666666666666666,
+      "prediction_coverage": 0.0,
+      "review_n": 36,
+      "review_rate": 1.0,
+      "rule_applicability_n": 16,
+      "rule_applicability_rate": 0.4444444444444444,
+      "selective_risk": null,
+      "supported_precision": null,
+      "supported_recall": 0.0,
+      "classification_abstention_n": 28,
+      "decision_only_latency_ns_p50": 184400,
+      "decision_only_latency_ns_p95": 316100
+    },
+    "V4_conflict_aware": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "predicted": 8,
+          "recall": 0.6666666666666666,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.7058823529411765,
+          "precision": 0.5454545454545454,
+          "predicted": 22,
+          "recall": 1.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.6666666666666666,
+          "precision": 1.0,
+          "predicted": 6,
+          "recall": 0.5,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 8,
+          "insufficient": 4,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 0,
+          "insufficient": 6,
+          "supported": 6
+        }
+      },
+      "contradiction_recall": 0.6666666666666666,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.7241830065359478,
+      "prediction_coverage": 0.0,
+      "review_n": 36,
+      "review_rate": 1.0,
+      "rule_applicability_n": 16,
+      "rule_applicability_rate": 0.4444444444444444,
+      "selective_risk": null,
+      "supported_precision": 1.0,
+      "supported_recall": 0.5,
+      "classification_abstention_n": 22,
+      "decision_only_latency_ns_p50": 173100,
+      "decision_only_latency_ns_p95": 305600
+    },
+    "no_applicability_fusion": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "predicted": 8,
+          "recall": 0.6666666666666666,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.6,
+          "precision": 0.42857142857142855,
+          "predicted": 28,
+          "recall": 1.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 8,
+          "insufficient": 4,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        }
+      },
+      "contradiction_recall": 0.6666666666666666,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.4666666666666666,
+      "prediction_coverage": 0.0,
+      "review_n": 36,
+      "review_rate": 1.0,
+      "rule_applicability_n": 16,
+      "rule_applicability_rate": 0.4444444444444444,
+      "selective_risk": null,
+      "supported_precision": null,
+      "supported_recall": 0.0,
+      "classification_abstention_n": 28,
+      "decision_only_latency_ns_p50": 158100,
+      "decision_only_latency_ns_p95": 220600
+    },
+    "no_nli": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "predicted": 8,
+          "recall": 0.6666666666666666,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.75,
+          "precision": 0.6,
+          "predicted": 20,
+          "recall": 1.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "predicted": 8,
+          "recall": 0.6666666666666666,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 8,
+          "insufficient": 4,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 0,
+          "insufficient": 4,
+          "supported": 8
+        }
+      },
+      "contradiction_recall": 0.6666666666666666,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.7833333333333333,
+      "prediction_coverage": 0.1111111111111111,
+      "review_n": 32,
+      "review_rate": 0.8888888888888888,
+      "rule_applicability_n": 16,
+      "rule_applicability_rate": 0.4444444444444444,
+      "selective_risk": 0.0,
+      "supported_precision": 1.0,
+      "supported_recall": 0.6666666666666666,
+      "classification_abstention_n": 20,
+      "decision_only_latency_ns_p50": 164500,
+      "decision_only_latency_ns_p95": 287500
+    },
+    "no_positive_rules": {
+      "by_class": {
+        "contradicted": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "predicted": 8,
+          "recall": 0.6666666666666666,
+          "support": 12
+        },
+        "insufficient": {
+          "f1": 0.6,
+          "precision": 0.42857142857142855,
+          "predicted": 28,
+          "recall": 1.0,
+          "support": 12
+        },
+        "supported": {
+          "f1": 0.0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "contradicted": {
+          "contradicted": 8,
+          "insufficient": 4,
+          "supported": 0
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        },
+        "supported": {
+          "contradicted": 0,
+          "insufficient": 12,
+          "supported": 0
+        }
+      },
+      "contradiction_recall": 0.6666666666666666,
+      "failure_rate": 0.0,
+      "false_support_denominator": 24,
+      "false_support_numerator": 0,
+      "false_support_rate": 0.0,
+      "macro_f1": 0.4666666666666666,
+      "prediction_coverage": 0.0,
+      "review_n": 36,
+      "review_rate": 1.0,
+      "rule_applicability_n": 16,
+      "rule_applicability_rate": 0.4444444444444444,
+      "selective_risk": null,
+      "supported_precision": null,
+      "supported_recall": 0.0,
+      "classification_abstention_n": 28,
+      "decision_only_latency_ns_p50": 152900,
+      "decision_only_latency_ns_p95": 250500
+    }
+  },
+  "semantic_full_n": 16,
+  "rule_states": {
+    "APPLICABLE_CONTRADICTED": 8,
+    "APPLICABLE_SUPPORTED": 8,
+    "NOT_APPLICABLE": 20
+  },
+  "binding_n": 36,
+  "rule_proof_binding_note": "scope/citation/provenance success is distinct from successful semantic proof",
+  "fallback_executed_n": 0,
+  "default_reasons": {
+    "COMPLETE_DETERMINISTIC_PROOF": 6,
+    "NLI_CONFIDENCE_OR_TRUNCATION": 20,
+    "DIRECT_REFUTATION_PRECEDENCE": 8,
+    "RULE_NLI_CONFLICT": 2
+  },
+  "truncated_n": 36,
+  "tokens_before_min_max": [
+    846,
+    1046
+  ],
+  "shared_nli_inputs": 36,
+  "nli_score_audit_p50_ms": 247.13005,
+  "wall_seconds_including_cold_model": 104.1227469,
+  "V1": "NOT RUN: no disjoint training population; old resubstitution not comparable",
+  "full_semantic_checks_off_ablation": "NOT RUN: mandatory safety/contradiction guards retained",
+  "no_nli_qualification": "classification/proof ablation only; direct-refutation review guard still receives shared NLI flags; not a NLI-free runtime",
+  "no_positive_rules_qualification": "mandatory contradiction guard retained; not all-rules-off",
+  "latency_qualification": "V2/V3 timers were placeholders in private raw result; intentionally NA here. V4 timings are cached decision-only; NLI scoring is shared. No arm speedup claim.",
+  "archive_manifest_sha256": "3190dcc1f2c8ecdc322daa7d4eda6ffc01fb433e349e4a95bdc2de3ac7237144",
+  "source_lock_sha256": "434c602d911e1756eeb8203eef1d150570a5eb3e066a97705671642bb0d9f4a2",
+  "claim_text_or_private_evidence_exported": false,
+  "confirmatory_eligible": false
+}
